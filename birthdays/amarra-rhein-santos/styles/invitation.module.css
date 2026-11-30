@@ -1,0 +1,84 @@
+.invitation {
+  --pink-ink: #852548;
+  --pink-dark: #982b55;
+  color: var(--pink-ink);
+  background: #fff5f8;
+  font-family: var(--font-inter), sans-serif;
+  color-scheme: light;
+  overflow-x: clip;
+}
+.invitation ::selection { color: #fff; background: #982b55; }
+.invitation :is(a, button):focus-visible { outline: 3px solid #852548; outline-offset: 6px; border-radius: 3px; }
+.invitation a { text-underline-offset: 6px; }
+.invitation nav a:hover { text-decoration: underline; }
+.serif { font-family: var(--font-instrument-serif), Georgia, serif; font-weight: 400; text-wrap: balance; }
+.script { font-family: var(--font-imperial), cursive; font-weight: 400; }
+.coverName { font-size: clamp(3.5rem, 12vw, 6.5rem); line-height: 1.25; text-wrap: balance; }
+.bow { color: #ce5b89; }
+.cover {
+  background: #f8cadc;
+  background-image: radial-gradient(ellipse at 50% 20%, #ffe9f1, transparent 75%);
+}
+.coverFrame { background: #fff5f8; border: 1px solid #d787a5; border-radius: 48% 48% 5px 5px / 24% 24% 5px 5px; box-shadow: 0 24px 70px #85254815; }
+.coverFrame::after { content: ""; position: absolute; inset: 9px; border: 1px solid #eab7cb; border-radius: inherit; pointer-events: none; }
+.opening { animation: unwrap 850ms cubic-bezier(.22,1,.36,1) forwards; pointer-events: none; }
+.button { color: #fff7fa; background: var(--pink-dark); border-radius: 999px; font-size: .875rem; transition: background 180ms, transform 180ms; }
+.button:hover { background: #78203f; transform: translateY(-2px); }
+.button:disabled { cursor: wait; }
+.skip { position: fixed; top: 8px; left: 8px; z-index: 60; padding: 12px 20px; background: #fff5f8; transform: translateY(-200%); }
+.skip:focus { transform: translateY(0); }
+.hero { container-type: inline-size; aspect-ratio: 490 / 690; background: #f5f3f3; background-image: linear-gradient(125deg, transparent 25%, #dedbdc66 26%, #fafafa99 30%, transparent 36%), linear-gradient(38deg, transparent 53%, #e4e1e366 54%, #ffffff88 58%, transparent 63%); }
+.paperTop { object-fit: cover; transform: translate(-8%, -33%) scaleX(1.65); }
+.paperBottom { height: 10%; object-fit: fill; }
+.inviteLine { position: absolute; top: 11.6%; left: 5%; width: 90%; color: #b53767; font-size: clamp(.875rem, 3cqw, 1.25rem); font-weight: 700; font-style: italic; line-height: 1.3; }
+.birthdayTitle { position: absolute; top: 17.3%; left: 4%; width: 92%; color: #ee739c; -webkit-text-stroke: .9cqw #fff; paint-order: stroke fill; transform: rotate(-2deg); letter-spacing: .015em; font-weight: 400; text-transform: uppercase; }
+.heroName { font-size: 19cqw; line-height: .95; }
+.heroBirthday { margin-top: 2cqw; font-size: 11.8cqw; line-height: 1.05; }
+.heroBirthday sup { font-size: .5em; margin-left: .08em; }
+.heroPortrait { width: 65%; left: 22%; top: 34.5%; }
+.birthdayDate { position: absolute; top: 75.4%; left: 8%; width: 84%; color: #e7779e; font-size: 8.5cqw; line-height: 1.1; -webkit-text-stroke: .65cqw #fff; paint-order: stroke fill; transform: rotate(-2deg); }
+.partyCopy { position: absolute; top: 83.2%; left: 7%; width: 86%; color: #ab305e; font-size: clamp(.75rem, 2.9cqw, 1.25rem); font-weight: 700; font-style: italic; text-transform: uppercase; line-height: 1.4; text-wrap: balance; }
+.heroButterfly { max-width: none; }
+.butterflyLeft { width: 18%; left: -1.5%; top: 40.5%; transform: rotate(-15deg); }
+.butterflySide { width: 10%; right: 3%; top: 36%; transform: rotate(15deg); }
+.butterflyLower { width: 9%; left: 17%; top: 72%; transform: rotate(-25deg) scaleX(-1); }
+.butterflyPastel { width: 15%; right: -2%; top: 72%; transform: rotate(20deg); }
+.galleryFrame { background: #ffe7f0; box-shadow: 0 12px 30px #85254812; }
+.galleryFrame::after { content: ""; position: absolute; top: -12px; left: calc(50% - 42px); width: 84px; height: 26px; background: #eeb7cca6; transform: rotate(-7deg); clip-path: polygon(3% 0, 97% 4%, 100% 92%, 0 100%); pointer-events: none; }
+.sectionButterflyTop { right: 3%; top: 12px; transform: rotate(18deg); }
+.sectionButterflyBottom { right: 5%; bottom: 18px; transform: rotate(-14deg); }
+.sectionPaper { opacity: .65; transform: translate(-12%, 28%) rotate(5deg); }
+.heroReveal { animation: arrive 1100ms cubic-bezier(.22,1,.36,1) both; }
+.details { background: #f5d0df; scroll-margin-top: 24px; }
+.details::before { content: ""; position: absolute; left: 0; right: 0; top: -12px; height: 13px; background: radial-gradient(circle at 12px 13px, #f5d0df 12px, transparent 12.5px) 0 0 / 24px 14px repeat-x; }
+.celebrationPaper { background: #fff8fb; box-shadow: 0 14px 35px #85254812; border-radius: 3px; }
+.celebrationPaper::before, .celebrationPaper::after { content: ""; position: absolute; left: 0; right: 0; height: 8px; background: radial-gradient(circle at 6px 0, transparent 5px, #fff8fb 5.5px) 0 0 / 12px 8px repeat-x; }
+.celebrationPaper::before { top: -7px; transform: rotate(180deg); }
+.celebrationPaper::after { bottom: -7px; }
+.calendarDay { font-family: var(--font-instrument-serif), Georgia, serif; font-size: clamp(5rem, 20vw, 7rem); line-height: .9; font-weight: 400; font-style: italic; color: #a73160; }
+.celebrationVenue { border-top: 1px dashed #d894af; }
+@media (min-width: 768px) {
+  .celebrationVenue { border-top: 0; border-left: 1px dashed #d894af; padding-left: 3rem; }
+}
+.twoCelebrations { background: #fff8fc; }
+.countdown { background: #ffe1ed; }
+.dressCode { background: #fff0f6; }
+.gallerySection { background: #ecd1df; }
+.footer { background: #f6c9db; }
+.countdownNumber { font-family: var(--font-playfair), Georgia, serif; font-weight: 400; line-height: 1.1; }
+.program { background: #f2bdd2; }
+.programOrnament { color: #a73160; }
+.programOrnament > span:first-child, .programOrnament > span:last-child { background: #d894af; }
+.programCard { color: #fff; background: linear-gradient(130deg, #ba3d65, #9a2049); border-radius: 16px; }
+@keyframes unwrap { to { opacity: 0; transform: scale(1.035); filter: blur(5px); } }
+@keyframes arrive { from { transform: translateY(20px); } to { transform: translateY(0); } }
+
+@media (max-width: 639px) {
+  .hero { aspect-ratio: auto; min-height: max(34rem, calc(100svh - 5rem)); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .opening, .heroReveal { animation: none; }
+  .button { transition: none; }
+  .button:hover { transform: none; }
+}
