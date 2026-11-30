@@ -2,6 +2,8 @@
 
 Next.js invitation route: `/ash-reyden`.
 
+Social previews use the static 1200×630 `opengraph-image.png`, following the opening screen’s centered teddy/rainbow, blue watercolor clouds, bunting, invitation message, name, and date. Open Graph and Twitter metadata point to the same versioned cover image.
+
 Uses the supplied blue watercolor clouds, bunting, and teddy bear/rainbow layout reference. The sample’s name and placeholder details are not used. Preserves Ash Reyden’s baby portrait, December 6, 2026 at noon, church, reception, and 26 godparents from `christening-invitations/Ash Reyden Christening/`. Content lives in `data/event.ts`.
 
 Includes an animated, keyboard-accessible opening cover with “You are invited,” reduced-motion alternatives, a countdown, and church and reception map links supplied by the user. Refresh starts with the cover again. Calendar and sharing buttons have been removed. No RSVP responses are collected and no backend configuration is required.
