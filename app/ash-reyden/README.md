@@ -12,7 +12,7 @@ After the opening cover finishes, the hero cross, message, portrait, name, date,
 
 The hero features Ash Reyden’s portrait in an arched white frame. The teddy/rainbow sits beside the blessing message below the countdown, in the portrait’s original section; on mobile it stacks above the message.
 
-The program sits between the venue details and centered godparents lists. Its four activities and times are maintained in `data/event.ts`; blue cards with icons use the invitation’s 1.7-second scroll reveals and watercolor cloud decorations.
+The program sits between the venue details and centered godparents lists. Its two activities—Church at 11:00 AM and Lunch from 12:00 PM to 2:00 PM—are maintained in `data/event.ts`; blue cards with icons use the invitation’s 1.7-second scroll reveals and watercolor cloud decorations.
 
 The photo gallery follows the Ninong and Ninang lists and contains the five supplied photos, configured in `data/photos.ts`. Thumbnails preserve the full photo and load lazily; tapping opens a native dialog with previous/next buttons, left/right keyboard navigation, Escape to close, and focus restoration. Gallery sources are locally optimized WebP files capped at 1400px wide, with static imports and responsive Next Image sizes.
 
