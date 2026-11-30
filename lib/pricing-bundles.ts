@@ -37,5 +37,5 @@ export const PRICING_BUNDLES = [
   createBundle("gallery-rsvp", "classic", ["Photo Gallery Section", "RSVP with Person Limit"]),
   createBundle("gallery-rsvp-seating", "classic", ["Photo Gallery Section", "RSVP with Person Limit", "Seat Finder with Admin Dashboard"]),
   createBundle("signature-video-seating", "signature", ["Prenup Video Integration", "Seat Finder with Admin Dashboard"]),
-  createBundle("signature-guest-guide", "signature", ["FAQ Section", "Gift Registry", "Prenup Video Integration", "Where to Stay / Guest Guide Section"]),
+  createBundle("signature-guest-guide", "signature", ["FAQ Section", "Gift Registry / Note", "Prenup Video Integration", "Where to Stay / Guest Guide Section"]),
 ];

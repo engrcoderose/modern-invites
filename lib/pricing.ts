@@ -151,14 +151,26 @@ export const MODULAR_FEATURES: ModularFeature[] = [
     category: "design",
   },
   {
+    name: "Flip / Turning Page Animation",
+    description: "A page-turning effect for your invitation",
+    price: "400",
+    category: "design",
+  },
+  {
+    name: "Change Page Animation",
+    description: "Animated transitions between invitation pages",
+    price: "250",
+    category: "design",
+  },
+  {
     name: "Animated Envelope",
     description: "An animated envelope opening for your invitation",
     price: "349",
     category: "design",
   },
   {
-    name: "Gift Registry",
-    description: "Gift preferences and registry links",
+    name: "Gift Registry / Note",
+    description: "Gift preferences, registry links, or a gift note",
     price: "150",
     category: "guests",
   },

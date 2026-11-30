@@ -11,7 +11,7 @@ const signatureInclusions = [
 const includedAddOns: Record<PackageId, readonly string[]> = {
   classic: [],
   signature: signatureInclusions,
-  luxury: [...signatureInclusions, "Monogram (Logo Only)", "Gift Registry", "FAQ Section",
+  luxury: [...signatureInclusions, "Monogram (Logo Only)", "Gift Registry / Note", "FAQ Section",
     "Where to Stay / Guest Guide Section", "Prenup Video Integration",
     "Custom RSVP Questions", "Seat Finder with Admin Dashboard"],
 };
