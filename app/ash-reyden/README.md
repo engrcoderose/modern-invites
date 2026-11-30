@@ -2,7 +2,7 @@
 
 Next.js invitation route: `/ash-reyden`.
 
-Social previews use the static 1200×630 `opengraph-image.png`, following the opening screen’s centered teddy/rainbow, blue watercolor clouds, bunting, invitation message, name, and date. Open Graph and Twitter metadata point to the same versioned cover image.
+Social previews use the static 1200×630 `opengraph-image.jpg`, following the opening screen’s centered teddy/rainbow, blue watercolor clouds, bunting, invitation message, name, and date. Open Graph and Twitter metadata point to the same JPEG cover, with explicit dimensions, MIME type, and HTTPS URL. The JPEG replaces the earlier PNG and its query-string URL; Messenger-specific display behavior remains controlled by Meta.
 
 Uses the supplied blue watercolor clouds, bunting, and teddy bear/rainbow layout reference. The sample’s name and placeholder details are not used. Preserves Ash Reyden’s baby portrait, December 6, 2026 at noon, church, reception, and 26 godparents from `christening-invitations/Ash Reyden Christening/`. Content lives in `data/event.ts`.
 

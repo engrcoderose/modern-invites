@@ -6,7 +6,9 @@ const title = "Ash Reyden | Christening Invitation";
 const description = `Join us for Ash Reyden’s christening on December 6, 2026 at 12 noon, St. Michael the Archangel Parish. Reception at ${event.reception}, ${event.receptionAddress}.`;
 const invitationUrl = "https://www.moderninvites.com/ash-reyden";
 const previewImage = {
-  url: `${invitationUrl}/opengraph-image.png?v=opening-cover`,
+  url: `${invitationUrl}/opengraph-image.jpg`,
+  secureUrl: `${invitationUrl}/opengraph-image.jpg`,
+  type: "image/jpeg",
   width: 1200,
   height: 630,
   alt: "Ash Reyden’s christening invitation opening cover with watercolor clouds, teddy bear, and rainbow — December 6, 2026",
