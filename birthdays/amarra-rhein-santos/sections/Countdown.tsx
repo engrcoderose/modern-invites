@@ -34,7 +34,7 @@ export default function Countdown({ active }: { active: boolean }) {
   return (
     <section aria-labelledby="countdown-title" className={`${styles.countdown} relative isolate px-5 py-16 text-center sm:py-20`}>
       <SectionDecorations variant="wish" />
-      <ScrollReveal duration={0.8} direction="fade" amount={0.12}>
+      <ScrollReveal duration={1.6} direction="fade" amount={0.12}>
       <h2 id="countdown-title" className={`${styles.serif} text-4xl italic sm:text-5xl`}>
         {remaining === 0 ? "The birthday fun has begun!" : "A little closer to five"}
       </h2>

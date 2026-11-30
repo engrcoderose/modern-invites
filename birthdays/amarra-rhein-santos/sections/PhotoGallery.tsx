@@ -14,7 +14,7 @@ export default function PhotoGallery() {
   return (
     <section aria-labelledby="photos-title" className={`${styles.gallerySection} relative isolate px-6 py-16 text-center sm:px-12 sm:py-24`}>
       <SectionDecorations />
-      <ScrollReveal className="mx-auto max-w-4xl" duration={0.85} distance={22} amount={0.08}>
+      <ScrollReveal className="mx-auto max-w-4xl" duration={1.6} distance={22} amount={0.08}>
       <h2 id="photos-title" className={`${styles.serif} text-5xl sm:text-6xl`}>A little moment of magic</h2>
       <p className="mt-5 leading-7">All dressed up for my big day.</p>
       <div className="mt-10 grid grid-cols-1 gap-7 sm:grid-cols-2 sm:gap-10">

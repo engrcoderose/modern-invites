@@ -10,7 +10,7 @@ export default function Program() {
   return (
     <section id="program" aria-labelledby="program-title" className={`${styles.program} relative isolate scroll-mt-6 px-6 py-16 sm:py-24`}>
       <SectionDecorations />
-      <ScrollReveal className="mx-auto max-w-3xl" duration={0.85} distance={22} amount={0.08}>
+      <ScrollReveal className="mx-auto max-w-3xl" duration={1.6} distance={22} amount={0.08}>
         <div className="relative mx-auto max-w-xl text-center">
           <h2 id="program-title" className={`${styles.serif} text-5xl sm:text-6xl`}>A day to celebrate</h2>
           <div className={`${styles.programOrnament} mx-auto mt-7 flex max-w-xs items-center justify-center gap-4`} aria-hidden="true"><span className="h-px flex-1" /><Heart className="h-5 w-5" strokeWidth={1.5} /><span className="h-px flex-1" /></div>

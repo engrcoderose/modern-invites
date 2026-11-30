@@ -16,7 +16,7 @@ export default function Celebration() {
     <>
       <section id="celebration" aria-labelledby="celebration-title" className={`${styles.details} relative isolate px-5 py-16 sm:px-8 sm:py-24`}>
         <SectionDecorations variant="ribbon" />
-        <ScrollReveal className="mx-auto max-w-4xl" duration={0.9} distance={22} amount={0.08}>
+        <ScrollReveal className="mx-auto max-w-4xl" duration={1.6} distance={22} amount={0.08}>
           <div className="mx-auto max-w-xl text-center">
             <h2 id="celebration-title" className={`${styles.serif} text-4xl leading-tight sm:text-6xl`}>A little celebration.<br /><em>A whole lot of love.</em></h2>
             <p className="mx-auto mt-5 max-w-md text-base leading-7">Come celebrate {event.givenName} with us.<br />An afternoon of lunch, laughter, and birthday wishes awaits.</p>
@@ -42,7 +42,7 @@ export default function Celebration() {
       </section>
       <section id="dress-code" className={`${styles.dressCode} relative isolate px-6 py-20 text-center sm:py-24`}>
         <SectionDecorations variant="wish" />
-        <ScrollReveal className="mx-auto max-w-4xl" duration={0.85} direction="scale" amount={0.1}>
+        <ScrollReveal className="mx-auto max-w-4xl" duration={1.6} direction="scale" amount={0.1}>
         <Bow className={`${styles.bow} mx-auto mb-5 w-20`} />
         <h2 className={`${styles.serif} text-5xl sm:text-6xl`}>Come as you are</h2>
         <p className="mt-5 text-lg font-semibold">Casual attire</p>
