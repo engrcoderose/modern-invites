@@ -1,0 +1,95 @@
+@font-face {
+  font-family: "Ash Dancing Script";
+  src: url("../assets/fonts/dancing-script.ttf") format("truetype");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Ash Handwritten";
+  src: url("../assets/fonts/handwritten.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+.invitation {
+  color: #344e61;
+  background: #fffefb;
+  font-family: var(--font-inter), Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.65;
+}
+.invitation ::selection { color: #17364f; background: #c3e7f2; }
+.invitation :is(a, button):focus-visible { outline: 3px solid #356aa3; outline-offset: 5px; }
+.invitation nav a:hover { text-decoration: underline; text-underline-offset: 5px; }
+.serif { font-family: var(--font-libre-baskerville), Georgia, serif; line-height: 1.3; text-wrap: balance; }
+.script { color: #346eaa; font-family: "Ash Handwritten", var(--font-imperial), cursive; font-weight: 400; }
+.name { color: #346eaa; font-family: "Ash Dancing Script", var(--font-imperial), cursive; font-weight: 600; }
+.hero, .cloudSurface, .cover { background: #f7fdff url("../assets/cloud-bg.webp") center / 100% 100% no-repeat; }
+.hero { border-bottom: 12px solid #83a9d8; }
+.heroName { paint-order: stroke fill; -webkit-text-stroke: 5px #fff; text-shadow: 0 3px 1px #fff; }
+.heroContent > * { opacity: 1; transform: none; }
+.heroEntered .heroContent > * { animation: ashHeroArrival 1.35s cubic-bezier(.22, .68, .3, 1) backwards; }
+.heroEntered .heroContent > :nth-child(2) { animation-delay: .12s; }
+.heroEntered .heroContent > :nth-child(3) { animation-delay: .24s; }
+.heroEntered .heroContent > :nth-child(4) { animation-delay: .38s; }
+.heroEntered .heroContent > :nth-child(5) { animation-delay: .5s; }
+.heroEntered .heroContent > :nth-child(6) { animation-delay: .6s; }
+.heroEntered .heroContent > :nth-child(7) { animation-delay: .68s; }
+.heroEntered .heroContent > :nth-child(8) { animation-delay: .76s; }
+.heroEntered .heroContent > :focus-within { animation: none; }
+@keyframes ashHeroArrival {
+  from { opacity: 0; transform: translateY(22px); }
+  to { opacity: 1; transform: none; }
+}
+.dateWing { border-block: 1px solid #748a91; }
+.programCard { color: #fff; background: linear-gradient(155deg, #7daec4 0%, #427e9d 42%, #245d7d 100%); }
+.cover { isolation: isolate; }
+.cover::before { content: ""; position: absolute; inset: 0; z-index: -1; background: #e7f6fb; }
+.cover::after { content: ""; position: absolute; inset: 0; z-index: -1; background: url("../assets/cloud-bg.webp") center / cover; }
+.coverContent > :not(button) { animation: ashCoverArrival 1.7s cubic-bezier(.22, .68, .3, 1) backwards; }
+.coverContent > :nth-child(2) { animation-delay: .12s; }
+.coverContent > :nth-child(3) { animation-delay: .24s; }
+.coverContent > :nth-child(4) { animation-delay: .36s; }
+.coverContent > :nth-child(5) { animation-delay: .48s; }
+.coverTeddy img { animation: ashTeddyFloat 6s ease-in-out infinite; }
+@keyframes ashCoverArrival {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes ashTeddyFloat {
+  0%, 100% { transform: translateY(0) rotate(-1deg); }
+  50% { transform: translateY(-6px) rotate(1deg); }
+}
+.opening { animation: ashOpen 650ms cubic-bezier(.16, 1, .3, 1) forwards; }
+.opening > div:last-child { animation: ashCoverContentOut 650ms ease forwards; }
+@keyframes ashOpen { from { transform: scale(1); } to { transform: scale(1.035); } }
+@keyframes ashCoverContentOut { from { opacity: 1; } to { opacity: 0; } }
+.portrait { background: #fff; border-radius: 48% 48% 10px 10px; box-shadow: 0 8px 28px #43698320; }
+.button, .secondaryButton { border-radius: 6px; font-size: .875rem; font-weight: 500; transition: background-color 180ms ease, color 180ms ease; }
+.button { background: #356aa3; color: #fff; border: 1px solid #356aa3; }
+.button:hover { background: #275586; }
+.secondaryButton { background: #fffefbcc; color: #344e61; border: 1px solid #8cacc2; }
+.secondaryButton:hover { background: #dceff7; }
+.skipLink { position: fixed; top: 1rem; left: 1rem; z-index: 60; padding: .75rem 1rem; background: #fff; transform: translateY(-200%); }
+.skipLink:focus { transform: none; }
+.galleryPhoto { transition: box-shadow 180ms ease; }
+.galleryPhoto:hover { box-shadow: 0 6px 22px #43698330; }
+.galleryDialog { color: #344e61; background: #f7fdff; }
+.galleryDialog::backdrop { background: #17364fe6; }
+.scrollIcon { animation: ashScrollHint 2.4s ease-in-out infinite; }
+@keyframes ashScrollHint {
+  0%, 20%, 80%, 100% { transform: translateY(0); }
+  50% { transform: translateY(5px); }
+}
+.leftCloud { animation: ashCloudLeft 8s ease-in-out infinite alternate; }
+.rightCloud { animation: ashCloudRight 10s ease-in-out infinite alternate; }
+@keyframes ashCloudLeft { from { transform: translateY(0); } to { transform: translateY(-8px); } }
+@keyframes ashCloudRight { from { transform: translateY(0); } to { transform: translateY(7px); } }
+@media (prefers-reduced-motion: reduce) {
+  .opening, .leftCloud, .rightCloud, .scrollIcon { animation: none; }
+  .opening > div:last-child { animation: none; }
+  .coverContent > :not(button), .coverTeddy img { animation: none; }
+  .heroEntered .heroContent > * { animation: none; }
+  .button, .secondaryButton, .galleryPhoto { transition: none; }
+}

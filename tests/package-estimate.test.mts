@@ -1,8 +1,34 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { PRICING_PACKAGES } from "../lib/pricing.ts";
+import { PRICING_BUNDLES } from "../lib/pricing-bundles.ts";
 import { calculatePackageEstimate, createEstimateInquiryHref, createEstimateInquiryMessage } from "../lib/package-estimate.ts";
 import { createPackageInquiry } from "../lib/package-inquiry.ts";
+
+test("every published bundle matches its separate total, savings, and calculator quote", () => {
+  const expected = [
+    { id: "gallery-rsvp", separatePrice: 1348, price: 1248 },
+    { id: "gallery-rsvp-seating", separatePrice: 1847, price: 1747 },
+    { id: "signature-video-seating", separatePrice: 2247, price: 2147 },
+    { id: "signature-guest-guide", separatePrice: 2198, price: 2098 },
+  ];
+  assert.equal(PRICING_BUNDLES.length, expected.length);
+  for (const item of expected) {
+    const bundle = PRICING_BUNDLES.find(bundle => bundle.id === item.id);
+    assert.ok(bundle, item.id);
+    assert.equal(bundle.separatePrice, item.separatePrice, item.id);
+    assert.equal(bundle.price, item.price, item.id);
+    assert.equal(bundle.savings, 100, item.id);
+    assert.equal(bundle.separatePrice - bundle.price, bundle.savings, item.id);
+    const packageDetails = PRICING_PACKAGES.find(pkg => pkg.name === bundle.packageName);
+    assert.ok(packageDetails, item.id);
+    const estimate = calculatePackageEstimate(packageDetails.id, bundle.addOns.map(extra => extra.name));
+    assert.equal(estimate.bundle?.id, item.id);
+    assert.equal(estimate.separatePrice, bundle.separatePrice, item.id);
+    assert.equal(estimate.total, bundle.price, item.id);
+    assert.equal(estimate.savings, bundle.savings, item.id);
+  }
+});
 
 test("base-only estimates retain every published package price and inquiry", () => {
   for (const item of PRICING_PACKAGES) {

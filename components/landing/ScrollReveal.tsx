@@ -12,6 +12,7 @@ type ScrollRevealProps = {
   id?: string;
   className?: string;
   delay?: number;
+  duration?: number;
   direction?: RevealDirection;
   distance?: number;
   amount?: number;
@@ -35,6 +36,7 @@ export default function ScrollReveal({
   id,
   className,
   delay = 0,
+  duration = 0.55,
   direction = "up",
   distance = 16,
   amount = 0.18,
@@ -100,7 +102,7 @@ export default function ScrollReveal({
       transition={
         prefersReducedMotion
           ? { duration: 0, delay: 0 }
-          : { duration: 0.55, delay: Math.min(delay, 0.24), ease: revealEase }
+          : { duration, delay: Math.min(delay, 0.24), ease: revealEase }
       }
     >
       {children}
