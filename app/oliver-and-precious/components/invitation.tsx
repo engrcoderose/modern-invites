@@ -1,9 +1,9 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
-import { ArrowLeft, ArrowRight, ArrowUpRight, Menu, X } from "lucide-react";
-import { animate, AnimatePresence, motion, useMotionValue, useReducedMotion } from "framer-motion";
-import BookPage from "./book-page";
+import { ArrowUpRight, Menu, X } from "lucide-react";
+import { animate, motion, useMotionValue, useReducedMotion } from "framer-motion";
+import InvitationSection from "./invitation-section";
 import OpeningScreen from "./opening-screen";
 import { wedding } from "../data";
 import { Monogram, StationeryCorners } from "./artwork";
@@ -11,34 +11,31 @@ import { createInvitationPages } from "../sections/pages";
 import { MusicControl } from "./music-control";
 import { WoodlandBackdrop } from "./woodland-backdrop";
 import { media } from "../data/media";
+import { GiftLaceCorners, InvitationArtwork, PaperTexture } from "./invitation-artwork";
+import { AttireArtwork } from "./attire-artwork";
+import { InvitationFooter } from "./invitation-footer";
+import { FaqTrims } from "./faq-trims";
+import { PartyFlowerCorners } from "./party-flower-corners";
+import timelineBackground from "../assets/design/timeline-bg-2.webp";
 
 const chapters = [
-  ["The Wedding Venue", "the-day"],
-  ["Parents", "entourage"],
-  ["Timeline", "timeline"],
+  ["Wedding Party", "entourage"],
+  ["Our Love Story", "our-story"],
+  ["Attire Guide", "attire"],
+  ["Gift Note", "gifts"],
   ["FAQs", "questions"],
+  ["Timeline & Venue", "timeline"],
   ["RSVP", "rsvp"],
 ];
-const interactive =
-  "a,button,input,select,textarea,summary,iframe,video,audio,[role=button],[contenteditable=true]";
-
 export default function Invitation() {
   const [openingScreen, setOpeningScreen] = useState(true);
   const finishOpening = useCallback(() => setOpeningScreen(false), []);
   const book = useRef<HTMLDivElement>(null);
   const music = useRef<HTMLAudioElement>(null);
-  const [active, setActive] = useState(0);
-  const [direction, setDirection] = useState(1);
   const [menuOpen, setMenuOpen] = useState(false);
   const [copied, setCopied] = useState(false);
   const [copyError, setCopyError] = useState(false);
-  const turning = useRef(false);
-  const [isTurning, setIsTurning] = useState(false);
   const menuButton = useRef<HTMLButtonElement>(null);
-  const focusPage = useRef(true);
-  const gesture = useRef<{ x: number; y: number; id: number } | null>(null);
-  const suppressClick = useRef(false);
-  const initialLocationRead = useRef(false);
   const reduceMotion = useReducedMotion();
   const controlsOpacity = useMotionValue(0);
 
@@ -50,13 +47,14 @@ export default function Invitation() {
     return () => animation.stop();
   }, [controlsOpacity, openingScreen, reduceMotion]);
 
-  useEffect(() => {
-    if (!openingScreen) {
-      book.current
-        ?.querySelector<HTMLElement>(".op-book-leaf:not([inert])")
-        ?.focus({ preventScroll: true });
-    }
-  }, [openingScreen]);
+  const goTo = useCallback((id: string, smooth = true) => {
+    const section = document.getElementById(id);
+    if (!section) return;
+    setMenuOpen(false);
+    history.replaceState(null, "", `#${id}`);
+    section.focus({ preventScroll: true });
+    section.scrollIntoView({ behavior: smooth && !reduceMotion ? "smooth" : "instant", block: "start" });
+  }, [reduceMotion]);
 
   async function copyHashtag() {
     if (!wedding.hashtag) return;
@@ -75,45 +73,8 @@ export default function Invitation() {
     copyError,
   });
 
-  // IDs keep deep links working when optional client pages are added.
-  const pageIds = pages.map((page) => page.id).join("|");
-  const lastIndex = pages.length - 1;
-  const current = pages[active] || pages[0];
-  const darkPagination =
-    current.tone === "woodland" || current.tone === "olive";
-  const turnTo = useCallback(
-    (index: number, focus = true) => {
-      const next = Math.max(0, Math.min(index, lastIndex));
-      if (next === active || turning.current) return;
-      turning.current = !reduceMotion;
-      setIsTurning(!reduceMotion);
-      focusPage.current = focus;
-      setDirection(next > active ? 1 : -1);
-      setActive(next);
-      setMenuOpen(false);
-      history.replaceState(null, "", `#${pageIds.split("|")[next]}`);
-    },
-    [active, lastIndex, pageIds, reduceMotion],
-  );
-
-  function goTo(id: string) {
-    const index = pages.findIndex((page) => page.id === id);
-    setMenuOpen(false);
-    if (index >= 0) turnTo(index);
-  }
-
   useEffect(() => {
-    if (!initialLocationRead.current) {
-      initialLocationRead.current = true;
-      const navigation = performance.getEntriesByType("navigation")[0] as
-        | PerformanceNavigationTiming
-        | undefined;
-      if (navigation?.type === "reload" && location.hash) {
-        // Reloads start at the cover; direct links and in-session navigation
-        // can still open the requested chapter.
-        history.replaceState(history.state, "", location.pathname + location.search);
-      }
-    }
+    if (openingScreen) return;
     const readHash = () => {
       const hash = location.hash.slice(1);
       const aliases: Record<string, string> = {
@@ -121,7 +82,6 @@ export default function Invitation() {
         reception: "the-day",
         "photo-break": "the-day",
         together: "attire",
-        "with-love": "save-the-date",
         "honor-attendants": "wedding-party",
         "principal-sponsors-1": "principal-sponsors",
         "principal-sponsors-2": "principal-sponsors",
@@ -133,28 +93,23 @@ export default function Invitation() {
         "questions-5": "questions",
       };
       const resolvedHash = aliases[hash] || hash;
-      const index = pageIds.split("|").indexOf(resolvedHash);
       if (hash !== resolvedHash)
         history.replaceState(null, "", `#${resolvedHash}`);
-      if (index >= 0) {
-        focusPage.current = true;
-        setActive(index);
-        setMenuOpen(false);
-      }
+      goTo(resolvedHash || "home", false);
     };
     readHash();
     window.addEventListener("hashchange", readHash);
     return () => window.removeEventListener("hashchange", readHash);
-  }, [pageIds]);
+  }, [openingScreen, goTo]);
 
   return (
-    <div className="fixed inset-0 bg-[#ffffff]">
+    <div className="min-h-dvh bg-[#ffffff]">
       <div
         ref={book}
         style={{ visibility: openingScreen ? "hidden" : "visible" }}
         inert={openingScreen}
         aria-hidden={openingScreen || undefined}
-        className={`op-wedding op-book fixed inset-0 h-dvh grid overflow-hidden ${darkPagination ? "op-dark-pagination" : ""}`}
+        className={`op-wedding op-book ${openingScreen ? "fixed inset-0 overflow-hidden" : "relative"}`}
         onKeyDown={(event) => {
           if (
             (event.target as HTMLElement).closest(
@@ -167,20 +122,6 @@ export default function Invitation() {
             menuButton.current?.focus();
             return;
           }
-          const target =
-            event.key === "ArrowRight"
-              ? active + 1
-              : event.key === "ArrowLeft"
-                ? active - 1
-                : event.key === "Home"
-                  ? 0
-                  : event.key === "End"
-                    ? lastIndex
-                    : null;
-          if (target !== null) {
-            event.preventDefault();
-            turnTo(target);
-          }
         }}
       >
         <a
@@ -190,7 +131,7 @@ export default function Invitation() {
             event.preventDefault();
             goTo("home");
             book.current
-              ?.querySelector<HTMLElement>(".op-book-leaf:not([inert])")
+              ?.querySelector<HTMLElement>("#home")
               ?.focus({ preventScroll: true });
           }}
         >
@@ -198,7 +139,7 @@ export default function Invitation() {
         </a>
         <motion.header
           style={{ opacity: controlsOpacity }}
-          className="op-nav py-0 px-[5%] flex items-center justify-between relative z-[30] [@media(max-width:700px)]:py-0 [@media(max-width:700px)]:px-[6%]"
+          className="op-nav sticky top-0 h-[70px] [@media(max-width:700px)]:h-[60px] py-0 px-[5%] flex items-center justify-between z-[30] [@media(max-width:700px)]:py-0 [@media(max-width:700px)]:px-[6%]"
         >
           <a
             href="#home"
@@ -215,7 +156,7 @@ export default function Invitation() {
             </span>
           </a>
           <nav
-            className="op-desktop-nav flex gap-8 items-center [@media(max-width:700px)]:hidden"
+            className="op-desktop-nav flex gap-8 items-center [@media(max-width:1000px)]:hidden"
             aria-label="Wedding navigation"
           >
             {chapters.map(([label, id]) => (
@@ -234,7 +175,7 @@ export default function Invitation() {
           </nav>
           <button
             ref={menuButton}
-            className="op-menu-toggle hidden [@media(max-width:700px)]:flex [@media(max-width:700px)]:p-[10px] [@media(max-width:700px)]:mr-[-10px]"
+            className="op-menu-toggle hidden [@media(max-width:1000px)]:flex [@media(max-width:1000px)]:p-[10px] [@media(max-width:1000px)]:mr-[-10px]"
             aria-label={menuOpen ? "Close navigation" : "Open navigation"}
             aria-expanded={menuOpen}
             aria-controls="op-mobile-nav"
@@ -245,7 +186,7 @@ export default function Invitation() {
           {menuOpen && (
             <nav
               id="op-mobile-nav"
-              className="op-mobile-nav hidden [@media(max-width:700px)]:flex [@media(max-width:700px)]:flex-col [@media(max-width:700px)]:absolute [@media(max-width:700px)]:top-[60px] [@media(max-width:700px)]:left-0 [@media(max-width:700px)]:right-0"
+              className="op-mobile-nav hidden [@media(max-width:1000px)]:flex [@media(max-width:1000px)]:flex-col [@media(max-width:1000px)]:absolute [@media(max-width:1000px)]:top-full [@media(max-width:1000px)]:left-0 [@media(max-width:1000px)]:right-0"
               aria-label="Mobile wedding navigation"
             >
               {[...chapters, ["Wedding Countdown", "save-the-date"]].map(
@@ -267,138 +208,36 @@ export default function Invitation() {
           )}
         </motion.header>
 
-        <main
-          className="op-book-stage relative min-h-0 overflow-hidden overscroll-contain select-none"
-          aria-label="Wedding invitation pages"
-          aria-roledescription="carousel"
-          aria-busy={isTurning}
-          onPointerDown={(event) => {
-            suppressClick.current = false;
-            if (
-              !event.isPrimary ||
-              event.button !== 0 ||
-              (event.target as HTMLElement).closest(interactive)
-            )
-              return;
-            gesture.current = {
-              x: event.clientX,
-              y: event.clientY,
-              id: event.pointerId,
-            };
-          }}
-          onPointerMove={(event) => {
-            const start = gesture.current;
-            if (!start || start.id !== event.pointerId) return;
-            const x = event.clientX - start.x;
-            const y = event.clientY - start.y;
-            if (Math.abs(x) > 12 && Math.abs(x) > Math.abs(y) * 1.25) {
-              event.currentTarget.setPointerCapture(event.pointerId);
-              event.preventDefault();
-              suppressClick.current = true;
-            }
-          }}
-          onPointerUp={(event) => {
-            const start = gesture.current;
-            gesture.current = null;
-            if (!start || start.id !== event.pointerId) return;
-            const x = event.clientX - start.x;
-            const y = event.clientY - start.y;
-            if (Math.abs(x) >= 45 && Math.abs(x) > Math.abs(y) * 1.25)
-              turnTo(active + (x < 0 ? 1 : -1), false);
-          }}
-          onPointerCancel={() => {
-            gesture.current = null;
-            suppressClick.current = false;
-          }}
-          onClickCapture={(event) => {
-            if (suppressClick.current) {
-              event.preventDefault();
-              event.stopPropagation();
-              suppressClick.current = false;
-            }
-          }}
-        >
-          <AnimatePresence
-            initial={false}
-            custom={direction}
-            onExitComplete={() => {
-              turning.current = false;
-              setIsTurning(false);
-            }}
-          >
-            <BookPage
-              key={current.id}
-              id={current.id}
-              direction={direction}
+        <main aria-label="Wedding invitation">
+          {pages.map((page) => (
+            <InvitationSection
+              key={page.id}
+              id={page.id}
+              label={page.label}
               revealReady={!openingScreen}
-              className={`op-book-page op-tone-${current.tone || "ivory"} ${current.id === "home" ? "op-is-cover" : ""}`}
-              label={`${active + 1} of ${pages.length}: ${current.label}`}
-              onSettled={(page) => {
-                if (focusPage.current && !openingScreen) {
-                  page.focus({ preventScroll: true });
-                  focusPage.current = false;
-                }
-              }}
+              className={`op-book-page relative flex scroll-mt-[70px] flex-col [@media(max-width:700px)]:scroll-mt-[60px] ${page.id === "save-the-date" ? "min-h-[340px] sm:min-h-[480px] lg:min-h-[620px]" : "min-h-[calc(100svh-70px)] [@media(max-width:700px)]:min-h-[calc(100svh-60px)]"} op-tone-${page.tone || "ivory"} ${page.id === "home" ? "op-is-cover" : ""}`}
             >
-              {current.tone === "woodland" && (
-                <WoodlandBackdrop
-                  src={
-                    current.id === "the-day"
-                      ? media.background
-                      : undefined
-                  }
-                />
+              {page.tone === "woodland" && (
+                <WoodlandBackdrop src={page.id === "the-day" ? media.venueBackground : undefined} />
               )}
-              {current.id !== "entourage" && current.id !== "the-day" && (
-                <StationeryCorners />
-              )}
+              {page.id === "home" && <InvitationArtwork />}
+              {["our-story", "gifts"].includes(page.id) && <PaperTexture />}
+              {page.id === "entourage" && <div className="pointer-events-none absolute inset-0 opacity-35" aria-hidden="true"><PaperTexture /></div>}
+              {page.id === "entourage" && <PartyFlowerCorners />}
+              {page.id === "gifts" && <GiftLaceCorners />}
+              {["attire", "rsvp"].includes(page.id) && <AttireArtwork />}
+              {page.id === "questions" && <FaqTrims />}
+              {page.id === "timeline" && <div aria-hidden="true" className="pointer-events-none absolute inset-0" style={{ backgroundImage: `url(${timelineBackground.src})`, backgroundSize: "600px auto" }} />}
+              {!["home", "save-the-date", "our-story", "entourage", "the-day", "attire", "timeline", "gifts", "questions", "rsvp"].includes(page.id) && <StationeryCorners />}
               <div
-                className={`op-page-content h-[calc(100%-var(--op-controls-height))] py-10 px-[10%] text-center flex flex-col overflow-y-auto overscroll-contain [@media(max-width:700px)]:py-8 [@media(max-width:700px)]:px-[9%] relative z-[1] ${current.id === "the-day" ? "[@media(max-width:700px)]:!px-[7%] [@media(max-width:700px)]:!py-5" : ""}`}
+                className={`op-page-content relative z-[1] flex flex-1 flex-col text-center ${page.id === "save-the-date" ? "px-[3%] py-10 sm:px-[6%] sm:py-14" : page.id === "timeline" ? "px-[3%] py-6 sm:py-10" : "px-[10%] py-20 [@media(max-width:700px)]:px-[9%] [@media(max-width:700px)]:py-16"} ${page.id === "the-day" ? "[@media(max-width:700px)]:px-[7%]" : ""}`}
               >
-                {current.content}
+                {page.content}
               </div>
-            </BookPage>
-          </AnimatePresence>
+            </InvitationSection>
+          ))}
         </main>
-
-        <motion.footer
-          style={{ opacity: controlsOpacity }}
-          className="op-book-controls absolute inset-x-0 bottom-0 h-[var(--op-controls-height)] z-[10] grid items-center gap-3 [@media(max-width:700px)]:pl-[4%] [@media(max-width:700px)]:pr-[4%] [@media(max-width:700px)]:gap-[5px]"
-        >
-          <button
-            className="op-page-arrow flex items-center justify-center gap-[13px] py-[13px] px-[6px] min-h-11 [@media(max-width:700px)]:p-3"
-            aria-label="Previous page"
-            disabled={active === 0 || isTurning}
-            onClick={() => turnTo(active - 1)}
-          >
-            <ArrowLeft size={18} />
-            <span>Previous</span>
-          </button>
-          <div className="op-page-position text-center min-w-0">
-            <div className="op-page-title px-1.5 leading-snug">
-              {current.label}
-            </div>
-            <p>
-              <span
-                className="op-page-count"
-                aria-live="polite"
-                aria-atomic="true"
-              >
-                {String(active + 1).padStart(2, "0")} /{" "}
-                {String(pages.length).padStart(2, "0")}
-              </span>
-            </p>
-          </div>
-          <button
-            className="op-page-arrow flex items-center justify-center gap-[13px] py-[13px] px-[6px] min-h-11 [@media(max-width:700px)]:p-3"
-            aria-label="Next page"
-            disabled={active === lastIndex || isTurning}
-            onClick={() => turnTo(active + 1)}
-          >
-            <span>Next</span>
-            <ArrowRight size={18} />
-          </button>
-        </motion.footer>
+        <InvitationFooter onBackToTop={() => goTo("home")} revealReady={!openingScreen} />
         <MusicControl audio={music} />
       </div>
       {openingScreen && (

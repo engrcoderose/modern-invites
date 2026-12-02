@@ -27,7 +27,7 @@ export function Countdown() {
   ] as const;
   return (
     <div
-      className="op-countdown grid w-full max-w-[520px] grid-cols-4 gap-5 py-3 [@media(max-width:700px)]:gap-3"
+      className="op-countdown grid w-full grid-cols-4 gap-1"
       role="timer"
       aria-label={remaining === 0
         ? `Countdown complete for ${wedding.date}`
@@ -37,19 +37,12 @@ export function Countdown() {
       aria-live="off"
     >
       {units.map(([value, label], index) => (
-        <div key={label} className="relative min-w-0 text-center">
-          {index > 0 && (
-            <span
-              aria-hidden="true"
-              className="absolute -left-3 top-0 text-[30px] leading-none opacity-40 [@media(max-width:700px)]:-left-2 [@media(max-width:700px)]:text-[24px]"
-            >
-              :
-            </span>
-          )}
-          <span className="block text-[46px] leading-none tabular-nums [@media(max-width:700px)]:text-[32px]">
+        <div key={label} className="op-countdown-unit relative min-w-0 text-center">
+          <span className="op-countdown-number block leading-none tabular-nums">
             {remaining === null ? "—" : String(value).padStart(2, "0")}
           </span>
-          <span className="mt-3 block text-[9px] uppercase tracking-[0.15em] [@media(max-width:700px)]:text-[7px]">
+          {index < units.length - 1 && <span className="op-countdown-colon absolute -right-1 top-0 leading-none" aria-hidden="true">:</span>}
+          <span className="op-countdown-label mt-1 block">
             {label}
           </span>
         </div>

@@ -30,7 +30,7 @@ export default function RsvpPreview() {
             setFullName(event.target.value);
             setMatchedName("");
             setError("");
-          }} className="mt-3 w-full border-0 border-b border-[#8c997f] bg-transparent px-0 py-3 text-center text-base normal-case tracking-normal text-[#414636] focus:outline-none focus:ring-1 focus:ring-[#5a6946]" />
+          }} className="mt-3 w-full border-0 border-b border-[#8c997f] bg-transparent px-0 py-3 text-center text-base normal-case tracking-normal text-[var(--op-ink)] focus:outline-none focus:ring-1 focus:ring-[var(--op-olive)]" />
         </label>
         {error && <p id="op-preview-error" role="alert" className="text-sm leading-relaxed text-[#803c32]">{error}</p>}
         <button type="submit" className="op-button op-button-solid relative flex min-h-14 w-full items-center justify-center px-10 py-4 text-center">
@@ -40,7 +40,7 @@ export default function RsvpPreview() {
       {matchedName && (
         <div className="space-y-3 border-t border-[#bfb59a66] pt-4">
           <p role="status" className="text-xs">Sample invitation found. Select it to preview your reply.</p>
-          <button ref={matchButton} type="button" className="w-full border border-[#bfb59a] p-4 text-left hover:bg-[#5a694615]" onClick={() => {
+          <button ref={matchButton} type="button" className="w-full border border-[#bfb59a] p-4 text-left hover:bg-[#b8bb9666]" onClick={() => {
             setReplyOpen(true);
             dialog.current?.showModal();
           }}>

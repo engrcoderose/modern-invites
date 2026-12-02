@@ -1,0 +1,436 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-02T04:36:56.521373+00:00",
+  "title": "Design System: Oliver & Precious",
+  "extensions": {
+    "colorMeta": {
+      "butter": {
+        "role": "primary",
+        "displayName": "Butter",
+        "tonalRamp": [
+          "oklch(15% 0.0857 99.20)",
+          "oklch(26.4% 0.0857 99.20)",
+          "oklch(37.9% 0.0857 99.20)",
+          "oklch(49.3% 0.0857 99.20)",
+          "oklch(60.7% 0.0857 99.20)",
+          "oklch(72.1% 0.0857 99.20)",
+          "oklch(83.6% 0.0857 99.20)",
+          "oklch(95% 0.0857 99.20)"
+        ]
+      },
+      "blush": {
+        "role": "secondary",
+        "displayName": "Blush",
+        "tonalRamp": [
+          "oklch(15% 0.0498 10.34)",
+          "oklch(26.4% 0.0498 10.34)",
+          "oklch(37.9% 0.0498 10.34)",
+          "oklch(49.3% 0.0498 10.34)",
+          "oklch(60.7% 0.0498 10.34)",
+          "oklch(72.1% 0.0498 10.34)",
+          "oklch(83.6% 0.0498 10.34)",
+          "oklch(95% 0.0498 10.34)"
+        ]
+      },
+      "celery": {
+        "role": "secondary",
+        "displayName": "Celery",
+        "tonalRamp": [
+          "oklch(15% 0.0688 107.80)",
+          "oklch(26.4% 0.0688 107.80)",
+          "oklch(37.9% 0.0688 107.80)",
+          "oklch(49.3% 0.0688 107.80)",
+          "oklch(60.7% 0.0688 107.80)",
+          "oklch(72.1% 0.0688 107.80)",
+          "oklch(83.6% 0.0688 107.80)",
+          "oklch(95% 0.0688 107.80)"
+        ]
+      },
+      "sage": {
+        "role": "primary",
+        "displayName": "Sage",
+        "tonalRamp": [
+          "oklch(15% 0.0506 111.33)",
+          "oklch(26.4% 0.0506 111.33)",
+          "oklch(37.9% 0.0506 111.33)",
+          "oklch(49.3% 0.0506 111.33)",
+          "oklch(60.7% 0.0506 111.33)",
+          "oklch(72.1% 0.0506 111.33)",
+          "oklch(83.6% 0.0506 111.33)",
+          "oklch(95% 0.0506 111.33)"
+        ]
+      },
+      "lavender": {
+        "role": "secondary",
+        "displayName": "Lavender",
+        "tonalRamp": [
+          "oklch(15% 0.0904 287.70)",
+          "oklch(26.4% 0.0904 287.70)",
+          "oklch(37.9% 0.0904 287.70)",
+          "oklch(49.3% 0.0904 287.70)",
+          "oklch(60.7% 0.0904 287.70)",
+          "oklch(72.1% 0.0904 287.70)",
+          "oklch(83.6% 0.0904 287.70)",
+          "oklch(95% 0.0904 287.70)"
+        ]
+      },
+      "peach": {
+        "role": "secondary",
+        "displayName": "Peach",
+        "tonalRamp": [
+          "oklch(15% 0.0718 37.57)",
+          "oklch(26.4% 0.0718 37.57)",
+          "oklch(37.9% 0.0718 37.57)",
+          "oklch(49.3% 0.0718 37.57)",
+          "oklch(60.7% 0.0718 37.57)",
+          "oklch(72.1% 0.0718 37.57)",
+          "oklch(83.6% 0.0718 37.57)",
+          "oklch(95% 0.0718 37.57)"
+        ]
+      },
+      "mauve": {
+        "role": "secondary",
+        "displayName": "Mauve",
+        "tonalRamp": [
+          "oklch(15% 0.0626 347.24)",
+          "oklch(26.4% 0.0626 347.24)",
+          "oklch(37.9% 0.0626 347.24)",
+          "oklch(49.3% 0.0626 347.24)",
+          "oklch(60.7% 0.0626 347.24)",
+          "oklch(72.1% 0.0626 347.24)",
+          "oklch(83.6% 0.0626 347.24)",
+          "oklch(95% 0.0626 347.24)"
+        ]
+      },
+      "plum": {
+        "role": "secondary",
+        "displayName": "Plum",
+        "tonalRamp": [
+          "oklch(15% 0.0336 322.50)",
+          "oklch(26.4% 0.0336 322.50)",
+          "oklch(37.9% 0.0336 322.50)",
+          "oklch(49.3% 0.0336 322.50)",
+          "oklch(60.7% 0.0336 322.50)",
+          "oklch(72.1% 0.0336 322.50)",
+          "oklch(83.6% 0.0336 322.50)",
+          "oklch(95% 0.0336 322.50)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "tonalRamp": [
+          "oklch(15% 0.0130 82.40)",
+          "oklch(26.4% 0.0130 82.40)",
+          "oklch(37.9% 0.0130 82.40)",
+          "oklch(49.3% 0.0130 82.40)",
+          "oklch(60.7% 0.0130 82.40)",
+          "oklch(72.1% 0.0130 82.40)",
+          "oklch(83.6% 0.0130 82.40)",
+          "oklch(95% 0.0130 82.40)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "tonalRamp": [
+          "oklch(15% 0.0249 334.28)",
+          "oklch(26.4% 0.0249 334.28)",
+          "oklch(37.9% 0.0249 334.28)",
+          "oklch(49.3% 0.0249 334.28)",
+          "oklch(60.7% 0.0249 334.28)",
+          "oklch(72.1% 0.0249 334.28)",
+          "oklch(83.6% 0.0249 334.28)",
+          "oklch(95% 0.0249 334.28)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted",
+        "tonalRamp": [
+          "oklch(15% 0.0269 343.73)",
+          "oklch(26.4% 0.0269 343.73)",
+          "oklch(37.9% 0.0269 343.73)",
+          "oklch(49.3% 0.0269 343.73)",
+          "oklch(60.7% 0.0269 343.73)",
+          "oklch(72.1% 0.0269 343.73)",
+          "oklch(83.6% 0.0269 343.73)",
+          "oklch(95% 0.0269 343.73)"
+        ]
+      },
+      "rose-ink": {
+        "role": "primary",
+        "displayName": "Rose Ink",
+        "tonalRamp": [
+          "oklch(15% 0.0471 344.45)",
+          "oklch(26.4% 0.0471 344.45)",
+          "oklch(37.9% 0.0471 344.45)",
+          "oklch(49.3% 0.0471 344.45)",
+          "oklch(60.7% 0.0471 344.45)",
+          "oklch(72.1% 0.0471 344.45)",
+          "oklch(83.6% 0.0471 344.45)",
+          "oklch(95% 0.0471 344.45)"
+        ]
+      },
+      "olive-ink": {
+        "role": "secondary",
+        "displayName": "Olive Ink",
+        "tonalRamp": [
+          "oklch(15% 0.0323 122.24)",
+          "oklch(26.4% 0.0323 122.24)",
+          "oklch(37.9% 0.0323 122.24)",
+          "oklch(49.3% 0.0323 122.24)",
+          "oklch(60.7% 0.0323 122.24)",
+          "oklch(72.1% 0.0323 122.24)",
+          "oklch(83.6% 0.0323 122.24)",
+          "oklch(95% 0.0323 122.24)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Line",
+        "tonalRamp": [
+          "oklch(15% 0.0273 2.47)",
+          "oklch(26.4% 0.0273 2.47)",
+          "oklch(37.9% 0.0273 2.47)",
+          "oklch(49.3% 0.0273 2.47)",
+          "oklch(60.7% 0.0273 2.47)",
+          "oklch(72.1% 0.0273 2.47)",
+          "oklch(83.6% 0.0273 2.47)",
+          "oklch(95% 0.0273 2.47)"
+        ]
+      },
+      "pink-rule": {
+        "role": "neutral",
+        "displayName": "Pink Rule",
+        "tonalRamp": [
+          "oklch(15% 0.0542 353.34)",
+          "oklch(26.4% 0.0542 353.34)",
+          "oklch(37.9% 0.0542 353.34)",
+          "oklch(49.3% 0.0542 353.34)",
+          "oklch(60.7% 0.0542 353.34)",
+          "oklch(72.1% 0.0542 353.34)",
+          "oklch(83.6% 0.0542 353.34)",
+          "oklch(95% 0.0542 353.34)"
+        ]
+      },
+      "button-hover": {
+        "role": "secondary",
+        "displayName": "Button Hover",
+        "tonalRamp": [
+          "oklch(15% 0.0545 343.76)",
+          "oklch(26.4% 0.0545 343.76)",
+          "oklch(37.9% 0.0545 343.76)",
+          "oklch(49.3% 0.0545 343.76)",
+          "oklch(60.7% 0.0545 343.76)",
+          "oklch(72.1% 0.0545 343.76)",
+          "oklch(83.6% 0.0545 343.76)",
+          "oklch(95% 0.0545 343.76)"
+        ]
+      },
+      "invitation-ivory": {
+        "role": "neutral",
+        "displayName": "Invitation Ivory",
+        "tonalRamp": [
+          "oklch(15% 0.0158 102.82)",
+          "oklch(26.4% 0.0158 102.82)",
+          "oklch(37.9% 0.0158 102.82)",
+          "oklch(49.3% 0.0158 102.82)",
+          "oklch(60.7% 0.0158 102.82)",
+          "oklch(72.1% 0.0158 102.82)",
+          "oklch(83.6% 0.0158 102.82)",
+          "oklch(95% 0.0158 102.82)"
+        ]
+      },
+      "invitation-ink": {
+        "role": "primary",
+        "displayName": "Invitation Olive Ink",
+        "tonalRamp": [
+          "oklch(15% 0.0964 122.81)",
+          "oklch(26.4% 0.0964 122.81)",
+          "oklch(37.9% 0.0964 122.81)",
+          "oklch(49.3% 0.0964 122.81)",
+          "oklch(60.7% 0.0964 122.81)",
+          "oklch(72.1% 0.0964 122.81)",
+          "oklch(83.6% 0.0964 122.81)",
+          "oklch(95% 0.0964 122.81)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "section-heading": {
+        "displayName": "Section Heading",
+        "purpose": "Expressive serif headings."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Event information and readable prose."
+      },
+      "invitation-names": {
+        "displayName": "Invitation Names",
+        "purpose": "Formal couple names on ivory paper."
+      },
+      "countdown-heading": {
+        "displayName": "Countdown Sentiment",
+        "purpose": "The script heading over the ornate plaque."
+      },
+      "countdown-number": {
+        "displayName": "Countdown Numerals",
+        "purpose": "Live four-unit timer in a readable serif."
+      }
+    },
+    "shadows": [
+      {
+        "name": "envelope",
+        "value": "drop-shadow(0 14px 24px #1f2a1840)",
+        "purpose": "Separate the floral envelope from its garden backdrop."
+      },
+      {
+        "name": "venue",
+        "value": "0 10px 28px #13221324",
+        "purpose": "Pale venue panels over the photo."
+      },
+      {
+        "name": "rsvp",
+        "value": "0 12px 32px #65463b16",
+        "purpose": "Cream RSVP paper."
+      },
+      {
+        "name": "dialog",
+        "value": "0 24px 70px #40333d33",
+        "purpose": "Modal separation."
+      }
+    ],
+    "motion": [
+      {
+        "name": "garden-handoff",
+        "value": "0.85s ease-in-out after 0.4s delay",
+        "purpose": "Fade the garden after envelope activation; reduced motion uses 0.18s without delay."
+      },
+      {
+        "name": "envelope-exit",
+        "value": "0.65s opacity fade after 0.3s delay; 0.9s scale/y",
+        "purpose": "Fade and lift the envelope with scale 1.08 and y -22px; reduced motion uses a 0.15s fade without spatial movement."
+      },
+      {
+        "name": "faq-reveal",
+        "value": "200ms ease-out",
+        "purpose": "FAQ answer reveal."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "mobile-layout",
+        "value": "700px"
+      },
+      {
+        "name": "compact-navigation",
+        "value": "1000px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Rose action on cream paper.",
+      "html": "<button class=\"ds-primary\">Find my invitation</button>",
+      "css": ".ds-primary{font:12px Georgia,serif;letter-spacing:.06em;padding:12px 20px;min-height:44px;border:1px solid #503444;border-radius:14px;background:#503444;color:#fffaf1;cursor:pointer;transition:background .2s}.ds-primary:hover{background:#513144}.ds-primary:focus-visible{outline:2px solid #503444;outline-offset:4px;}.ds-primary:disabled{opacity:.5;cursor:default}"
+    },
+    {
+      "name": "Outline Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Quiet paper action.",
+      "html": "<button class=\"ds-outline\">View registry</button>",
+      "css": ".ds-outline{font:12px Georgia,serif;letter-spacing:.06em;padding:15px 24px;min-height:44px;border:1px solid #503444;border-radius:14px;background:#fffaf1;color:#503444;cursor:pointer;transition:background .2s}.ds-outline:hover{background:#e7bcc1}.ds-outline:focus-visible{outline:2px solid #503444;outline-offset:4px;}"
+    },
+    {
+      "name": "Text Field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Readable form field on cream.",
+      "html": "<label class=\"ds-label\">Contact number<input class=\"ds-field\" placeholder=\"Your contact number\" /></label>",
+      "css": ".ds-label{display:block;font:11px/1.7 Georgia,serif;color:#40333d}.ds-field{display:block;margin-top:8px;width:100%;padding:12px;border:1px solid #a58f94;border-radius:12px;background:#fffaf1;color:#40333d;font:16px Georgia,serif}.ds-field::placeholder{color:#473740}.ds-field:hover{border-color:#503444}.ds-field:focus-visible{outline:2px solid #503444;outline-offset:4px;}"
+    },
+    {
+      "name": "Invitation Navigation",
+      "kind": "nav",
+      "description": "Cream stationery navigation with a blush RSVP pill.",
+      "html": "<nav class=\"ds-nav\"><a href=\"#home\">O&amp;P</a><a href=\"#our-story\">Our Love Story</a><a class=\"ds-rsvp-link\" href=\"#rsvp\">RSVP</a></nav>",
+      "css": ".ds-nav{display:flex;align-items:center;gap:24px;padding:12px 20px;background:#fffaf1;border-bottom:1px solid #a58f9466;font:12px Georgia,serif;color:#40333d}.ds-nav a{color:inherit;text-decoration:none}.ds-nav a:hover{color:#503444}.ds-nav a:focus-visible{outline:2px solid #503444;outline-offset:4px;}.ds-nav .ds-rsvp-link{padding:10px 18px;border:1px solid #503444;border-radius:999px;background:#e7bcc1;color:#503444}"
+    },
+    {
+      "name": "RSVP Paper",
+      "kind": "card",
+      "refersTo": "rsvp-card",
+      "description": "Cream form surface on pastel ground.",
+      "html": "<section class=\"ds-rsvp-paper\"><h2>Kindly Reply</h2><p>Find your invitation to let us know if you can join us.</p></section>",
+      "css": ".ds-rsvp-paper{max-width:440px;padding:30px 35px;border-radius:24px;background:#fffaf1;color:#40333d;box-shadow:0 12px 32px #65463b16;font:16px/1.85 Georgia,serif}.ds-rsvp-paper h2{margin:0 0 16px;font:42px/1.12 Georgia,serif;color:#503444}.ds-rsvp-paper p{margin:0;color:#473740}"
+    },
+    {
+      "name": "Venue Paper",
+      "kind": "card",
+      "refersTo": "venue-panel",
+      "description": "Pale panel preserves details over a dark photo.",
+      "html": "<section class=\"ds-venue\"><p>The Ceremony</p><h2>Cove Garden</h2><p>3:00 PM</p><p>Cagayan de Oro</p></section>",
+      "css": ".ds-venue{text-align:center;padding:32px 20px;border-radius:32px;background:#fffaf1;color:#40333d;box-shadow:0 10px 28px #13221324;font:15px/1.7 Georgia,serif}.ds-venue h2{font:40px/1.12 Georgia,serif;color:#503444;margin:12px 0}.ds-venue p{margin:8px 0}"
+    },
+    {
+      "name": "Countdown Typography",
+      "kind": "custom",
+      "description": "Live timer copy layout; the shipped scene supplies the ornate image plaque behind this typography.",
+      "html": "<section class=\"ds-countdown-copy\"><h2>Counting Down to forever</h2><div class=\"ds-countdown-grid\"><div><strong>—</strong><small>Days</small></div><div><strong>—</strong><small>Hours</small></div><div><strong>—</strong><small>Minutes</small></div><div><strong>—</strong><small>Seconds</small></div></div></section>",
+      "css": ".ds-countdown-copy{max-width:600px;padding:24px;background:#f8f7eb;color:#4d5f19;text-align:center}.ds-countdown-copy h2{font:clamp(22px,4.5vw,50px)/1.15 cursive;margin:0 0 12px}.ds-countdown-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}.ds-countdown-grid strong{display:block;font:clamp(30px,6.6vw,84px)/1 Georgia,serif;font-variant-numeric:tabular-nums}.ds-countdown-grid small{display:block;margin-top:4px;font:clamp(8px,1.25vw,14px) Georgia,serif}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Pastel Filipino Garden Stationery",
+    "overview": "The invitation now begins inside the owner's watercolor garden, with a floral lace-trimmed envelope as the Open control. Opening reveals ivory crumpled paper, the supplied transparent couple drawing, olive script names, and gumamela flowers at the lower corners. A pink/mauve lace scene with an ornate pale plaque follows immediately, carrying the live wedding countdown.\n\nThe garden opening, invitation, and countdown are the reference-led first sequence. The remaining invitation keeps its established pastel botanical stationery system, confirmed content, and scrolling interactions. This system belongs only to `/oliver-and-precious`; the repository's marketing identity stays separate. The supplied venue photograph remains darkened and grainy behind pale panels so the location stays recognizable while guests can read the details.",
+    "keyCharacteristics": [
+      "A watercolor garden and floral envelope introduce the invitation.",
+      "Ivory paper and gumamela frame the transparent couple drawing and olive names.",
+      "Supplied lace corners and an ornate plaque support the live countdown.",
+      "Pastel surfaces, botanical accents, expressive headings, and dark readable inks continue through later sections.",
+      "Continuous scrolling and sticky navigation follow a guarded opening transition.",
+      "The love story is ivory-paper stationery with an olive locket, a flexible mauve ribbon frame and corner bows, and the supplied couple stamp; sample copy remains labeled and unchanged.",
+      "Static Pinoy paper accent: a regenerated reference abaniko on the love-story stamp row. The opening bunting and countdown garland are removed."
+    ],
+    "rules": [
+      {
+        "name": "The Confirmed Attire Rule",
+        "body": "The attire guide requests beige and light brown semi-formal outfits for guests, and formal outfits in shades of blue for principal sponsors. Preserve these confirmed instructions during visual refinements.",
+        "section": "colors"
+      },
+      {
+        "name": "The Three Voices Rule",
+        "body": "Script carries the couple and countdown sentiment, Instrument Serif carries headings and numerals, and Noto Serif carries information and interaction.",
+        "section": "typography"
+      }
+    ],
+    "dos": [
+      "Do preserve the garden, envelope, ivory invitation, and patterned countdown sequence from the supplied reference.",
+      "Do use the supplied pastel swatches for later surfaces and keep dark text readable over paper or plaques.",
+      "Do retain the supplied couple drawing, venue photo, gumamela, lace, and confirmed event content.",
+      "Do preserve transparent asset edges and the countdown plaque's opaque center.",
+      "Do keep client styling and assets inside the invitation's own folders.",
+      "Do respect reduced motion and maintain visible keyboard focus."
+    ],
+    "donts": [
+      "Don't restore the superseded script-name/banderita cover or moving-logo morph.",
+      "Don't move the live countdown back to the closing section or duplicate it there.",
+      "Don't restore page-turning or an oval monogram enclosure around the names.",
+      "Don't represent the sample love story or RSVP preview as confirmed or persisted guest data.",
+      "Don't apply the root marketing theme to this client invitation."
+    ]
+  }
+}

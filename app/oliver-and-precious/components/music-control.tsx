@@ -45,7 +45,7 @@ export function MusicControl({
   return (
     <div
       ref={control}
-      className="op-music absolute bottom-[95px] right-[18px] z-[35]"
+      className="op-music fixed bottom-[max(18px,env(safe-area-inset-bottom))] right-[18px] z-[35]"
       onKeyDown={(event) => {
         if (!detailsOpen) return;
         event.stopPropagation();

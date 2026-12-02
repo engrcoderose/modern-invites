@@ -21,7 +21,7 @@ export function RsvpPreviewReply({ onBack }: { onBack: () => void }) {
   if (complete) {
     return (
       <div className="py-4 text-center">
-        <Check className="mx-auto mb-4 size-8 text-[#5a6946]" aria-hidden="true" />
+        <Check className="mx-auto mb-4 size-8 text-[var(--op-olive)]" aria-hidden="true" />
         <h3 ref={confirmation} tabIndex={-1} className="op-heading !my-3 !text-[38px]">Preview complete</h3>
         <p role="status" className="text-sm leading-relaxed">Your sample reply has not been sent or saved.</p>
         <p className="mt-4 text-sm">{attending} attending · {rsvpPreview.guests.length - attending} unable to attend</p>
@@ -44,8 +44,8 @@ export function RsvpPreviewReply({ onBack }: { onBack: () => void }) {
             <legend className="pr-3 text-sm font-semibold">{name}</legend>
             <div className="mt-2 grid gap-2">
               {([["attending", "Joyfully attending"], ["declined", "Regretfully unable to attend"]] as const).map(([status, label]) => (
-                <label key={status} className="flex min-h-11 cursor-pointer items-center gap-3 border border-[#bfb59a80] px-3 py-3 text-xs has-[:checked]:border-[#5a6946] has-[:checked]:bg-[#5a694615]">
-                  <input type="radio" required name={`op-preview-${name}`} value={status} checked={responses[name] === status} onChange={() => setResponses((current) => ({ ...current, [name]: status }))} className="size-4 accent-[#5a6946]" />
+                <label key={status} className="flex min-h-11 cursor-pointer items-center gap-3 border border-[#bfb59a80] px-3 py-3 text-xs has-[:checked]:border-[var(--op-olive)] has-[:checked]:bg-[#b8bb9666]">
+                  <input type="radio" required name={`op-preview-${name}`} value={status} checked={responses[name] === status} onChange={() => setResponses((current) => ({ ...current, [name]: status }))} className="size-4 accent-[var(--op-olive)]" />
                   {label}
                 </label>
               ))}

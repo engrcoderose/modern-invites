@@ -1,724 +1,301 @@
 @font-face {
   font-family: "OP Noto Serif";
   src: url("/oliver-and-precious/fonts/noto-serif.ttf") format("truetype");
-  font-style: normal;
   font-weight: 100 900;
-  font-stretch: 62.5% 100%;
   font-display: swap;
 }
 @font-face {
   font-family: "OP Noto Serif";
   src: url("/oliver-and-precious/fonts/noto-serif-italic.ttf") format("truetype");
-  font-style: italic;
   font-weight: 100 900;
-  font-stretch: 62.5% 100%;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "OP Instrument Serif";
+  src: url("/oliver-and-precious/fonts/instrument-serif.ttf") format("truetype");
+  font-weight: 400;
   font-display: swap;
 }
 
-/* Outgoing leaves remain mounted only during their turn and are inert. */
-.op-opening-screen {
-  font-family: "OP Noto Serif", serif;
-}
-.op-opening-shade {
-  background: radial-gradient(ellipse at 50% 40%, #07100a14, #07100a80);
-}
-.op-cover-artwork { object-fit: contain; }
-.op-opening-illustration { width: 100%; height: 100%; inset: 0; }
-.op-book {
-  --op-controls-height: calc(78px + env(safe-area-inset-bottom));
-  grid-template-rows: 70px minmax(0, 1fr);
-  background: var(--op-paper);
+/* Pastel Filipino stationery: all tokens are local to this invitation and its cover. */
+.op-book, .op-opening-screen {
+  --op-paper: #fffaf1;
+  --op-invitation-ink: #4d5f19;
+  --op-butter: #fff3b0;
+  --op-blush: #e7bcc1;
+  --op-celery: #cece9a;
+  --op-lavender: #b5b0f0;
+  --op-sage: #b8bb96;
+  --op-peach: #d49c8b;
+  --op-mauve: #c89ab1;
+  --op-plum: #7b6b7d;
+  --op-olive: #3b412e;
+  --op-ink: #40333d;
+  --op-muted: #473740;
+  --op-line: #a58f94;
+  --op-pink: #7b6b7d;
+  --op-pink-ink: #503444;
+  --op-pink-soft: #e7bcc1;
+  --op-pink-light: #e7bcc1;
+  --op-pink-rule: #b48b9b;
+  --op-gold: #a36d39;
+  font-family: "OP Noto Serif", Georgia, serif;
   color: var(--op-ink);
-  font-optical-sizing: auto;
-  font-weight: 400;
-  font-style: normal;
-  font-variation-settings: "wdth" 100;
-  font-family: "OP Noto Serif", serif;
+  accent-color: var(--op-pink-ink);
+  scrollbar-color: var(--op-pink) var(--op-paper);
 }
-.op-book * {
-  box-sizing: border-box;
-}
-.op-book :is(button, a, select):focus-visible {
-  outline: 2px solid currentColor;
+.op-book { background: var(--op-paper); font-optical-sizing: auto; }
+.op-book * { box-sizing: border-box; }
+.op-book ::selection, .op-opening-screen ::selection { background: #e7bcc1; color: #40333d; }
+.op-book :is(button, a, input, select, summary):focus-visible {
+  outline: 2px solid var(--op-pink-ink);
   outline-offset: 4px;
 }
-.op-book button,
-.op-book a,
-.op-book select {
-  -webkit-tap-highlight-color: transparent;
-}
-.op-book button {
-  cursor: pointer;
-}
-.op-book button:disabled {
-  cursor: default;
-  opacity: 0.3;
-}
-.op-skip {
-  background: var(--op-paper);
-}
-.op-skip:focus {
-  top: 10px;
-}
-.op-label {
-  font-size: 10px;
-  line-height: 1.7;
-  text-transform: uppercase;
-  font-weight: 400;
-}
-.op-body {
-  font-size: 13px;
-  line-height: 1.9;
-  color: var(--op-muted);
-  max-width: 510px;
-  margin: 0 auto;
-}
+.op-book :is(button, a, select) { -webkit-tap-highlight-color: transparent; }
+.op-book button { cursor: pointer; }
+.op-book button:disabled { cursor: default; opacity: 0.5; }
+.op-skip { background: var(--op-paper); }
+.op-skip:focus { top: 10px; }
+
+/* Garden envelope opening; final motion values stay in MotionValues. */
+.op-garden-wash { background: #4d5f19cc; }
+.op-envelope-button { filter: drop-shadow(0 14px 24px #1f2a1840); }
+.op-envelope-prompt { background: #fffaf1ed; color: #3c4a22; }
+.op-opening-illustration { width: 100%; height: 100%; inset: 0; object-fit: contain; }
+
+.op-label { font-size: 12px; line-height: 1.7; text-transform: uppercase; letter-spacing: 0.09em; }
+.op-body { font-size: 16px; line-height: 1.85; color: var(--op-muted); max-width: 540px; margin: 0 auto; }
 .op-heading {
-  font-size: clamp(40px, 5vw, 64px);
+  font-family: "OP Instrument Serif", Georgia, serif;
+  font-size: clamp(44px, 5.8vw, 72px);
   line-height: 1.08;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.025em;
   font-weight: 400;
-  margin: 22px auto;
-}
-.op-script-heading {
-  letter-spacing: 0;
-  font-size: clamp(48px, 6vw, 78px);
-}
-.op-ornament {
-  width: 130px;
-  height: 27px;
-  margin: 22px auto;
-}
-.op-monogram {
-  line-height: 1;
-}
-.op-button {
-  font-size: 10px;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-}
-.op-text-button {
-  font-size: 10px;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-}
-.op-text-button {
-  border-bottom: 1px solid currentColor;
-}
-.op-button {
-  border: 1px solid var(--op-pink-ink);
-  transition: background 0.2s;
-}
-.op-button-outline:hover {
-  background: var(--op-pink-soft);
-}
-.op-button-solid {
-  background: var(--op-pink-ink);
-  color: #ffffff;
-}
-.op-button-solid:hover {
-  background: #783b50;
-}
-
-.op-nav {
-  background: var(--op-paper);
-  border-bottom: 1px solid var(--op-line);
-}
-.op-brand-date {
-  font-size: 9px;
-  letter-spacing: 0.15em;
-  border-left: 1px solid var(--op-line);
-}
-.op-desktop-nav {
-  font-size: 10px;
-  letter-spacing: 0.13em;
-  text-transform: uppercase;
-}
-.op-desktop-nav a {
-  padding: 12px 0;
-  display: flex;
-  align-items: center;
-  gap: 12px;
-}
-.op-desktop-nav a:last-child {
-  border: 1px solid var(--op-pink-ink);
+  margin: 20px auto;
   color: var(--op-pink-ink);
-  padding: 10px 18px;
+  text-wrap: balance;
 }
-.op-book-stage {
-  touch-action: pan-y pinch-zoom;
-  isolation: isolate;
-  background: #313b29;
+.op-book :is(h1, h2, h3) { font-weight: 400; }
+.op-book h2:not(.op-heading), .op-book h3.op-venue-name {
+  font-family: "OP Instrument Serif", Georgia, serif;
+  line-height: 1.12;
 }
-.op-book-leaf {
-  outline: none;
-}
-.op-book-page {
-  outline: none;
-  background:
-    radial-gradient(ellipse at 50% 40%, #f4d5df30, transparent 70%),
-    radial-gradient(ellipse at 50% 50%, transparent 55%, #b6778b14),
-    var(--op-paper);
-}
-.op-book-page::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: 2;
-  pointer-events: none;
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.72' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%238b8263' opacity='.32' filter='url(%23n)' d='M0 0h180v180H0z'/%3E%3C/svg%3E");
-  mix-blend-mode: multiply;
-}
-.op-page-content {
-  scrollbar-width: thin;
-}
-.op-page-content > div {
-  flex-shrink: 0;
-  width: 100%;
-  max-width: 950px;
-  margin: auto;
-}
-/* Overflow is a last-resort accessibility fallback for zoom and very short screens. */
-.op-tone-olive {
-  color: #f2efdb;
-}
-.op-tone-olive .op-body {
-  color: #e0e1c9;
-}
-.op-tone-olive::after {
-  content: "";
-  position: absolute;
-  inset: 18px;
-  border: 1px solid #d4d6b24d;
-  outline: 1px solid #d4d6b220;
-  outline-offset: 5px;
-  pointer-events: none;
-}
-
-
-.op-map {
-  border: 0;
-  margin: 20px auto 0;
-}
-.op-names sup {
-  font-size: 10px;
-  font-style: normal;
-  margin-left: 2px;
-  color: #d9dcad;
-}
-.op-review-note {
-  font-size: 10px;
-  color: #d9ddbc;
-  margin: 26px 0 0;
-}
-.op-faq-page {
-  max-width: 660px !important;
-}
-.op-faq-item {
-  border-top: 1px solid var(--op-pink-rule);
-}
-.op-faq-item summary > svg {
-  color: var(--op-pink-ink);
-}
-.op-faq-item summary {
-  font-size: 15px;
-  line-height: 1.6;
-  list-style: none;
-}
-.op-faq-item summary::-webkit-details-marker {
-  display: none;
-}
-.op-faq-item summary:focus-visible {
-  outline: 2px solid var(--op-olive, #5a6946);
-  outline-offset: 3px;
-}
-.op-faq-answer.op-body {
-  max-width: none;
-}
-.op-faq-item[open] .op-faq-answer {
-  animation: op-faq-answer-in 250ms ease-out;
-}
-@keyframes op-faq-answer-in {
-  from {
-    opacity: 0;
-    transform: translateY(-4px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-.op-photo-page figure {
-  position: relative;
-  flex: 1;
-  min-height: 200px;
-  max-width: 600px;
-  width: 100%;
-  margin: auto;
-  border: 1px solid var(--op-line);
-}
-.op-photo-page img {
-  object-fit: contain;
-  padding: 12px;
-}
-.op-story .op-body {
-  white-space: pre-line;
-}
-
-.op-book-controls {
-  grid-template-columns: 140px minmax(0, 1fr) 140px;
-  padding: 8px 5% max(8px, env(safe-area-inset-bottom));
-  background: transparent;
-}
-.op-dark-pagination .op-book-controls {
-  background: linear-gradient(180deg, transparent, #101b12c9);
-  color: var(--op-paper);
-  text-shadow: 0 1px 5px #000b;
-}
-.op-dark-pagination .op-page-position > p {
-  color: var(--op-paper);
-}
-.op-dark-pagination .op-page-arrow:hover:not(:disabled) {
-  background: #f2ede01a;
-}
-.op-page-arrow {
-  font-size: 10px;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-}
-.op-page-arrow:hover:not(:disabled) {
-  background: #e9ebdf;
-}
-.op-page-position > p {
-  font-size: 8px;
-  letter-spacing: 0.1em;
-  color: var(--op-muted);
-  margin-top: 3px;
-}
-.op-page-count {
-  font-variant-numeric: tabular-nums;
-}
-.op-dialog {
-  position: fixed;
-  inset: 0;
-  margin: auto;
-  width: calc(100% - 36px);
-  max-width: 490px;
-  max-height: 85dvh;
-  padding: 40px 30px;
-  background: var(--op-paper);
-  color: var(--op-ink);
-  text-align: center;
-  border: 1px solid var(--op-olive);
-  box-shadow: 0 30px 90px #1e251d40;
-}
-.op-dialog::backdrop {
-  background: #28301f88;
-  backdrop-filter: blur(5px);
-}
-.op-dialog .op-heading {
-  font-size: 40px;
-}
-.op-dialog > .op-ornament {
-  margin: 0 auto 23px;
-}
-
-@media (max-width: 700px) {
-  .op-book {
-    --op-controls-height: calc(74px + env(safe-area-inset-bottom));
-    grid-template-rows: 60px minmax(0, 1fr);
-  }
-  .op-brand-date {
-    font-size: 8px;
-    letter-spacing: 0.1em;
-  }
-  .op-mobile-nav {
-    padding: 10px 6% 18px;
-    background: var(--op-paper);
-    border-bottom: 1px solid var(--op-line);
-    box-shadow: 0 12px 20px #343a211a;
-  }
-  .op-mobile-nav a {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 14px 0;
-    border-bottom: 1px solid #c9cbb755;
-    font-size: 11px;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-  }
-  .op-body {
-    font-size: 12px;
-    line-height: 1.85;
-  }
-  .op-label {
-    font-size: 9px;
-    letter-spacing: 0.13em;
-  }
-  .op-heading {
-    font-size: 44px;
-    margin: 18px auto;
-  }
-  .op-script-heading {
-    font-size: clamp(40px, 12vw, 60px);
-  }
-
-  .op-tone-olive::after {
-    inset: 12px;
-    outline-offset: 4px;
-  }
-  .op-review-note {
-    font-size: 9px;
-    margin-top: 23px;
-  }
-  .op-faq-page .op-heading {
-    font-size: 44px;
-  }
-  .op-faq-item summary {
-    font-size: 13px;
-  }
-  .op-faq-page .op-faq-answer {
-    font-size: 11px;
-    line-height: 1.65;
-  }
-  .op-book-controls {
-    grid-template-columns: 44px minmax(0, 1fr) 44px;
-  }
-  .op-page-arrow > span {
-    display: none;
-  }
-  .op-dialog {
-    padding: 40px 23px 28px;
-  }
-  .op-dialog .op-heading {
-    font-size: 35px;
-  }
-}
-@media (max-height: 720px) {
-  .op-review-note {
-    margin-top: 15px;
-  }
-}
-@media (max-height: 590px) {
-  .op-book {
-    --op-controls-height: calc(66px + env(safe-area-inset-bottom));
-    grid-template-rows: 52px minmax(0, 1fr);
-  }
-  .op-mobile-nav {
-    top: 52px;
-  }
-  .op-faq-page .op-heading {
-    font-size: 36px;
-  }
-  .op-faq-item summary {
-    font-size: 12px;
-  }
-  .op-faq-page .op-faq-answer {
-    font-size: 10px;
-    line-height: 1.7;
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  .op-book * {
-    scroll-behavior: auto !important;
-    animation: none !important;
-    transition: none !important;
-  }
-}
-
-/* Blush stationery accents stay local to this invitation and its opening. */
-.op-book,
-.op-opening-screen {
-  --op-pink: #b6778b;
-  --op-pink-ink: #8d4b61;
-  --op-pink-soft: #f7e9ee;
-  --op-pink-light: #ebbdcb;
-  --op-pink-rule: #ddbdc8;
-}
-
-/* Vintage woodland stationery, adapted to the invitation's horizontal pages. */
-.op-book {
-  --op-paper: #ffffff;
-  --op-olive: #5a6946;
-  --op-ink: #414636;
-  --op-muted: #646650;
-  --op-line: #b5bda9;
-  --op-gold: var(--op-pink);
-}
-.op-stationery-corners {
-  color: var(--op-pink);
-  opacity: 0.85;
-}
-.op-tone-woodland .op-stationery-corners,
-.op-tone-olive .op-stationery-corners {
-  color: #dfd9be;
-}
-.op-countdown {
-  color: var(--op-pink-ink);
-}
-.op-label {
-  letter-spacing: 0.15em;
-}
-.op-book-page::before {
-  opacity: 0.3;
-}
-.op-monogram {
-  display: inline-block;
-  position: relative;
-  width: 46px;
-  height: 46px;
-  padding: 0;
-  overflow: hidden;
-  flex-shrink: 0;
-  vertical-align: middle;
-}
-.op-monogram img {
-  object-fit: contain;
-
-}
-.op-woodland {
-  background: #263420;
-}
-.op-woodland img {
-  object-fit: cover;
-  object-position: center;
-}
-.op-woodland::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background:
-    radial-gradient(ellipse at 50% 45%, transparent 30%, #101a124d),
-    linear-gradient(180deg, #17221318, #111e174f);
-}
-.op-tone-woodland {
-  color: var(--op-paper);
-}
-.op-tone-woodland > .op-woodland::after {
-  background:
-    radial-gradient(ellipse at 50% 45%, #17221880, #101a12b8),
-    linear-gradient(180deg, #17221818, #17221838);
-}
-.op-tone-woodland .op-body {
-  color: #f2ede0;
-}
-
-.op-tone-olive {
-  background:
-    radial-gradient(ellipse at 50% 35%, #52604466, transparent 70%),
-    linear-gradient(135deg, #36432e, #293727);
-}
-.op-tone-sage {
-  background: radial-gradient(ellipse at 50% 40%, #eeeadd, #dedecb);
-}
-.op-ornament {
-  color: var(--op-gold);
-}
-.op-tone-olive .op-ornament {
-  color: var(--op-pink-light);
-}
-.op-script-accent {
-  font-size: 42px;
-  font-weight: 400;
-  line-height: 1;
-  display: block;
-}
-.op-attire-page {
-  max-width: 620px !important;
-}
-.op-attire-page > .op-heading {
-  font-size: 42px;
-}
-.op-attire-page .op-body {
-  font-family: "OP Noto Serif", serif;
-  font-size: 13px;
-  line-height: 1.65;
-}
-.op-attire-reference {
-  width: min(460px, 100%, max(180px, calc((100svh - 520px) * 3 / 2)));
-  background: var(--op-paper);
-  border: 1px solid #ac9b7680;
-  outline: 1px solid #ac9b763d;
-  outline-offset: 4px;
-  box-shadow:
-    0 8px 24px #413b2814,
-    inset 0 0 18px #ac9b7612;
-}
-.op-gifts-page {
-  max-width: 570px !important;
-}
-.op-gift-copy .op-body {
-  line-height: 1.3;
-}
-.op-rsvp-page {
-  max-width: 560px !important;
-}
-.op-rsvp-plaque {
-  background: var(--op-pink-soft);
-  color: var(--op-pink-ink);
-  border-radius: 45% 45% 25% 25% / 25% 25% 40% 40%;
-  border: 1px solid var(--op-pink);
-  outline: 2px solid var(--op-pink-light);
-  outline-offset: 3px;
-  box-shadow: 0 8px 24px #101c2433;
-}
-.op-rsvp-plaque > h2 {
-  font-size: clamp(30px, 7.5vw, 36px);
-  line-height: 1.1;
-}
-.op-rsvp-card {
-  background: var(--op-paper);
-  color: var(--op-ink);
-  border: 1px solid var(--op-pink-rule);
-  border-radius: 6px;
-  box-shadow: 0 14px 50px #111a1633;
-}
-.op-rsvp-card .op-body {
-  color: var(--op-muted);
-}
-.op-photo-page figure {
-  outline: 3px double var(--op-gold);
-  outline-offset: 4px;
-  background: #eee7d6;
-}
-
-@media (max-width: 700px) {
-  .op-attire-page > .op-heading {
-    font-size: clamp(34px, 5svh, 44px);
-  }
-  .op-attire-page .op-body {
-    font-size: 12px;
-  }
-}
-@media (max-width: 700px) and (max-height: 700px) {
-  .op-rsvp-card {
-    padding: 23px 18px;
-  }
-}
-
-/* Client typography: Anastasia for headings, OP Noto Serif for readable details. */
-.op-book
-  :is(
-    h1,
-    h2,
-    h3,
-    .op-heading,
-    .op-script-heading,
-    .op-script-accent,
-    .op-rsvp-plaque > h2
-  ) {
+.op-book .op-opening-names, .op-script-heading, .op-script-accent {
   font-family: var(--font-op-anastasia), cursive;
   font-weight: 400;
-  font-style: normal;
-  text-transform: none;
-  letter-spacing: 0;
+  line-height: 1.18;
+}
+.op-script-heading { font-size: clamp(38px, 5vw, 62px); }
+.op-script-accent { font-size: 42px; }
+.op-ornament { width: 130px; height: 27px; margin: 20px auto; color: var(--op-pink-ink); }
+.op-button, .op-text-button { font-size: 12px; letter-spacing: 0.06em; }
+.op-button { border: 1px solid var(--op-pink-ink); border-radius: 14px; transition: background 0.2s; }
+.op-button-outline:hover { background: var(--op-pink-soft); }
+.op-button-solid { background: var(--op-pink-ink); color: #fffaf1; }
+.op-button-solid:hover { background: #513144; }
+.op-text-button { border-bottom: 1px solid currentColor; }
+
+.op-nav { background: var(--op-paper); border-bottom: 1px solid #a58f9466; }
+.op-brand-date { font-size: 10px; letter-spacing: 0.06em; border-left: 1px solid var(--op-line); }
+.op-desktop-nav { font-size: 11px; letter-spacing: 0.025em; }
+.op-desktop-nav a { padding: 12px 0; display: flex; align-items: center; gap: 8px; }
+.op-desktop-nav a:last-child { border: 1px solid var(--op-pink-ink); border-radius: 999px; color: var(--op-pink-ink); padding: 10px 18px; background: var(--op-blush); }
+.op-monogram { display: inline-block; position: relative; width: 46px; height: 46px; flex-shrink: 0; overflow: hidden; }
+.op-monogram img { object-fit: contain; }
+
+.op-book-page { outline: none; background: var(--op-paper); isolation: isolate; }
+.op-tone-butter { background: var(--op-butter); }
+.op-tone-ivory { background: #f8f7eb; }
+.op-tone-lace { background: var(--op-mauve); }
+.op-tone-blush { background: var(--op-blush); }
+.op-tone-celery { background: var(--op-celery); }
+.op-tone-sage { background: var(--op-sage); }
+.op-tone-lavender { background: var(--op-lavender); }
+.op-page-content > div { flex-shrink: 0; width: 100%; max-width: 950px; margin: auto; }
+.op-stationery-corners { opacity: 0.7; }
+.op-is-cover .op-page-content { padding: 0; }
+.op-page-content > .op-opening-layout { max-width: none; }
+.op-gumamela { opacity: 0.7; }
+.op-invitation-lace { background-color: #54671b; mask-size: contain; mask-position: center; mask-repeat: no-repeat; opacity: 0.7; }
+.op-opening-names { font-size: clamp(30px, 3.5vw, 46px); text-wrap: balance; }
+
+/* The supplied venue photo stays dark and grainy; pale panels carry the details. */
+.op-woodland { background: #263420; }
+.op-woodland img { object-fit: cover; object-position: center; }
+.op-woodland::after {
+  content: ""; position: absolute; inset: 0;
+  background: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.72' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%23ffffff' opacity='.09' filter='url(%23n)' d='M0 0h180v180H0z'/%3E%3C/svg%3E"), #0b160dce;
+  background-size: 180px 180px;
+}
+.op-venues { border: 1px dashed #fff3b0aa; border-radius: 40px; }
+.op-venue-details { box-shadow: 0 10px 28px #13221324; }
+.op-venue-art img { filter: brightness(0.36) sepia(0.25); }
+.op-venue-details:nth-child(2) .op-venue-art img { filter: brightness(0.16) sepia(0.15); }
+.op-venue-name { font-size: clamp(32px, 3.6vw, 46px); color: var(--op-pink-ink); text-wrap: balance; }
+.op-map { border: 0; margin: 20px auto 0; }
+.op-names { font-size: 16px; font-style: italic; line-height: 1.65; }
+.op-wedding #entourage { background: #f9e9e7; }
+.op-wedding .op-party-flower { width: min(34vw, 300px); height: auto; }
+.op-book h2.op-party-heading { font-family: var(--font-op-anastasia), cursive; font-size: clamp(44px, 6vw, 64px); line-height: 1.25; color: var(--op-pink-ink); }
+.op-names sup { font-size: 10px; font-style: normal; margin-left: 2px; }
+.op-book .op-party-group h3, .op-book h4.op-party-role {
+  font-family: "OP Noto Serif", serif; font-size: 13px; font-weight: 600;
+  line-height: 1.5; text-transform: uppercase; letter-spacing: 0.04em;
+}
+.op-gratitude-heading { font-family: "OP Instrument Serif", Georgia, serif; font-size: 42px; }
+.op-book h3.op-party-serif-title { font-size: 18px; }
+.op-review-note { font-size: 12px; color: var(--op-muted); }
+.op-timeline-copy { font-size: clamp(12px, 3.1cqw, 16px); line-height: 1.35; }
+.op-book h3.op-timeline-event-title { font-family: "OP Noto Serif", serif; font-size: 1.05em; font-weight: 600; line-height: 1.3; }
+.op-book h2.op-timeline-title { font-family: var(--font-op-anastasia), cursive; font-size: clamp(26px, 7vw, 44px); line-height: 1.2; color: #4d5f19; }
+.op-timeline-scene { color: #293521; }
+.op-book h3.op-rsvp-form-heading { font-family: "OP Noto Serif", serif; font-size: 20px; font-weight: 600; line-height: 1.4; }
+/* A lilac lace dressing-room page with an ivory photo keepsake. */
+.op-wedding #attire { background: #ebe2f9; }
+.op-attire-lace { background-repeat: repeat-x; background-size: 560px auto; mask-image: linear-gradient(#000 20%, transparent); }
+.op-attire-flowers { mix-blend-mode: multiply; }
+.op-page-content > .op-attire-page { max-width: 1000px; }
+.op-book h2.op-attire-title { font-family: var(--font-op-anastasia), cursive; font-size: clamp(46px, 6vw, 68px); line-height: 1.25; color: var(--op-pink-ink); }
+.op-attire-formality { font-family: var(--font-op-anastasia), cursive; font-size: clamp(32px, 4vw, 42px); line-height: 1.3; color: var(--op-pink-ink); }
+.op-book h3.op-attire-group-title { font-family: "OP Instrument Serif", Georgia, serif; font-size: clamp(30px, 3vw, 38px); line-height: 1.2; color: var(--op-pink-ink); }
+.op-gifts-page { max-width: 570px !important; }
+.op-gift-copy .op-body { line-height: 1.85; }
+.op-gift-illustration { background-color: var(--op-pink-ink); mask-size: contain; mask-position: center; mask-repeat: no-repeat; }
+.op-gift-lace { background-color: var(--op-pink-ink); mask-size: contain; mask-position: center; mask-repeat: no-repeat; }
+.op-book h2.op-gift-heading { color: var(--op-pink-ink); line-height: 1; }
+.op-gift-script { position: relative; z-index: 1; font-family: var(--font-op-anastasia), cursive; font-size: clamp(64px, 8vw, 88px); line-height: 0.85; }
+.op-gift-serif { font-family: "OP Noto Serif", Georgia, serif; font-size: clamp(42px, 5vw, 58px); font-weight: 500; line-height: 1; letter-spacing: -0.04em; }
+.op-registry-qr { background: #fff; }
+
+/* Sage stationery with ribbon lace trims and an ivory lily illustration. */
+.op-wedding #questions { background: #dfe1ba; color: var(--op-invitation-ink); }
+.op-page-content > .op-faq-layout { max-width: 620px; }
+.op-book h2.op-faq-title { font-family: var(--font-op-anastasia), cursive; font-size: clamp(36px, 6vw, 58px); line-height: 1.3; color: var(--op-invitation-ink); text-wrap: balance; }
+.op-faq-question { font-family: "OP Noto Serif", Georgia, serif; font-size: clamp(14px, 1.6vw, 16px); font-weight: 400; line-height: 1.5; }
+.op-faq-disclosure { border-top: 1px solid #4d5f1952; }
+.op-faq-disclosure summary { list-style: none; }
+.op-faq-disclosure summary::-webkit-details-marker { display: none; }
+
+.op-rsvp-page { max-width: 560px !important; }
+.op-rsvp-plaque { background: var(--op-butter); color: var(--op-pink-ink); border: 1px dashed var(--op-pink-ink); border-radius: 16px; transform: rotate(-2deg); }
+.op-rsvp-plaque > h2 { font-size: 42px; }
+.op-rsvp-card { background: var(--op-paper); border-radius: 24px; box-shadow: 0 12px 32px #65463b16; }
+.op-dialog { position: fixed; inset: 0; margin: auto; width: calc(100% - 36px); max-width: 490px; max-height: 85dvh; padding: 40px 30px; background: var(--op-paper); color: var(--op-ink); text-align: center; border: 1px solid var(--op-pink-rule); border-radius: 24px; box-shadow: 0 24px 70px #40333d33; }
+.op-dialog::backdrop { background: #40333d77; backdrop-filter: blur(4px); }
+.op-dialog .op-heading { font-size: 42px; }
+.op-dialog > .op-ornament { margin: 0 auto 23px; }
+.op-countdown { color: var(--op-invitation-ink); }
+.op-book h2.op-countdown-heading {
+  font-family: var(--font-op-anastasia), cursive;
+  font-size: clamp(22px, 4.5vw, 50px);
   line-height: 1.15;
+  color: var(--op-invitation-ink);
 }
-.op-heading em {
-  font-style: normal;
+.op-countdown-number, .op-countdown-colon {
+  font-family: "OP Instrument Serif", Georgia, serif;
+  font-size: clamp(30px, 6.6vw, 84px);
+  font-weight: 400;
 }
+.op-countdown-label { font-size: clamp(10px, 1.25vw, 14px); }
+.op-photo-page figure { position: relative; flex: 1; min-height: 200px; max-width: 600px; width: 100%; margin: auto; background: var(--op-paper); border: 1px solid var(--op-pink-rule); border-radius: 20px; }
+.op-photo-page img { object-fit: contain; padding: 12px; }
 
-.op-book h3.op-timeline-event-title {
-  font-family: "OP Noto Serif", serif;
-  font-size: 1rem;
-  font-weight: 600;
-  line-height: 1.5;
-}
-
-.op-book h3.op-rsvp-form-heading {
-  font-family: "OP Noto Serif", serif;
-  font-size: clamp(18px, 3vw, 22px);
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  line-height: 1.4;
-}
-
-/* A single stationery scale across parents, sponsors and both party pages. */
-.op-names {
-  font-size: 14px;
-  font-style: italic;
-  line-height: 1.6;
-}
-.op-page-title {
-  font-size: 14px;
+@media (max-width: 1000px) {
+  .op-mobile-nav { padding: 10px 6% 18px; background: var(--op-paper); border-bottom: 1px solid var(--op-line); box-shadow: 0 12px 24px #40333d16; }
+  .op-mobile-nav a { display: flex; align-items: center; justify-content: space-between; padding: 13px 0; border-bottom: 1px dashed #a58f9466; font-size: 13px; }
 }
 @media (max-width: 700px) {
-  .op-names {
-    font-size: clamp(10px, 2.82vw, 11px);
-  }
-  .op-page-title {
-    font-size: 12px;
-  }
+  .op-brand-date { font-size: 9px; }
+  .op-body { font-size: 15px; line-height: 1.8; }
+  .op-label { font-size: 11px; }
+  .op-heading { font-size: clamp(42px, 11vw, 56px); }
+  .op-opening-names { font-size: clamp(27px, 7vw, 36px); }
+  .op-venues { border-radius: 28px; }
+  .op-venue-name { font-size: 34px; }
+  .op-names { font-size: 14px; }
+  .op-book .op-party-group h3, .op-book h4.op-party-role { font-size: 11px; }
+  .op-dialog { padding: 40px 23px 28px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .op-book *, .op-opening-screen * { scroll-behavior: auto !important; animation: none !important; transition: none !important; }
 }
 
-.op-gratitude-heading {
-  font-size: clamp(28px, 6.5vw, 40px);
-}
-.op-book h3.op-party-serif-title,
-.op-book .op-party-group h3.op-label,
-.op-book h4.op-party-role {
-  font-family: "OP Noto Serif", serif;
-  font-size: 14px;
-  font-weight: 500;
-  font-style: normal;
-  line-height: 1.6;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-}
-.op-book h3.op-party-serif-title {
-  font-size: 18px;
-}
-@media (max-width: 700px) {
-  .op-book h3.op-party-serif-title,
-  .op-book .op-party-group h3.op-label,
-  .op-book h4.op-party-role {
-    font-size: 11px;
-  }
-  .op-book h3.op-party-serif-title {
-    font-size: 13px;
-  }
-}
-
-/* Full-width ivory invitation with the couple's formal names. */
-.op-is-cover .op-page-content {
-  padding: 0;
-}
-.op-page-content > .op-opening-layout {
-  max-width: none;
-}
-.op-opening-panel::after {
-  content: "";
-  position: absolute;
-  inset: 18px;
-  border: 1px solid var(--op-pink-rule);
-  pointer-events: none;
-}
-.op-opening-names {
-  font-size: clamp(28px, 3.1vw, 40px);
+/* Ribbon-and-paper love story, based on the supplied layout reference. */
+.op-book h2.op-love-story-heading {
+  font-family: var(--font-op-anastasia), cursive;
+  font-size: clamp(40px, 5vw, 62px);
+  color: #8b5572;
   line-height: 1.2;
 }
-@media (max-width: 700px) {
-  .op-opening-panel::after {
-    inset: 10px;
-  }
-  .op-opening-names {
-    font-size: clamp(23px, 6.4vw, 30px);
-  }
+.op-story-ribbon { color: var(--op-mauve); }
+.op-wedding #our-story .op-page-content { mix-blend-mode: multiply; }
+.op-page-content > .op-love-story { max-width: 660px; }
+
+.op-love-story-stamp { filter: brightness(1.08); }
+
+/* Once-per-visit scroll reveals; base content stays visible if scripts fail.
+   Individual translate preserves each artwork's existing mirror/rotation. */
+.op-wedding [data-op-scroll] { animation-duration: 1600ms; animation-delay: var(--op-reveal-delay, 0ms); animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); animation-fill-mode: backwards; }
+.op-wedding [data-op-scroll="copy"] { animation-name: op-scroll-copy; }
+.op-wedding [data-op-scroll="title"] { animation-name: op-scroll-title; animation-duration: 1900ms; }
+.op-wedding [data-op-scroll="art"] { animation-name: op-scroll-art; animation-duration: 2200ms; }
+.op-wedding [data-op-scroll="control"] { animation-name: op-scroll-control; animation-duration: 850ms; }
+.op-wedding [data-op-scroll="image"] { animation-name: op-scroll-image; animation-duration: 2300ms; }
+/* The selected keepsake illustrations settle first, then breathe gently.
+   A separate observer pauses only the float outside the viewport/hidden tab. */
+.op-wedding [data-op-scroll][data-op-illustration] {
+  animation-name: op-scroll-image, op-illustration-float;
+  animation-duration: 2600ms, 10s;
+  animation-delay: var(--op-reveal-delay, 0ms), calc(var(--op-reveal-delay, 0ms) + 2600ms);
+  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1), ease-in-out;
+  animation-iteration-count: 1, infinite;
+  animation-fill-mode: backwards, none;
+  animation-play-state: running, var(--op-float-play, paused);
+}
+@keyframes op-illustration-float {
+  0%, 100% { translate: 0 0; }
+  50% { translate: 0 -4px; }
+}
+@keyframes op-scroll-image {
+  from { opacity: 0; translate: 0 10px; scale: 0.96; clip-path: inset(2% 0 2% 0); }
+  to { opacity: var(--op-reveal-opacity, 1); translate: 0 0; scale: 1; clip-path: inset(0); }
+}
+@keyframes op-scroll-copy {
+  from { opacity: 0.3; translate: 0 12px; }
+  to { opacity: var(--op-reveal-opacity, 1); translate: 0 0; }
+}
+@keyframes op-scroll-title {
+  from { opacity: 0.25; translate: 0 16px; clip-path: inset(0 0 12% 0); }
+  to { opacity: var(--op-reveal-opacity, 1); translate: 0 0; clip-path: inset(0 0 0 0); }
+}
+@keyframes op-scroll-art {
+  from { opacity: 0; }
+  to { opacity: var(--op-reveal-opacity, 1); }
+}
+@keyframes op-scroll-control {
+  from { opacity: 0.55; }
+  to { opacity: var(--op-reveal-opacity, 1); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .op-wedding [data-op-scroll] { animation: none; }
 }
 
-/* Shared woodland stationery for the ceremony and reception. */
-.op-venues {
-  border: 1px solid #dfd9be80;
-  outline: 1px solid #dfd9be40;
-  outline-offset: 7px;
-}
-.op-venue-name {
-  font-size: clamp(34px, 3.7vw, 46px);
-}
-@media (max-width: 700px) {
-  .op-venue-name {
-    font-size: clamp(26px, 8vw, 38px);
+/* Only decorative backgrounds drift; content and controls stay in normal flow. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .op-wedding .op-book-page {
+      view-timeline-name: --op-section-scroll;
+      view-timeline-axis: block;
+    }
+    .op-wedding .op-parallax-layer {
+      animation: op-background-drift linear both;
+      animation-timeline: --op-section-scroll;
+      animation-range: entry 0% exit 100%;
+    }
   }
+}
+@keyframes op-background-drift {
+  from { transform: scale(1.05) translateY(-0.8%); }
+  to { transform: scale(1.05) translateY(0.8%); }
 }

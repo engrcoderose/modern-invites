@@ -10,10 +10,10 @@ export function WoodlandBackdrop({
 }) {
   return (
     <div
-      className="op-woodland absolute inset-0 pointer-events-none"
+      className="op-woodland absolute inset-0 overflow-hidden pointer-events-none"
       aria-hidden="true"
     >
-      <Image src={src} alt="" fill priority={priority} sizes="100vw" />
+      <Image src={src} alt="" fill priority={priority} sizes="100vw" className="op-parallax-layer" />
     </div>
   );
 }

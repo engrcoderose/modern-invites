@@ -8,5 +8,14 @@ import { detailPages } from "./details";
 import { closingPages } from "./closing";
 
 export function createInvitationPages(actions: InvitationActions): InvitationPage[] {
-  return [...introductionPages(), ...timelinePages(), ...entouragePages(), ...detailPages(actions), ...closingPages()];
+  const pages = [...introductionPages(), ...timelinePages(), ...entouragePages(), ...detailPages(actions), ...closingPages()];
+  const sectionOrder = [
+    "home", "save-the-date", "entourage", "our-story", "attire", "gifts",
+    "questions", "timeline", "the-day", "rsvp",
+  ];
+  const position = (id: string) => {
+    const index = sectionOrder.indexOf(id);
+    return index === -1 ? sectionOrder.length : index;
+  };
+  return pages.sort((a, b) => position(a.id) - position(b.id));
 }

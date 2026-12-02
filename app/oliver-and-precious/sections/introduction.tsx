@@ -6,6 +6,8 @@ import { wedding } from "../data";
 import { media } from "../data/media";
 import { Venue } from "../components/venue";
 import { photoPages } from "./photo-pages";
+import { loveStoryPage } from "./love-story";
+import { countdownPage } from "./countdown";
 
 export function introductionPages(): InvitationPage[] {
   const storyPhotos = wedding.storyPhotos.slice(0, 30);
@@ -13,47 +15,35 @@ export function introductionPages(): InvitationPage[] {
     {
       id: "home",
       label: "Invitation",
+      tone: "ivory",
       content: (
-        <div className="op-opening-layout h-full">
-          <div className="op-opening-panel relative flex h-full min-h-[420px] flex-col items-center justify-center gap-6 px-10 py-6 text-center [@media(max-width:700px)]:gap-5 [@media(max-width:700px)]:px-7">
-            <div data-op-reveal className="op-opening-logo relative aspect-[1054/1364] h-[clamp(140px,28svh,240px)] shrink-0 overflow-hidden">
+        <div className="op-opening-layout flex flex-1 flex-col">
+          <div className="op-opening-panel relative flex flex-1 min-h-[420px] flex-col items-center justify-center gap-5 px-10 pb-12 pt-32 text-center [@media(max-width:700px)]:gap-5 [@media(max-width:700px)]:px-7">
+            <div data-op-reveal className="op-opening-logo relative aspect-square h-[clamp(110px,18svh,170px)] shrink-0 overflow-hidden">
               <Image
                 src={media.illustration}
                 alt={media.illustrationAlt}
                 priority
-                sizes="(max-width: 700px) 40vw, 186px"
+                sizes="clamp(110px, 18svh, 170px)"
                 className="op-opening-illustration absolute"
                 draggable={false}
               />
             </div>
-            <h1 className="op-opening-names flex w-full flex-col items-center text-[#5a6946]">
+            <h1 className="op-opening-names flex w-full flex-col items-center text-[var(--op-invitation-ink)]">
               <span>{wedding.groom}</span><span className="text-[0.65em]">and</span><span>{wedding.bride}</span>
             </h1>
-            <p className="text-[12px] leading-relaxed [@media(max-width:700px)]:text-[11px]">
-              invite you to celebrate our love
+            <p className="max-w-[340px] text-[15px] leading-relaxed [@media(max-width:700px)]:text-[14px]">
+              {wedding.invitationMessage}
             </p>
-            <p className="op-script-heading !text-[34px] text-[#5a6946] [@media(max-width:700px)]:!text-[28px]">
+            <p className="op-script-heading !text-[34px] text-[var(--op-invitation-ink)] [@media(max-width:700px)]:!text-[28px]">
               {wedding.date}
             </p>
           </div>
         </div>
       ),
     },
-    ...(wedding.story
-      ? [
-          {
-            id: "our-story",
-            label: "Our story",
-            content: (
-              <div className="op-story">
-                <p className="op-label">The moments that led us here</p>
-                <h2 className="op-heading">Our story</h2>
-                <p className="op-body">{wedding.story}</p>
-              </div>
-            ),
-          },
-        ]
-      : []),
+    countdownPage(),
+    loveStoryPage(),
     ...photoPages(storyPhotos, "A little of us", "our-photos"),
     {
       id: "the-day",

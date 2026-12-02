@@ -9,10 +9,10 @@ export function Venue({ reception = false }: { reception?: boolean }) {
   const venue = reception ? wedding.reception : wedding.ceremony;
   return (
     <section
-      className="flex min-w-0 flex-col items-center gap-3 [@media(max-width:700px)]:justify-center [@media(max-width:700px)]:gap-1"
+      className="op-venue-details flex min-w-0 rounded-[2rem] bg-[var(--op-paper)] px-5 py-8 text-[var(--op-ink)] flex-col items-center gap-3 [@media(max-width:700px)]:justify-center [@media(max-width:700px)]:gap-2"
       aria-label={reception ? "The reception" : "The ceremony"}
     >
-      <div className="flex shrink-0 flex-col items-center gap-3 [@media(max-width:700px)]:gap-1">
+      <div className="flex shrink-0 flex-col items-center gap-3 [@media(max-width:700px)]:gap-2">
         <div
           className="op-venue-art h-[140px] w-[210px] max-w-full shrink-0 [@media(max-width:700px)]:h-[120px] [@media(max-width:700px)]:w-[180px]"
         >

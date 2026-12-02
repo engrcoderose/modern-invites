@@ -28,7 +28,7 @@ import { buttonClass, inputClass, labelClass } from "./rsvp-form-styles";
 const eventSlug = wedding.slug;
 
 function ClosedRsvp() {
-  return <RsvpClosedNotice appearance="minimal" titleClassName="op-heading" message={coupleRsvpClosedMessage} className="mt-7 text-[#414636]" />;
+  return <RsvpClosedNotice appearance="minimal" titleClassName="op-heading" message={coupleRsvpClosedMessage} className="mt-7 text-[var(--op-ink)]" />;
 }
 
 function ErrorMessage({ message }: { message: string }) {
@@ -72,7 +72,7 @@ function PartyReply({
     return (
       <div role="status" className="py-4 text-center">
         <Check
-          className="mx-auto mb-4 size-8 text-[#5a6946]"
+          className="mx-auto mb-4 size-8 text-[var(--op-olive)]"
           aria-hidden="true"
         />
         <h3 className="op-heading !my-3 !text-[38px]">
@@ -94,7 +94,7 @@ function PartyReply({
     return (
       <div className="py-4 text-center">
         <LockKeyhole
-          className="mx-auto mb-4 size-7 text-[#5a6946]"
+          className="mx-auto mb-4 size-7 text-[var(--op-olive)]"
           aria-hidden="true"
         />
         <h3 className="op-heading !my-3 !text-[38px]">Already received</h3>
@@ -169,7 +169,7 @@ function PartyReply({
                 ).map(([status, label]) => (
                   <label
                     key={status}
-                    className="flex min-h-11 cursor-pointer items-center gap-3 border border-[#bfb59a80] px-3 py-3 text-xs has-[:checked]:border-[#5a6946] has-[:checked]:bg-[#5a694615]"
+                    className="flex min-h-11 cursor-pointer items-center gap-3 border border-[#bfb59a80] px-3 py-3 text-xs has-[:checked]:border-[var(--op-olive)] has-[:checked]:bg-[#b8bb9666]"
                   >
                     <input
                       type="radio"
@@ -180,7 +180,7 @@ function PartyReply({
                       onChange={() =>
                         response.updateAttendance(guest.id, status)
                       }
-                      className="size-4 accent-[#5a6946]"
+                      className="size-4 accent-[var(--op-olive)]"
                     />
                     {label}
                   </label>
@@ -338,7 +338,7 @@ function ActiveRsvpFlow() {
             value={controller.fullName}
             onChange={(event) => controller.updateFullName(event.target.value)}
             disabled={busy}
-            className="mt-3 w-full border-0 border-b border-[#8c997f] bg-transparent px-0 py-3 text-center text-base normal-case tracking-normal text-[#414636] focus:outline-none focus:ring-1 focus:ring-[#5a6946] disabled:opacity-60"
+            className="mt-3 w-full border-0 border-b border-[#8c997f] bg-transparent px-0 py-3 text-center text-base normal-case tracking-normal text-[var(--op-ink)] focus:outline-none focus:ring-1 focus:ring-[var(--op-olive)] disabled:opacity-60"
           />
         </label>
         <ErrorMessage message={controller.searchError} />
@@ -365,7 +365,7 @@ function ActiveRsvpFlow() {
               type="button"
               disabled={controller.loadingInvitationId !== null}
               onClick={() => void controller.selectInvitation(match)}
-              className="w-full border border-[#bfb59a] p-4 text-left transition-colors hover:bg-[#5a694615] disabled:opacity-60"
+              className="w-full border border-[#bfb59a] p-4 text-left transition-colors hover:bg-[#b8bb9666] disabled:opacity-60"
             >
               <span className="flex items-center justify-between gap-3 text-sm font-semibold">
                 {match.householdName}
@@ -438,7 +438,7 @@ export default function RsvpFlow() {
       <label className="block text-center text-[10px] uppercase leading-relaxed tracking-[0.16em]">
         Full Name
         <span className="mt-1 block text-[11px] normal-case tracking-normal">Enter your first and last name</span>
-        <input disabled autoComplete="name" className="mt-3 w-full border-0 border-b border-[#8c997f] bg-transparent px-0 py-3 text-center text-base normal-case tracking-normal text-[#414636] disabled:opacity-60" />
+        <input disabled autoComplete="name" className="mt-3 w-full border-0 border-b border-[#8c997f] bg-transparent px-0 py-3 text-center text-base normal-case tracking-normal text-[var(--op-ink)] disabled:opacity-60" />
       </label>
       <button disabled className="op-button op-button-solid relative flex min-h-14 w-full items-center justify-center px-10 py-4 text-center disabled:opacity-50">
         Find my invitation<Search className="absolute right-4" size={16} aria-hidden="true" />

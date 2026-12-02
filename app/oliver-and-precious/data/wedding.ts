@@ -6,7 +6,8 @@ export type Photo = { src: string; alt: string };
 export const wedding = {
   slug: "oliver-and-precious",
   title: "Oliver & Precious",
-  openingCaption: "Ours, evermore",
+  openingCaption: "Together with our families",
+  invitationMessage: "We invite you to join in the celebration of our marriage",
   bride: "Precious Josiebel Duane Lyn M. Tangunan",
   groom: "Oliver E. Bartolome",
   brideShort: "Precious",
@@ -30,7 +31,13 @@ export const wedding = {
     mapUrl: "https://www.google.com/maps/search/?api=1&query=Cove+Garden+Talisay+Pavillion+Cagayan+de+Oro",
     mapEmbedUrl: null as string | null,
   },
-  story: null as string | null,
+  // Sample requested by the owner; replace with the couple's confirmed story.
+  storyIsSample: true,
+  story: [
+    "Our story began with a simple hello. Little did we know that one conversation would lead to so many more, and that an ordinary moment would become the beginning of something beautiful.",
+    "Through shared laughter, long conversations, and the little moments in between, we found a friendship that slowly grew into love. We learned that the sweetest part of life was not always the big adventures, but having each other beside us through every season.",
+    "Now, as we prepare to say ‘I do,’ we look forward to a lifetime of choosing each other, building a home filled with kindness, and making new memories together. With grateful hearts, we invite you to be part of the next chapter of our love story.",
+  ].join("\n\n"),
   storyPhotos: [] as Photo[],
   galleryPhotos: [] as Photo[],
   hashtag: null as string | null,
@@ -52,14 +59,25 @@ export const wedding = {
 };
 
 export const attireDetails = {
-  title: "The Dress Code",
-  introduction: "We look forward to celebrating with you.",
-  formality: "Semi-formal attire for guests",
-  colorFreedom: "Please wear beige or light brown tones.",
-  reservedShades: "",
-  weddingPartyColors: "",
-  colorRequest: "Guests: semi-formal attire in beige or light brown. Principal sponsors: formal attire in shades of blue.",
-  sponsors: "Principal sponsors are kindly requested to wear formal attire in shades of blue.",
+  title: "The Finer Details",
+  guideTitle: "Attire Guide",
+  introduction: "We look forward to celebrating in style with our loved ones. We invite you to dress in accordance with our wedding palette.",
+  groups: [
+    {
+      id: "guests",
+      title: "Guests",
+      formality: "Semi-formal",
+      colorRequest: "Beige and light brown colors",
+      imageAlt: "Illustrated guest attire: beige and light brown Filipiniana dresses and barong shirts, with matching neutral color swatches",
+    },
+    {
+      id: "sponsors",
+      title: "Principal Sponsors",
+      formality: "Formal",
+      colorRequest: "Shades of blue",
+      imageAlt: "Illustrated principal sponsor attire: formal blue Filipiniana dresses, barong and suit, with blue color swatches",
+    },
+  ],
 };
 
 export const timeline = [
