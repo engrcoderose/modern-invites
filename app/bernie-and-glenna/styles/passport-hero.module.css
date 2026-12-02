@@ -1,0 +1,25 @@
+.hero { background: #a0b18c; color: #252b27; }
+.flightLeft, .flightRight { color: #f6f7ef; opacity: 0.9; }
+.flightLeft { transform: rotate(-12deg); }
+.flightRight { transform: rotate(35deg) scaleX(-1); }
+.sheet { container-type: inline-size; border-radius: 22px; box-shadow: 0 8px 18px #38432f38; }
+.pageContent { padding: 6% 7% 5%; }
+.curvedInvitation text { fill: #252b27; font-family: Georgia, serif; font-size: 12px; letter-spacing: 1px; }
+.names { font-family: var(--font-bg-script), cursive; font-size: clamp(2.65rem, 11cqw, 3.85rem); line-height: 1.2; font-weight: 400; }
+.topPortrait { background: #fffef8; border: 1px solid #c7bfae; outline: 1px dashed #c7bfae; outline-offset: 4px; }
+.sydneyStamp { transform: rotate(-8deg); }
+.passportTitle { color: #657843; border-bottom: 1px solid #a6aaa3; font-family: Georgia, serif; font-weight: 600; font-size: clamp(0.875rem, 3.5cqw, 1.2rem); line-height: 1.5; letter-spacing: 0.2em; text-transform: uppercase; }
+.lowerPortrait { background: #fffef8; border: 1px solid #a5a89e; }
+.portraitPhoto { aspect-ratio: 0.68; object-position: 50% 20%; }
+.details { font-family: "Courier New", monospace; font-size: clamp(0.75rem, 2.4cqw, 0.875rem); font-weight: 500; line-height: 1.35; text-transform: uppercase; }
+.details dt { color: #627341; font-size: 0.78em; letter-spacing: 0.08em; margin-bottom: 2px; }
+.details dd { overflow-wrap: anywhere; }
+.documentCodes { border-bottom: 1px solid #a6aaa3; font-size: 0.75em; }
+.documentCodes dd { white-space: nowrap; }
+.nameAnd { font-size: 0.9em; }
+.timezone { font-size: 0.8em; text-transform: none; }
+.machineLine { color: #60695b; font-family: "Courier New", monospace; font-size: clamp(0.5rem, 2cqw, 0.7rem); overflow-wrap: anywhere; letter-spacing: 0.02em; }
+.closing { color: #536043; font-family: var(--font-bg-serif), Georgia, serif; font-size: clamp(0.875rem, 3cqw, 1.1rem); }
+@media (max-width: 380px) {
+  .pageContent { padding: 8% 7% 7%; }
+}

@@ -1,0 +1,10 @@
+.section { background: #e4eadf; color: #4d6035; border-block: 12px solid #a0b18c; }
+.mapPattern { opacity: 0.23; }
+.ticketTitle { color: #62773e; font-weight: 400; }
+.titleLead { font-family: Georgia, serif; font-size: clamp(1.1rem, 3vw, 1.35rem); line-height: 1; text-transform: uppercase; }
+.titleScript { font-family: var(--font-bg-script), cursive; font-size: clamp(1.9rem, 4.5vw, 2.4rem); line-height: 1.05; }
+.flightDivider { color: #819654; }
+.attire { font-family: var(--font-bg-script), cursive; font-size: clamp(2.6rem, 6vw, 3.3rem); font-weight: 400; line-height: 1.15; }
+.description { font-family: Georgia, serif; font-size: 14px; line-height: 1.6; letter-spacing: 0.07em; text-transform: uppercase; text-wrap: balance; }
+.sageSwatch { background: #a0b18c; }
+.silverSwatch { background: linear-gradient(130deg, #9ca7a1 4%, #cbd2ce 33%, #edf0ed 48%, #adb8b2 66%, #87968d); }

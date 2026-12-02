@@ -1,0 +1,523 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-02T19:38:21.345373+00:00",
+  "title": "Design System: Bernie & Glenna",
+  "extensions": {
+    "colorMeta": {
+      "deep-sage": {
+        "role": "primary",
+        "displayName": "Deep Sage",
+        "tonalRamp": [
+          "oklch(15% 0.04 151)",
+          "oklch(27% 0.04 151)",
+          "oklch(38% 0.04 151)",
+          "oklch(49% 0.04 151)",
+          "oklch(61% 0.04 151)",
+          "oklch(72% 0.04 151)",
+          "oklch(84% 0.04 151)",
+          "oklch(95% 0.04 151)"
+        ]
+      },
+      "silver": {
+        "role": "secondary",
+        "displayName": "Silver Foil",
+        "tonalRamp": [
+          "oklch(15% 0.006 165)",
+          "oklch(27% 0.006 165)",
+          "oklch(38% 0.006 165)",
+          "oklch(49% 0.006 165)",
+          "oklch(61% 0.006 165)",
+          "oklch(72% 0.006 165)",
+          "oklch(84% 0.006 165)",
+          "oklch(95% 0.006 165)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Cool Paper",
+        "tonalRamp": [
+          "oklch(15% 0.009 127)",
+          "oklch(27% 0.009 127)",
+          "oklch(38% 0.009 127)",
+          "oklch(49% 0.009 127)",
+          "oklch(61% 0.009 127)",
+          "oklch(72% 0.009 127)",
+          "oklch(84% 0.009 127)",
+          "oklch(95% 0.009 127)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Green Ink",
+        "tonalRamp": [
+          "oklch(15% 0.035 155)",
+          "oklch(27% 0.035 155)",
+          "oklch(38% 0.035 155)",
+          "oklch(49% 0.035 155)",
+          "oklch(61% 0.035 155)",
+          "oklch(72% 0.035 155)",
+          "oklch(84% 0.035 155)",
+          "oklch(95% 0.035 155)"
+        ]
+      },
+      "sage": {
+        "role": "primary",
+        "displayName": "Soft Sage",
+        "tonalRamp": [
+          "oklch(15% 0.035 130)",
+          "oklch(27% 0.035 130)",
+          "oklch(38% 0.035 130)",
+          "oklch(49% 0.035 130)",
+          "oklch(61% 0.035 130)",
+          "oklch(72% 0.035 130)",
+          "oklch(84% 0.035 130)",
+          "oklch(95% 0.035 130)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Sage Rule",
+        "tonalRamp": [
+          "oklch(15% 0.025 130)",
+          "oklch(27% 0.025 130)",
+          "oklch(38% 0.025 130)",
+          "oklch(49% 0.025 130)",
+          "oklch(61% 0.025 130)",
+          "oklch(72% 0.025 130)",
+          "oklch(84% 0.025 130)",
+          "oklch(95% 0.025 130)"
+        ]
+      },
+      "cover-stage": {
+        "role": "neutral",
+        "displayName": "Cover Stage",
+        "tonalRamp": [
+          "oklch(15% 0.035 130)",
+          "oklch(27% 0.035 130)",
+          "oklch(38% 0.035 130)",
+          "oklch(49% 0.035 130)",
+          "oklch(61% 0.035 130)",
+          "oklch(72% 0.035 130)",
+          "oklch(84% 0.035 130)",
+          "oklch(95% 0.035 130)"
+        ]
+      },
+      "passport": {
+        "role": "primary",
+        "displayName": "Passport Sage",
+        "tonalRamp": [
+          "oklch(15% 0.045 143)",
+          "oklch(27% 0.045 143)",
+          "oklch(38% 0.045 143)",
+          "oklch(49% 0.045 143)",
+          "oklch(61% 0.045 143)",
+          "oklch(72% 0.045 143)",
+          "oklch(84% 0.045 143)",
+          "oklch(95% 0.045 143)"
+        ]
+      },
+      "boarding-paper": {
+        "role": "neutral",
+        "displayName": "Boarding Paper",
+        "tonalRamp": [
+          "oklch(15% 0.015 130)",
+          "oklch(27% 0.015 130)",
+          "oklch(38% 0.015 130)",
+          "oklch(49% 0.015 130)",
+          "oklch(61% 0.015 130)",
+          "oklch(72% 0.015 130)",
+          "oklch(84% 0.015 130)",
+          "oklch(95% 0.015 130)"
+        ]
+      },
+      "ticket-stub": {
+        "role": "neutral",
+        "displayName": "Ticket Stub",
+        "tonalRamp": [
+          "oklch(15% 0.025 130)",
+          "oklch(27% 0.025 130)",
+          "oklch(38% 0.025 130)",
+          "oklch(49% 0.025 130)",
+          "oklch(61% 0.025 130)",
+          "oklch(72% 0.025 130)",
+          "oklch(84% 0.025 130)",
+          "oklch(95% 0.025 130)"
+        ]
+      },
+      "entourage-paper": {
+        "role": "neutral",
+        "displayName": "Entourage Paper",
+        "tonalRamp": [
+          "oklch(15% 0.018 130)",
+          "oklch(27% 0.018 130)",
+          "oklch(38% 0.018 130)",
+          "oklch(49% 0.018 130)",
+          "oklch(61% 0.018 130)",
+          "oklch(72% 0.018 130)",
+          "oklch(84% 0.018 130)",
+          "oklch(95% 0.018 130)"
+        ]
+      },
+      "preview-note": {
+        "role": "neutral",
+        "displayName": "RSVP Preview Notice"
+      },
+      "primary-hover": {
+        "role": "primary",
+        "displayName": "Primary Hover",
+        "tonalRamp": [
+          "oklch(15% 0.045 151)",
+          "oklch(27% 0.045 151)",
+          "oklch(38% 0.045 151)",
+          "oklch(49% 0.045 151)",
+          "oklch(61% 0.045 151)",
+          "oklch(72% 0.045 151)",
+          "oklch(84% 0.045 151)",
+          "oklch(95% 0.045 151)"
+        ]
+      },
+      "hero-sage": {
+        "role": "primary",
+        "displayName": "Hero Sage"
+      },
+      "passport-ink": {
+        "role": "neutral",
+        "displayName": "Passport Ink"
+      },
+      "passport-heading": {
+        "role": "primary",
+        "displayName": "Passport Heading"
+      },
+      "countdown-paper": {
+        "role": "neutral",
+        "displayName": "Countdown Paper"
+      },
+      "countdown-ink": {
+        "role": "neutral",
+        "displayName": "Countdown Ink"
+      },
+      "countdown-heading": {
+        "role": "neutral",
+        "displayName": "Countdown Heading"
+      },
+      "countdown-hover": {
+        "role": "primary",
+        "displayName": "Countdown Hover"
+      },
+      "countdown-plane": {
+        "role": "primary",
+        "displayName": "Countdown Plane"
+      },
+      "rsvp-stage": {
+        "role": "neutral",
+        "displayName": "RSVP Stage"
+      },
+      "rsvp-paper": {
+        "role": "neutral",
+        "displayName": "RSVP Paper"
+      },
+      "rsvp-strip": {
+        "role": "neutral",
+        "displayName": "RSVP Metadata Strip"
+      },
+      "rsvp-start": {
+        "role": "neutral",
+        "displayName": "RSVP Start Action"
+      },
+      "rsvp-start-hover": {
+        "role": "neutral",
+        "displayName": "RSVP Start Hover"
+      },
+      "rsvp-perforation": {
+        "role": "neutral",
+        "displayName": "RSVP Perforation"
+      },
+      "rsvp-input": {
+        "role": "neutral",
+        "displayName": "RSVP Field Paper"
+      },
+      "rsvp-input-border": {
+        "role": "neutral",
+        "displayName": "RSVP Field Border"
+      },
+      "dress-code-ink": {
+        "displayName": "Dress-code Ink",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.06 125)",
+          "oklch(27% 0.06 125)",
+          "oklch(38% 0.06 125)",
+          "oklch(49% 0.06 125)",
+          "oklch(61% 0.06 125)",
+          "oklch(72% 0.06 125)",
+          "oklch(84% 0.06 125)",
+          "oklch(95% 0.06 125)"
+        ]
+      },
+      "dress-code-heading": {
+        "displayName": "Dress-code Heading",
+        "role": "primary",
+        "tonalRamp": [
+          "oklch(15% 0.075 120)",
+          "oklch(27% 0.075 120)",
+          "oklch(38% 0.075 120)",
+          "oklch(49% 0.075 120)",
+          "oklch(61% 0.075 120)",
+          "oklch(72% 0.075 120)",
+          "oklch(84% 0.075 120)",
+          "oklch(95% 0.075 120)"
+        ]
+      },
+      "dress-code-route": {
+        "displayName": "Dress-code Route",
+        "role": "primary",
+        "tonalRamp": [
+          "oklch(15% 0.08 120)",
+          "oklch(27% 0.08 120)",
+          "oklch(38% 0.08 120)",
+          "oklch(49% 0.08 120)",
+          "oklch(61% 0.08 120)",
+          "oklch(72% 0.08 120)",
+          "oklch(84% 0.08 120)",
+          "oklch(95% 0.08 120)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Imperial Script names",
+        "purpose": "Local Imperial Script for centered hero names; the original opening cover and closing script remain unchanged."
+      },
+      "headline": {
+        "displayName": "Instrument Serif headings",
+        "purpose": "Local expressive serif for section headings and event details."
+      },
+      "body": {
+        "displayName": "Inter body",
+        "purpose": "Inherited root font variable with Arial fallback; navigation, instructions and forms."
+      },
+      "passport-heading": {
+        "displayName": "Georgia passport heading",
+        "purpose": "Curved introduction and uppercase passport title."
+      },
+      "passport-detail": {
+        "displayName": "Courier New passport metadata",
+        "purpose": "Confirmed wedding fields and decorative machine-readable line."
+      },
+      "countdown-heading": {
+        "displayName": "Imperial Script calendar heading",
+        "purpose": "Save the Date heading remains a keyboard-accessible calendar download action on the pale countdown field."
+      },
+      "countdown-number": {
+        "displayName": "Georgia countdown numerals",
+        "purpose": "Tabular timer values with colon separators and responsive container-relative sizing."
+      },
+      "rsvp-heading": {
+        "displayName": "Inter boarding-pass heading",
+        "purpose": "Bold uppercase ticket header with 0.22em tracking."
+      },
+      "rsvp-title": {
+        "displayName": "Instrument Serif RSVP title",
+        "purpose": "Fluid form and local summary headings."
+      },
+      "dress-code-lead": {
+        "displayName": "Dress Code Lead",
+        "purpose": "Uppercase Georgia lead-in on the supplied ticket."
+      },
+      "dress-code-title": {
+        "displayName": "Dress Code Title",
+        "purpose": "Imperial Script dress-code ticket heading."
+      },
+      "dress-code-attire": {
+        "displayName": "Dress Code Attire",
+        "purpose": "Centered Semi-formal attire designation."
+      },
+      "dress-code-copy": {
+        "displayName": "Dress Code Copy",
+        "purpose": "Readable uppercase Georgia wedding-colour explanation."
+      }
+    },
+    "shadows": [
+      {
+        "name": "passport",
+        "value": "12px 22px 60px #2f422d38, inset 5px 0 9px #263e3840",
+        "purpose": "Bookcloth cover and inner spine."
+      },
+      {
+        "name": "silver-hover",
+        "value": "0 5px 16px #21382933",
+        "purpose": "Cover action hover."
+      },
+      {
+        "name": "hero-passport-sheet",
+        "value": "0 8px 18px #38432f38",
+        "purpose": "Textured hero passport sheet on its sage field; separate from the original opening cover."
+      }
+    ],
+    "motion": [
+      {
+        "name": "opening",
+        "value": "900ms cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "Left-origin rotateY to -100deg, opacity to 0 and scale to 0.94; guarded activation, hidden inert main until completion. Immediate handoff for reduced motion."
+      },
+      {
+        "name": "reveal",
+        "value": "700ms cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "Visible-first once-only viewport reveal: y 16 to 0, opacity 0.8 to 1, viewport amount 0.12. Skipped for reduced motion."
+      },
+      {
+        "name": "control",
+        "value": "180ms",
+        "purpose": "Primary button background, countdown calendar heading colour, and navigation colour/background."
+      },
+      {
+        "name": "silver-hover",
+        "value": "200ms",
+        "purpose": "Cover action shadow."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "countdown-desktop",
+        "value": "864px"
+      }
+    ],
+    "source": {
+      "stylesheet": "styles/wedding.module.css and styles/passport-hero.module.css and styles/countdown.module.css and styles/rsvp.module.css",
+      "components": "components/ and sections/",
+      "scope": "Client-local system with user-requested December 3 passport hero, countdown and boarding-pass RSVP redesigns; original opening and existing fonts preserved.",
+      "rampNote": "Tonal ramps are illustrative synthesized extensions, not additional implemented palette tokens. Frontmatter owns the actual colours.",
+      "assetProvenance": "The upper frame uses assets/bernie-and-glenna.jpg from the questionnaire; the lower frame uses assets/bernie-and-glenna-celebration.webp from user-supplied IMG_8744.jpeg. The user-supplied heart.png becomes transparent assets/passport/heart.webp above the names. New WebPs carry origin sidecars. Five user-supplied paper/stamp PNGs were converted locally to assets/passport/*.webp, preserving stamp transparency; passport.webp was cropped to remove the outer white margin. Matching .webp.json files record provenance. Two separately supplied countdown PNGs became assets/countdown/countdown.webp (paper ticket with world map and barcode) and bg-countdown.webp (repeated travel stamps), with static imports and matching provenance sidecars. Mobile map.webp, barcode.webp and postmark.webp are proportional crops from the original user-supplied countdown.png; each retains its own .webp.json origin sidecar.",
+      "fontPreviewNote": "Snippets declare the actual font families with fallbacks. The host must provide font files for exact font rendering; local invitation fonts are supplied by next/font.",
+      "countdownLayout": "900px maximum; 16px/32px gutters and 48px/64px vertical padding change at 640px. From 864px the original full artwork uses object-contain, native 1297/569 ratio and no minimum-height stretch; absolute live content occupies left 76.7%, padding 9% 3.5% 7%. At <=863px hide the full artwork, use natural-flow full-width content with 28px 20px 24px padding and an object-contain map crop at center 32%. Mobile white ticket has 18px corners and 18px #a0b18c top/bottom bands. Horizontal stub has 32px gap, 12px 20px padding, 1px dashed #a6b399 join and 16px round side notches filled #f7f4e6. Barcode is 44px wide, auto-height and rotated -90deg inside a clipped 160px by 44px frame; postmark is upright, 44px wide and auto-height. Map and separate stub are hidden on desktop. Stamp repeat remains 760px auto at 0.65 opacity.",
+      "countdownBehavior": "Original wedding.datetime target 2027-01-10T13:00:00+08:00 and Date.now wall clock remain unchanged: floor seconds, clamp zero, update every second, two-digit values, initial dashes, Days/Hours/Minutes/Seconds and colon separators. Preserve accessible timer and calendar download.",
+      "rsvpLayout": "Centered single-column 560px maximum at every breakpoint; gutters 16px/32px at 640px; vertical padding 64px/96px at 768px. Warm-white header, form and deadline stub on #e8e7da. Header radius 18px 18px 14px 14px, panels 14px, 1px dashed joins and 14px side cutouts. Form padding 28px 20px/32px at 640px; no ticket shadow.",
+      "rsvpBehavior": "Native preview form in normal page flow, not a Google Forms embed; no URL provided. CTA focuses the name field. Required name and attendance, optional 1000-character note, native and whitespace validation, in-memory draft retention while editing. Summary receives focus; edit returns focus to the name. No network submission or persistence. Confirmed deadline December 30, 2026.",
+      "countdownTypography": "Desktop destinations: Georgia 600 clamp(0.875rem,3.1cqw,1.8rem)/1.2 uppercase; numerals and colons clamp(1.7rem,6.3cqw,3.6rem)/1; unit labels clamp(0.65rem,1.7cqw,0.875rem)/1.5; message title clamp(0.8rem,2cqw,1.1rem)/1.3; body clamp(0.75rem,1.8cqw,1rem)/1.45 with 65ch maximum. At <=863px destinations clamp(0.9rem,4.2cqw,1.4rem); numerals/colons clamp(2rem,9cqw,3.2rem); labels 12px, title/body 14px and body line-height 1.6.",
+      "countdownImageSizing": "Desktop artwork sizes: (min-width: 964px) 900px, (min-width: 864px) calc(100vw - 64px), 1px. Map sizes: (max-width: 863px) calc(100vw - 32px), 1px. Barcode/postmark sizes: 44px. Preserve object-contain and auto-height crop proportions; do not restore the former 350px minimum-height/object-fill frame.",
+      "dressCodeStylesheet": "styles/dress-code.module.css",
+      "dressCodeComponent": "sections/GuestGuide.tsx",
+      "dressCodeLayout": "Separate full-screen section after entourage: flex centered, min-height 100svh, natural content growth; 896px content maximum. Gutters 24px/48px and vertical padding 48px/64px at 768px. Ticket 240px maximum; heading left 13%, top 22%, width 62%. Copy 672px maximum. Swatches 64px/80px with gaps and top margins 32px/40px at 640px. Flight dividers 224px by 28px; upper divider top/bottom margins 20px/24px, attire bottom margin 24px/32px, lower divider top margin 32px/40px, all changing at 640px. Lower divider rotated 180deg. Top and bottom 12px #a0b18c strips distinguish adjacent sections; flat paper without cast shadow.",
+      "dressCodeArtwork": "Static imports assets/dress-code/ticket.webp and world-map.webp from user-supplied artwork. Ticket sizes 240px, auto height. World map fill uses object-cover, opacity 0.23, sizes (min-width: 1400px) 1400px, 100vw. Both have empty alt text. Live semantic heading and colour labels remain separate from decorative artwork.",
+      "dressCodeContent": "The / Dress code; Semi-formal; Dress for a day of love and celebration. Our wedding colours are sage green and metallic silver. Visible swatch labels: Sage green and Metallic silver. Existing content preserved; existing Reveal reduced-motion behavior retained."
+    }
+  },
+  "components": [
+    {
+      "name": "Primary reply action",
+      "kind": "button",
+      "refersTo": "rsvp-primary",
+      "description": "Deep sage local preview action with a 48px minimum target.",
+      "html": "<button class=\"ds-primary\">Preview my reply</button>",
+      "css": ".ds-primary{font-family:Inter,Arial,sans-serif;font-size:16px;line-height:1.6;background:#435d4e;color:#fffef9;border:0;border-radius:3px;min-height:48px;padding:12px 24px;cursor:pointer;transition:background 180ms}.ds-primary:hover{background:#304b3b}.ds-primary:focus-visible{outline:2px solid currentColor;outline-offset:5px}@media(prefers-reduced-motion:reduce){.ds-primary{transition:none}}"
+    },
+    {
+      "name": "Silver opening action",
+      "kind": "button",
+      "refersTo": "button-silver",
+      "description": "Metallic passport action; opening is handled by the application.",
+      "html": "<button class=\"ds-silver\">Open invitation</button>",
+      "css": ".ds-silver{font-family:Inter,Arial,sans-serif;font-size:14px;line-height:1.6;background:linear-gradient(115deg,#c3cbc8,#f2f4f0 45%,#c8d0cb);color:#2f4637;border:0;border-radius:2px;min-height:48px;padding:12px 16px;cursor:pointer;transition:box-shadow 200ms}.ds-silver:hover{box-shadow:0 5px 16px #21382933}.ds-silver:focus-visible{outline:2px solid currentColor;outline-offset:5px}.ds-silver[aria-disabled=true]{cursor:wait}@media(prefers-reduced-motion:reduce){.ds-silver{transition:none}}"
+    },
+    {
+      "name": "Script calendar action",
+      "kind": "button",
+      "refersTo": "button-calendar",
+      "description": "Save the Date is a script heading button on pale stamp paper. Production retains the calendar download; this specimen shows its appearance.",
+      "html": "<div class=\"ds-countdown\"><h2><button type=\"button\" aria-label=\"Save the wedding date to your calendar\">Save the Date</button></h2></div>",
+      "css": ".ds-countdown{background:#f7f4e6;padding:24px;text-align:center}.ds-countdown h2{margin:0;font-family:\"Imperial Script\",cursive;font-size:clamp(2.9rem,7vw,4rem);font-weight:400;line-height:1.2}.ds-countdown button{font:inherit;color:#262d23;background:transparent;border:0;min-height:48px;padding:0 16px;cursor:pointer;transition:color 180ms}.ds-countdown button:hover{color:#627341}.ds-countdown button:focus-visible{outline:2px solid currentColor;outline-offset:5px}@media(prefers-reduced-motion:reduce){.ds-countdown button{transition:none}}"
+    },
+    {
+      "name": "Guest name field",
+      "kind": "input",
+      "refersTo": "rsvp-input",
+      "description": "Pale paper required name field with native validation and visible keyboard focus.",
+      "html": "<div class=\"ds-field\"><label for=\"ds-name\">Your full name *</label><input id=\"ds-name\" name=\"name\" autocomplete=\"name\" required maxlength=\"120\"></div>",
+      "css": ".ds-field{background:#fffef9;color:#30483d;font-family:Inter,Arial,sans-serif}.ds-field label{display:block;margin-bottom:12px;font-size:14px;line-height:1.6}.ds-field input{box-sizing:border-box;width:100%;min-height:48px;padding:12px;color:inherit;background:#f7f8f3;border:1px solid #a7b49e;border-radius:3px;font-family:inherit;font-size:16px;line-height:1.6;caret-color:#435d4e}.ds-field input:focus-visible{outline:2px solid currentColor;outline-offset:5px}"
+    },
+    {
+      "name": "Wedding navigation",
+      "kind": "nav",
+      "description": "Paper desktop navigation with an outlined RSVP link and 44px link targets.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Wedding navigation\"><a href=\"#itinerary\">The day</a><a href=\"#entourage\">Entourage</a><a href=\"#guest-guide\">Guest guide</a><a class=\"ds-nav-reply\" href=\"#rsvp\">RSVP</a></nav>",
+      "css": ".ds-nav{display:flex;flex-wrap:wrap;align-items:center;gap:32px;background:#f4f6f1;color:#30483d;font-family:Inter,Arial,sans-serif;padding:24px;border-bottom:1px solid #bdc7b9}.ds-nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;color:inherit;text-decoration:none;text-underline-offset:5px;font-size:14px;line-height:1.6;transition:color 180ms,background-color 180ms}.ds-nav .ds-nav-reply{border:1px solid #435d4e}.ds-nav a:hover{color:#1d3023;text-decoration:underline}.ds-nav a:focus-visible{outline:2px solid currentColor;outline-offset:5px}@media(prefers-reduced-motion:reduce){.ds-nav a{transition:none}}"
+    },
+    {
+      "name": "RSVP boarding pass",
+      "kind": "custom",
+      "refersTo": "rsvp-form-panel",
+      "description": "Single-column sage boarding pass with warm-white form paper, perforated joins and confirmed deadline. Visual specimen; production keeps native preview validation, draft retention and focus handling.",
+      "html": "<section class=\"ds-rsvp\"><div class=\"ds-ticket\"><header><h2>Boarding pass</h2><div class=\"ds-details\"><p>The wedding of: <strong>Bernie &amp; Glenna</strong></p><p>Destination: <strong>Abuyog, Leyte</strong></p><button type=\"button\">Click here to RSVP</button></div></header><div class=\"ds-panel\"><h3>RSVP: Bernie &amp; Glenna</h3><p class=\"ds-note\">Draft preview: replies are not sent or saved. Please contact Glenna directly to confirm attendance.</p><p>Native name, attendance and optional note fields appear here.</p></div><footer class=\"ds-panel\"><b>RSVP by:</b> <span>DEC <strong>30</strong> 2026</span></footer></div></section>",
+      "css": ".ds-rsvp{background:#e8e7da;color:#30483d;padding:64px 16px;font:16px/1.6 Inter,Arial,sans-serif}.ds-ticket{max-width:560px;margin:auto}.ds-ticket header{background:#fffef9;border-radius:18px 18px 14px 14px}.ds-ticket h2{margin:0;padding:16px;background:#435d4e;color:#fffef9;border-radius:18px 18px 0 0;text-align:center;font-size:clamp(1.1rem,3vw,1.4rem);font-weight:700;letter-spacing:.22em;line-height:1.4;text-transform:uppercase}.ds-details{padding:12px}.ds-details p{background:#f0f1e9;margin:0 0 8px;padding:8px 12px;font-size:12px;line-height:1.6;letter-spacing:.09em;text-transform:uppercase}.ds-details button{width:100%;min-height:44px;padding:8px 12px;border:0;background:#e4eadf;color:#30483d;font:600 13px/1.6 Inter,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;transition:background-color 180ms}.ds-details button:hover{background:#d4dfcd}.ds-details button:focus-visible{outline:2px solid currentColor;outline-offset:5px}.ds-panel{position:relative;background:#fffef9;border-top:1px dashed #959f8d;border-radius:14px;padding:28px 20px}.ds-panel:before,.ds-panel:after{content:\"\";position:absolute;top:-7px;width:14px;height:14px;background:#e8e7da;border-radius:50%;pointer-events:none}.ds-panel:before{left:-7px}.ds-panel:after{right:-7px}.ds-panel h3{font:400 clamp(1.75rem,4vw,2.1rem)/1.15 \"Instrument Serif\",Georgia,serif;margin:0 0 16px}.ds-note{background:#e8eee2;padding:12px 16px;font-size:14px;line-height:24px}.ds-ticket footer{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px 20px;padding:20px 16px}.ds-ticket footer>b{font-size:clamp(1rem,3vw,1.25rem);letter-spacing:.18em;text-transform:uppercase}.ds-ticket footer>span{color:#28352c;font:700 14px \"Courier New\",monospace;letter-spacing:.08em}.ds-ticket footer strong{font:700 2.6rem/1 \"Instrument Serif\",Georgia,serif}@media(min-width:640px){.ds-rsvp{padding-inline:32px}.ds-details{padding:16px}.ds-ticket>.ds-panel:not(footer){padding:32px}.ds-ticket footer{column-gap:32px}}@media(min-width:768px){.ds-rsvp{padding-block:96px}}@media(prefers-reduced-motion:reduce){.ds-details button{transition:none}}"
+    },
+    {
+      "name": "Passport metadata",
+      "kind": "custom",
+      "description": "Live document typography and confirmed fields from the centered 560px passport hero. This text-only specimen omits the supplied paper, photo and stamp images; production uses their static imports.",
+      "html": "<section class=\"ds-passport\"><h2>Passport to marriage</h2><dl class=\"ds-codes\"><div><dt>Type</dt><dd>Wedding</dd></div><div><dt>Code</dt><dd>PHL</dd></div><div><dt>Date</dt><dd>100127</dd></div></dl><dl class=\"ds-fields\"><div><dt>Names</dt><dd>Bernie Almedora Manatad<br>&amp; Glenna Denn Lopez Reas</dd></div><div><dt>Date</dt><dd><time datetime=\"2027-01-10\">10 January 2027</time></dd></div><div><dt>Time</dt><dd>1:00 PM <span>(Philippine time)</span></dd></div><div><dt>Ceremony</dt><dd>St. Francis Xavier Parish Church<br>Buntay, Abuyog, Leyte</dd></div></dl></section>",
+      "css": ".ds-passport{container-type:inline-size;max-width:560px;padding:24px;color:#252b27;font-size:clamp(.75rem,2.4cqw,.875rem)}.ds-passport h2{margin:0 0 12px;padding-bottom:8px;border-bottom:1px solid #a6aaa3;color:#657843;font-family:Georgia,serif;font-size:clamp(.875rem,3.5cqw,1.2rem);font-weight:600;line-height:1.5;letter-spacing:.2em;text-transform:uppercase;text-align:center}.ds-passport dl{margin:0;font-family:\"Courier New\",monospace;font-size:inherit;font-weight:500;line-height:1.35;text-transform:uppercase}.ds-passport .ds-codes{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:8px;padding-bottom:8px;border-bottom:1px solid #a6aaa3;font-size:.75em}.ds-passport .ds-codes dd{white-space:nowrap}.ds-passport dt{margin-bottom:2px;color:#627341;font-size:.78em;letter-spacing:.08em}.ds-passport dd{margin:0;overflow-wrap:anywhere}.ds-fields>div+div{margin-top:8px}.ds-passport span{font-size:.8em;text-transform:none}"
+    },
+    {
+      "name": "Countdown ticket text",
+      "kind": "custom",
+      "description": "Live countdown typography and responsive content geometry. This text-only specimen omits decorative ticket, map, barcode and postmark assets; production uses the proportional static imports and separate mobile stub documented in source.countdownLayout. Values are static samples, not the running timer.",
+      "html": "<section class=\"ds-countdown-ticket\"><div class=\"ds-countdown-copy\"><p class=\"ds-destinations\">Australia → Philippines</p><div class=\"ds-countdown-values\"><div><span>00</span><small>Days</small></div><div><span>00</span><small>Hours</small></div><div><span>00</span><small>Minutes</small></div><div><span>00</span><small>Seconds</small></div></div><h3>A passport to forever</h3><p class=\"ds-countdown-message\">From <strong>Australia to the Philippines</strong>, our next destination is a lifetime together. We would love for you to be part of this special day.</p></div></section>",
+      "css": ".ds-countdown-ticket{container-type:inline-size;position:relative;width:100%;max-width:900px;aspect-ratio:1297/569;color:#62694f;background:#fff;font:16px/1.6 Inter,Arial,sans-serif}.ds-countdown-copy{box-sizing:border-box;position:absolute;inset:0 auto 0 0;width:76.7%;padding:9% 3.5% 7%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}.ds-destinations{margin:0 0 12px;font:600 clamp(.875rem,3.1cqw,1.8rem)/1.2 Georgia,serif;text-transform:uppercase}.ds-countdown-values{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;width:100%;max-width:460px;margin-bottom:16px;font-family:Georgia,serif;font-variant-numeric:tabular-nums}.ds-countdown-values>div{position:relative}.ds-countdown-values span{display:block;font-size:clamp(1.7rem,6.3cqw,3.6rem);line-height:1}.ds-countdown-values>div:not(:last-child):after{content:\":\";position:absolute;right:-.12em;top:0;font-size:clamp(1.7rem,6.3cqw,3.6rem);line-height:1}.ds-countdown-values small{display:block;margin-top:4px;font-size:clamp(.65rem,1.7cqw,.875rem);line-height:1.5}.ds-countdown-copy h3{margin:0 0 8px;font-size:clamp(.8rem,2cqw,1.1rem);font-weight:700;line-height:1.3;text-transform:uppercase}.ds-countdown-message{margin:0;max-width:65ch;font-size:clamp(.75rem,1.8cqw,1rem);line-height:1.45}@media(max-width:863px){.ds-countdown-ticket{aspect-ratio:auto;overflow:hidden;border-radius:18px;border-block:18px solid #a0b18c}.ds-countdown-copy{position:relative;inset:auto;width:100%;padding:28px 20px 24px}.ds-destinations{font-size:clamp(.9rem,4.2cqw,1.4rem)}.ds-countdown-values span,.ds-countdown-values>div:not(:last-child):after{font-size:clamp(2rem,9cqw,3.2rem)}.ds-countdown-values small{font-size:12px}.ds-countdown-copy h3,.ds-countdown-message{font-size:14px}.ds-countdown-message{line-height:1.6}}"
+    },
+    {
+      "name": "Dress-code guide",
+      "kind": "custom",
+      "description": "Text and swatch specimen of the separate full-screen guide. Supplied ticket and world-map raster artwork are omitted from this self-contained preview; production retains both static imports and decorative plane icons.",
+      "html": "<section class=\"ds-dress-guide\"><div class=\"ds-dress-content\"><h2><span>The</span>Dress code</h2><div class=\"ds-dress-route\"><svg viewBox=\"0 0 280 28\" fill=\"none\" aria-hidden=\"true\"><path d=\"M18 14C44-3 60 31 87 14S130-3 157 14S200 31 227 14S260-1 276 14\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\" stroke-linecap=\"round\"/></svg></div><p class=\"ds-dress-attire\">Semi-formal</p><p class=\"ds-dress-copy\">Dress for a day of love and celebration. Our wedding colours are sage green and metallic silver.</p><div class=\"ds-dress-swatches\"><div><span class=\"ds-dress-sage\" aria-hidden=\"true\"></span>Sage green</div><div><span class=\"ds-dress-silver\" aria-hidden=\"true\"></span>Metallic silver</div></div><div class=\"ds-dress-route ds-dress-reverse\"><svg viewBox=\"0 0 280 28\" fill=\"none\" aria-hidden=\"true\"><path d=\"M18 14C44-3 60 31 87 14S130-3 157 14S200 31 227 14S260-1 276 14\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\" stroke-linecap=\"round\"/></svg></div></div></section>",
+      "css": ".ds-dress-guide{display:flex;align-items:center;justify-content:center;min-height:100svh;padding:48px 24px;background:#e4eadf;color:#4d6035;border-block:12px solid #a0b18c;font:16px/1.6 Inter,Arial,sans-serif}.ds-dress-content{width:100%;max-width:896px;margin:auto;text-align:center}.ds-dress-guide h2{max-width:240px;margin:auto;color:#62773e;font:400 clamp(1.9rem,4.5vw,2.4rem)/1.05 \"Imperial Script\",cursive}.ds-dress-guide h2 span{display:block;font:400 clamp(1.1rem,3vw,1.35rem)/1 Georgia,serif;text-transform:uppercase}.ds-dress-route{width:224px;max-width:100%;height:28px;margin:20px auto;color:#819654}.ds-dress-route svg{width:100%;height:100%}.ds-dress-attire{margin:0 0 24px;font:400 clamp(2.6rem,6vw,3.3rem)/1.15 \"Imperial Script\",cursive}.ds-dress-copy{max-width:672px;margin:auto;font:14px/1.6 Georgia,serif;letter-spacing:.07em;text-transform:uppercase;text-wrap:balance}.ds-dress-swatches{display:flex;justify-content:center;gap:32px;margin-top:32px;font-size:14px}.ds-dress-swatches span{display:block;width:64px;height:64px;margin:0 auto 8px;border-radius:50%}.ds-dress-sage{background:#a0b18c}.ds-dress-silver{background:linear-gradient(130deg,#9ca7a1 4%,#cbd2ce 33%,#edf0ed 48%,#adb8b2 66%,#87968d)}.ds-dress-reverse{margin-top:32px;margin-bottom:0;transform:rotate(180deg)}@media(min-width:640px){.ds-dress-route{margin-block:24px}.ds-dress-attire{margin-bottom:32px}.ds-dress-reverse{margin-top:40px;margin-bottom:0}.ds-dress-swatches{gap:40px;margin-top:40px}.ds-dress-swatches span{width:80px;height:80px}}@media(min-width:768px){.ds-dress-guide{padding:64px 48px}}"
+    }
+  ],
+  "narrative": {
+    "northStar": "A passport to forever",
+    "overview": "The client's romantic passport and travel theme takes its cue from Australia to the Philippines. Sage bookcloth, silver foil, cool paper, script names and destination stamps create a keepsake invitation. The current draft is code-led and grounded in the supplied questionnaire. Its centered 560px passport hero follows the user's December 3 screenshot and supplied paper/stamp assets, with two supplied couple photos and confirmed live metadata.\n\nThe passport cover introduces the experience; paper sections carry the practical information. Travel geometry recurs through dashed routes, a perforated boarding pass and a destination stamp. The separately requested countdown redesign pairs a pale repeated-stamp field with supplied ticket artwork and live Georgia timer text; the script Save the Date heading retains the calendar download. This system belongs only to this client and does not define the marketing site or other invitations. The RSVP is a separate centered 560px vertical boarding pass with a sage header, metadata strips, perforated white form paper and December 30, 2026 deadline stub. It retains the native preview-only form and focus handling; no Google Form URL was supplied. The countdown reflows below 864px into full-width live text over the proportional map crop and a horizontal barcode/postmark stub; desktop retains the original native-ratio ticket.",
+    "keyCharacteristics": [
+      "Sage and silver keepsake materials.",
+      "Expressive script names with restrained serif headings.",
+      "Paper sections with generous spacing and fine rules.",
+      "Travel motifs tied to the confirmed destination.",
+      "Clear, accessible guest actions and honest preview states."
+    ],
+    "rules": [
+      {
+        "name": "The Material Rule",
+        "body": "Use the existing green paper family for section separation and reserve silver gradients for the cover action and attire swatch.",
+        "section": "colors"
+      },
+      {
+        "name": "The Readable Detail Rule",
+        "body": "Keep essential instructions, form labels and long copy out of the decorative script.",
+        "section": "typography"
+      }
+    ],
+    "dos": [
+      "Do preserve the client's sage and metallic silver passport theme.",
+      "Do use script for names and serif for expressive headings, with readable body copy.",
+      "Do retain at least 44px interaction targets, visible focus and reduced-motion alternatives.",
+      "Do preserve the hidden, inert main-content handoff until opening completes.",
+      "Do keep the RSVP preview explicitly network-free and unsubmitted.",
+      "Do preserve the supplied photograph's provenance and responsive sizing.",
+      "Do preserve the supplied countdown artwork, responsive ticket text and original wall-clock timer behavior.",
+      "Do preserve the vertical RSVP ticket, confirmed deadline, editable local preview and honest unsubmitted state.",
+      "Do reflow the countdown at 863px and below, preserving cropped artwork proportions and the upright postmark; retain the original native-ratio ticket from 864px."
+    ],
+    "donts": [
+      "Don't invent relationship history, stock travel photographs or unconfirmed event details.",
+      "Don't treat the music search link as background audio.",
+      "Don't hide essential information behind an animation's initial state.",
+      "Don't move this client's styling into shared global theme files."
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+.section { background: #f7f4e6; color: #62694f; }
+.stampBackground { background-repeat: repeat; background-size: 760px auto; opacity: 0.65; }
+.headingPlane { color: #7b8e56; }
+.heading { color: #262d23; font-family: var(--font-bg-script), cursive; font-size: clamp(2.9rem, 7vw, 4rem); font-weight: 400; line-height: 1.2; }
+.heading button { transition: color 180ms; }
+.heading button:hover { color: #627341; }
+.ticket { container-type: inline-size; aspect-ratio: 1297 / 569; }
+.content { position: absolute; inset: 0 auto 0 0; width: 76.7%; padding: 9% 3.5% 7%; }
+.mobileMap, .mobileStub { display: none; }
+.destinations { font-family: Georgia, serif; font-weight: 600; font-size: clamp(0.875rem, 3.1cqw, 1.8rem); line-height: 1.2; text-transform: uppercase; }
+.destinations svg { width: clamp(20px, 4cqw, 36px); height: auto; }
+.numbers { font-family: Georgia, serif; font-variant-numeric: tabular-nums; }
+.unit { position: relative; }
+.unit:not(:last-child)::after { content: ":"; position: absolute; right: -0.12em; top: 0; font-size: clamp(1.7rem, 6.3cqw, 3.6rem); line-height: 1; }
+.number { font-size: clamp(1.7rem, 6.3cqw, 3.6rem); font-weight: 400; line-height: 1; }
+.unitLabel { font-family: Georgia, serif; font-size: clamp(0.65rem, 1.7cqw, 0.875rem); line-height: 1.5; }
+.messageTitle { font-size: clamp(0.8rem, 2cqw, 1.1rem); font-weight: 700; line-height: 1.3; text-transform: uppercase; }
+.message { max-width: 65ch; font-size: clamp(0.75rem, 1.8cqw, 1rem); line-height: 1.45; }
+@media (max-width: 863px) {
+  .ticket { aspect-ratio: auto; overflow: hidden; background: #fff; border-radius: 18px; border-block: 18px solid #a0b18c; }
+  .desktopArtwork { display: none; }
+  .content { position: relative; inset: auto; width: 100%; padding: 28px 20px 24px; }
+  .mobileMap { display: block; object-position: center 32%; }
+  .mobileStub { display: flex; border-top: 1px dashed #a6b399; }
+  .mobileStub::before, .mobileStub::after { content: ""; position: absolute; top: -8px; width: 16px; height: 16px; border-radius: 50%; background: #f7f4e6; }
+  .mobileStub::before { left: -8px; }
+  .mobileStub::after { right: -8px; }
+  .destinations { font-size: clamp(0.9rem, 4.2cqw, 1.4rem); }
+  .number, .unit:not(:last-child)::after { font-size: clamp(2rem, 9cqw, 3.2rem); }
+  .unitLabel { font-size: 12px; }
+  .messageTitle { font-size: 14px; }
+  .message { font-size: 14px; line-height: 1.6; }
+}
+@media (prefers-reduced-motion: reduce) { .heading button { transition: none; } }
