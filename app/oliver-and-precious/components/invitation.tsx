@@ -38,6 +38,12 @@ export default function Invitation() {
   const menuButton = useRef<HTMLButtonElement>(null);
   const reduceMotion = useReducedMotion();
   const controlsOpacity = useMotionValue(0);
+  const returnToEnvelope = useCallback(() => {
+    setMenuOpen(false);
+    history.replaceState(null, "", `${location.pathname}${location.search}`);
+    window.scrollTo({ top: 0, behavior: "instant" });
+    setOpeningScreen(true);
+  }, []);
 
   useEffect(() => {
     // Persist the final opacity instead of cancelling a native fill back to 0.
@@ -221,7 +227,7 @@ export default function Invitation() {
                 <WoodlandBackdrop src={page.id === "the-day" ? media.venueBackground : undefined} />
               )}
               {page.id === "home" && <InvitationArtwork />}
-              {["our-story", "gifts"].includes(page.id) && <PaperTexture />}
+              {page.id === "our-story" && <PaperTexture />}
               {page.id === "entourage" && <div className="pointer-events-none absolute inset-0 opacity-35" aria-hidden="true"><PaperTexture /></div>}
               {page.id === "entourage" && <PartyFlowerCorners />}
               {page.id === "gifts" && <GiftLaceCorners />}
@@ -237,7 +243,7 @@ export default function Invitation() {
             </InvitationSection>
           ))}
         </main>
-        <InvitationFooter onBackToTop={() => goTo("home")} revealReady={!openingScreen} />
+        <InvitationFooter onBackToEnvelope={returnToEnvelope} revealReady={!openingScreen} />
         <MusicControl audio={music} />
       </div>
       {openingScreen && (

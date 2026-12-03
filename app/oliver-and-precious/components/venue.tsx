@@ -14,15 +14,15 @@ export function Venue({ reception = false }: { reception?: boolean }) {
     >
       <div className="flex shrink-0 flex-col items-center gap-3 [@media(max-width:700px)]:gap-2">
         <div
-          className="op-venue-art h-[140px] w-[210px] max-w-full shrink-0 [@media(max-width:700px)]:h-[120px] [@media(max-width:700px)]:w-[180px]"
+          className={`${reception ? "op-venue-pavilion" : ""} op-venue-art h-[140px] w-[210px] max-w-full shrink-0 [@media(max-width:700px)]:h-[120px] [@media(max-width:700px)]:w-[180px]`}
         >
           <Image
             src={reception ? media.receptionVenue : media.ceremonyVenue}
             alt={reception
               ? "Line illustration of Cove Garden's Talisay Pavillion reception venue"
-              : "Line illustration of the Cove Garden ceremony pavilion"}
+              : "Line illustration of Cove Garden's seaside lawn ceremony location"}
             sizes="(max-width: 700px) 180px, 210px"
-            className="block h-full w-full object-contain"
+            className="block h-full w-full object-contain mix-blend-multiply"
           />
         </div>
         <p className="op-label">

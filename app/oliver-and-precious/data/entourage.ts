@@ -8,5 +8,8 @@ export const entourage = {
     { name: "Welver N. Tangunan" },
     { name: "Josiebel M. Tangunan" },
   ] satisfies EntourageName[],
-  officiatingMinister: null as string | null,
+  officiatingMinisters: [
+    { name: "Pastor Presco C. Estrada Jr." },
+    { name: "Pastor Hyre N. Tangonan" },
+  ] satisfies EntourageName[],
 };

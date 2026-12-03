@@ -7,8 +7,8 @@ export function entouragePages(): InvitationPage[] {
     <div className="op-parents-page flex flex-col items-center gap-8 sm:gap-10">
       <h2 className="op-party-heading">Wedding Party</h2>
       <div className="grid w-full max-w-[680px] grid-cols-2 items-start gap-5 sm:gap-10">
-        <PartyGroup title="Groom" names={[{ name: wedding.groom }]} />
-        <PartyGroup title="Bride" names={[{ name: wedding.bride }]} />
+        <PartyGroup title="The Groom" names={[{ name: wedding.groom }]} />
+        <PartyGroup title="The Bride" names={[{ name: wedding.bride }]} />
       </div>
       <svg viewBox="0 0 220 32" fill="none" aria-hidden="true" className="h-8 w-[190px] text-[var(--op-pink-ink)] opacity-75 sm:w-[220px]">
         <path d="M8 16h64m76 0h64" stroke="currentColor" strokeWidth="0.7" />
@@ -20,7 +20,7 @@ export function entouragePages(): InvitationPage[] {
         <PartyGroup title="Parents of the Groom" names={entourage.groomParents.length ? entourage.groomParents : [{ name: "To be announced" }]} />
         <PartyGroup title="Parents of the Bride" names={entourage.brideParents} />
       </div>
-      <PartyGroup title="Officiating Minister" names={[{ name: entourage.officiatingMinister || "To be announced" }]} />
+      <PartyGroup title="Officiating Ministers" names={entourage.officiatingMinisters} />
     </div>
   ) }];
 }

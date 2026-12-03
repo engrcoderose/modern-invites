@@ -3,7 +3,7 @@ import type { ReactNode } from "react";
 export type InvitationPage = {
   id: string;
   label: string;
-  tone?: "butter" | "celery" | "sage" | "blush" | "lavender" | "woodland" | "ivory" | "lace";
+  tone?: "butter" | "celery" | "sage" | "blush" | "lavender" | "woodland" | "ivory" | "lace" | "white" | "off-white";
   content: ReactNode;
 };
 export type InvitationActions = {

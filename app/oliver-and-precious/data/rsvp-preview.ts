@@ -2,5 +2,5 @@
 export const rsvpPreview = {
   householdName: "Reyes Household · Sample",
   guests: ["Alex Reyes", "Jamie Reyes"],
-  notice: "Preview only. Try the sample invitation below. No replies are sent or saved.",
+  notice: "Preview only · No replies are sent or saved.",
 };

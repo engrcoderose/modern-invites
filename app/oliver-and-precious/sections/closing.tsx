@@ -1,9 +1,11 @@
 "use client";
 
 import type { InvitationPage } from "./types";
+import Image from "next/image";
 import { FaqStationery } from "../components/faq-stationery";
-import { Ornament } from "../components/artwork";
 import RsvpFlow from "../components/rsvp-flow";
+import { wedding } from "../data";
+import { media } from "../data/media";
 
 export function closingPages(): InvitationPage[] {
   return [
@@ -16,22 +18,15 @@ export function closingPages(): InvitationPage[] {
     {
       id: "rsvp",
       label: "RSVP",
-      tone: "lavender",
+      tone: "white",
       content: (
-        <div className="op-rsvp-page relative">
-          <div className="op-rsvp-plaque relative mx-auto mb-7 w-[245px] max-w-[85%] px-7 py-5">
-            <div
-              className="pointer-events-none absolute -top-3 inset-x-0 flex justify-center"
-              aria-hidden="true"
-            >
-              <Ornament className="h-6 w-[76px] rounded-full bg-[var(--op-pink-soft)] px-2 text-[var(--op-pink)]" />
-            </div>
-            <h2 className="whitespace-nowrap text-center">Kindly Reply</h2>
-          </div>
-          <div className="op-rsvp-card py-[30px] px-[35px] [@media(max-width:700px)]:px-[22px]">
-            <p className="op-body">
-              Find your invitation to let us know if you can join us.
-            </p>
+        <div className="op-rsvp-page relative flex flex-col items-center gap-7">
+          <h2 className="op-rsvp-heading text-center">RSVP</h2>
+          <div className="op-rsvp-card w-full px-[35px] py-[30px] [@media(max-width:700px)]:px-[22px]">
+            <Image src={media.monogram} alt="Oliver & Precious monogram" width={96} height={96} className="mx-auto mb-4 block size-24" />
+            {wedding.rsvpDeadline && <p className="text-sm uppercase leading-[1.8] tracking-[0.04em]">
+              We kindly ask our guests to give their answer before <span className="block font-semibold">{wedding.rsvpDeadline}</span>
+            </p>}
             <RsvpFlow />
           </div>
         </div>

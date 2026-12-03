@@ -17,7 +17,7 @@ export function detailPages({ copyHashtag, copied, copyError }: InvitationAction
     {
       id: "gifts",
       label: "A Note on Gifts",
-      tone: "ivory",
+      tone: "white",
       content: (
         <div className="op-gifts-page flex flex-col items-center gap-4 [@media(max-height:740px)]:gap-2">
           <span aria-hidden="true" className="op-gift-illustration mb-3 block aspect-[660/425] w-[180px] max-w-full sm:w-[220px]" style={{ maskImage: `url(${giftBoxes.src})`, WebkitMaskImage: `url(${giftBoxes.src})` }} />

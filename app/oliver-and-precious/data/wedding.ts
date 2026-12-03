@@ -8,6 +8,10 @@ export const wedding = {
   title: "Oliver & Precious",
   openingCaption: "Together with our families",
   invitationMessage: "We invite you to join in the celebration of our marriage",
+  invitationVerse: {
+    text: "He has made everything beautiful in its time.",
+    reference: "Ecclesiastes 3:11",
+  },
   bride: "Precious Josiebel Duane Lyn M. Tangunan",
   groom: "Oliver E. Bartolome",
   brideShort: "Precious",
@@ -42,7 +46,7 @@ export const wedding = {
   galleryPhotos: [] as Photo[],
   hashtag: null as string | null,
   music: null as { src: string | null; title: string; artist: string } | null,
-  rsvpDeadline: null as string | null,
+  rsvpDeadline: "February 18, 2027" as string | null,
   contact: null as { name: string; href: string; label: string } | null,
   // Enable only after the owner provisions this event and its guest list.
   rsvpEnabled: false,
@@ -56,33 +60,34 @@ export const wedding = {
     registryUrl: null as string | null,
     registryQr: null as string | null,
   },
+  thankYou: {
+    title: "Thank you!",
+    introduction: "We are so grateful for your love, support, and the many ways you have been part of our journey.",
+    giftMessage: "If you feel called to give a little something, a contribution to our future would mean so much.",
+    qrInstruction: "Scan this QR to send a gift.",
+    closingMessage: "We look forward to sharing this special occasion with you.",
+    signOff: "With Love,",
+  },
 };
 
 export const attireDetails = {
   title: "The Finer Details",
-  guideTitle: "Attire Guide",
-  introduction: "We look forward to celebrating in style with our loved ones. We invite you to dress in accordance with our wedding palette.",
+  introduction: "Join us in formal attire.\nPlease follow our palette.",
   groups: [
     {
-      id: "guests",
-      title: "Guests",
-      formality: "Semi-formal",
-      colorRequest: "Beige and light brown colors",
-      imageAlt: "Illustrated guest attire: beige and light brown Filipiniana dresses and barong shirts, with matching neutral color swatches",
-    },
-    {
-      id: "sponsors",
-      title: "Principal Sponsors",
+      id: "guests-and-sponsors",
+      title: "Guests & Principal Sponsors",
       formality: "Formal",
-      colorRequest: "Shades of blue",
-      imageAlt: "Illustrated principal sponsor attire: formal blue Filipiniana dresses, barong and suit, with blue color swatches",
+      women: "Pastel colors with a touch of Filipiniana",
+      men: "Shades of beige barong with black pants",
+      imageAlt: "Formal wedding attire for guests and principal sponsors: pastel blush and sage Filipiniana gowns, beige barong with black pants, and matching palette swatches",
     },
   ],
 };
 
 export const timeline = [
-  { time: "2:30 PM", title: "Guest Arrival", detail: "Please arrive and settle in before the ceremony." },
-  { time: "3:00–5:00 PM", title: "Wedding Ceremony", detail: "Cove Garden, Cagayan de Oro" },
-  { time: "6:00 PM", title: "Refreshments & Cocktail Hour", detail: "Enjoy refreshments as we begin the celebration." },
-  { time: "7:00–9:00 PM", title: "Reception", detail: "Cove Garden (Talisay Pavillion)" },
+  { time: "2:30 PM", title: "Guest Arrival" },
+  { time: "3:00 PM", title: "Wedding Ceremony" },
+  { time: "5:00 PM", title: "Refreshments & Cocktail Hour" },
+  { time: "7:00 PM", title: "Reception" },
 ];

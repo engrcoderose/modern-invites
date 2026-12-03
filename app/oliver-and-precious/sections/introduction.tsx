@@ -18,7 +18,7 @@ export function introductionPages(): InvitationPage[] {
       tone: "ivory",
       content: (
         <div className="op-opening-layout flex flex-1 flex-col">
-          <div className="op-opening-panel relative flex flex-1 min-h-[420px] flex-col items-center justify-center gap-5 px-10 pb-12 pt-32 text-center [@media(max-width:700px)]:gap-5 [@media(max-width:700px)]:px-7">
+          <div className="op-opening-panel relative flex min-h-[420px] flex-1 flex-col items-center justify-center gap-6 px-10 py-24 text-center [@media(max-width:700px)]:px-7">
             <div data-op-reveal className="op-opening-logo relative aspect-square h-[clamp(110px,18svh,170px)] shrink-0 overflow-hidden">
               <Image
                 src={media.illustration}
@@ -29,11 +29,15 @@ export function introductionPages(): InvitationPage[] {
                 draggable={false}
               />
             </div>
-            <h1 className="op-opening-names flex w-full flex-col items-center text-[var(--op-invitation-ink)]">
-              <span>{wedding.groom}</span><span className="text-[0.65em]">and</span><span>{wedding.bride}</span>
+            <h1 className="op-couple-names flex w-full max-w-[800px] flex-col items-center text-[var(--op-invitation-ink)]">
+              <span>{wedding.groom}</span><span className="my-2 text-[0.45em] tracking-[0.08em]">and</span><span>{wedding.bride}</span>
             </h1>
-            <p className="max-w-[340px] text-[15px] leading-relaxed [@media(max-width:700px)]:text-[14px]">
+            <p className="max-w-[400px] text-[11px] uppercase leading-[1.8] tracking-[0.1em] sm:text-xs">
               {wedding.invitationMessage}
+            </p>
+            <p className="max-w-[400px] text-[11px] uppercase leading-[1.8] tracking-[0.08em] text-[var(--op-invitation-ink)] sm:text-xs">
+              {wedding.invitationVerse.text}
+              <span className="mt-1 block">{wedding.invitationVerse.reference}</span>
             </p>
             <p className="op-script-heading !text-[34px] text-[var(--op-invitation-ink)] [@media(max-width:700px)]:!text-[28px]">
               {wedding.date}
@@ -51,7 +55,7 @@ export function introductionPages(): InvitationPage[] {
       tone: "woodland",
       content: (
         <div className="op-venues px-8 py-9 [@media(max-width:700px)]:flex [@media(max-width:700px)]:min-h-full [@media(max-width:700px)]:flex-col [@media(max-width:700px)]:px-3 [@media(max-width:700px)]:py-3">
-          <h2 className="sr-only">The Wedding Venue</h2>
+          <h2 className="op-location-heading mb-8 text-center">Location Guide</h2>
           <div className="grid grid-cols-2 gap-12 [@media(max-width:700px)]:flex-1 [@media(max-width:700px)]:grid-cols-1 [@media(max-width:700px)]:grid-rows-[repeat(2,minmax(min-content,1fr))] [@media(max-width:700px)]:gap-6">
             <Venue />
             <Venue reception />

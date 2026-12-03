@@ -23,7 +23,7 @@ import {
 import { wedding } from "../data";
 import { Ornament } from "./artwork";
 import RsvpPreview from "./rsvp-preview";
-import { buttonClass, inputClass, labelClass } from "./rsvp-form-styles";
+import { buttonClass, inputClass, labelClass, searchInputClass } from "./rsvp-form-styles";
 
 const eventSlug = wedding.slug;
 
@@ -324,21 +324,19 @@ function ActiveRsvpFlow() {
           void findInvitation();
         }}
       >
-        <label className="block text-center text-[10px] uppercase leading-relaxed tracking-[0.16em]">
-          Full Name
-          <span className="mt-1 block text-[11px] normal-case tracking-normal">
-            Enter your first and last name
-          </span>
+        <label className="block text-center text-xs leading-relaxed">
+          Please write your full name
           <input
             required
             autoComplete="name"
             type="text"
+            placeholder="Your full name"
             minLength={3}
             maxLength={150}
             value={controller.fullName}
             onChange={(event) => controller.updateFullName(event.target.value)}
             disabled={busy}
-            className="mt-3 w-full border-0 border-b border-[#8c997f] bg-transparent px-0 py-3 text-center text-base normal-case tracking-normal text-[var(--op-ink)] focus:outline-none focus:ring-1 focus:ring-[var(--op-olive)] disabled:opacity-60"
+            className={searchInputClass}
           />
         </label>
         <ErrorMessage message={controller.searchError} />
@@ -346,13 +344,13 @@ function ActiveRsvpFlow() {
           ref={searchButton}
           type="submit"
           disabled={busy || controller.fullName.trim().length < 3}
-          className="op-button op-button-solid relative flex min-h-14 w-full items-center justify-center px-10 py-4 text-center disabled:opacity-50"
+          className="op-button op-button-solid flex min-h-14 w-full items-center justify-center gap-3 px-4 py-4 text-center disabled:opacity-50"
         >
           {busy ? "Finding your invitation…" : "Find my invitation"}
           {busy ? (
-            <LoaderCircle className="absolute right-4 size-4 animate-spin" aria-hidden="true" />
+            <LoaderCircle className="size-4 shrink-0 animate-spin" aria-hidden="true" />
           ) : (
-            <Search className="absolute right-4" size={16} aria-hidden="true" />
+            <Search className="shrink-0" size={16} aria-hidden="true" />
           )}
         </button>
       </form>
@@ -414,7 +412,7 @@ function ActiveRsvpFlow() {
         <Ornament className="op-ornament" />
         <p className="op-label">{wedding.title}</p>
         <h2 id="op-rsvp-dialog-title" className="op-heading">
-          Kindly Reply
+          RSVP
         </h2>
         {hasParty && controller.party && controller.selectedMatch && (
           <PartyReply
@@ -435,13 +433,12 @@ export default function RsvpFlow() {
   return (
     <div className="mt-7 space-y-6">
       <p role="status" className="op-body">RSVP is not yet open. Please check back here to confirm your attendance once the form becomes available.</p>
-      <label className="block text-center text-[10px] uppercase leading-relaxed tracking-[0.16em]">
-        Full Name
-        <span className="mt-1 block text-[11px] normal-case tracking-normal">Enter your first and last name</span>
-        <input disabled autoComplete="name" className="mt-3 w-full border-0 border-b border-[#8c997f] bg-transparent px-0 py-3 text-center text-base normal-case tracking-normal text-[var(--op-ink)] disabled:opacity-60" />
+      <label className="block text-center text-xs leading-relaxed">
+        Please write your full name
+        <input disabled autoComplete="name" placeholder="Your full name" className={searchInputClass} />
       </label>
-      <button disabled className="op-button op-button-solid relative flex min-h-14 w-full items-center justify-center px-10 py-4 text-center disabled:opacity-50">
-        Find my invitation<Search className="absolute right-4" size={16} aria-hidden="true" />
+      <button disabled className="op-button op-button-solid flex min-h-14 w-full items-center justify-center gap-3 px-4 py-4 text-center disabled:opacity-50">
+        Find my invitation<Search className="shrink-0" size={16} aria-hidden="true" />
       </button>
     </div>
   );

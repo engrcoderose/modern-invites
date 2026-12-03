@@ -3,13 +3,13 @@
 import { useEffect, type RefObject } from "react";
 
 const copyTargets = [
-  "h1", "h2", "h3", "p", ".op-party-group", ".op-faq-disclosure",
+  "h1", "h2", "h3", "p", ".op-party-group", ".op-faq-item",
   ".op-countdown-frame", "button", "a.op-button", "a.op-map", "label",
   "ol > li", "ul[aria-label]", "figure", "img", "svg[aria-hidden]",
   ".op-gift-illustration", "[data-op-reveal]",
 ].join(",");
-const artTargets = ".op-invitation-lace, .op-gumamela, .op-gift-lace, .op-party-flower, .op-attire-flowers, .op-attire-lace, .op-faq-trims";
-const illustrationTargets = ".op-venue-art img, .op-gift-illustration, .op-opening-logo, .op-invitation-lace, .op-gumamela, .op-party-flower";
+const artTargets = ".op-invitation-lace, .op-invitation-calla, .op-gift-lace, .op-party-flower, .op-attire-flowers, .op-attire-lace, .op-faq-trims";
+const illustrationTargets = ".op-venue-art img, .op-gift-illustration, .op-opening-logo, .op-invitation-lace, .op-invitation-calla, .op-party-flower";
 
 export function useScrollReveals(section: RefObject<HTMLElement | null>, ready: boolean, reducedMotion: boolean | null) {
   useEffect(() => {

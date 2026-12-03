@@ -1,6 +1,6 @@
 ---
 name: Oliver & Precious
-description: A watercolor garden envelope opens into ivory gumamela stationery and a lace-framed live countdown.
+description: A seaside wax-stamped envelope opens into calla-lily stationery, clear serif names, and a white countdown scene.
 colors:
   butter: "#fff3b0"
   blush: "#e7bcc1"
@@ -22,10 +22,10 @@ colors:
   button-hover: "#513144"
 typography:
   invitation-names:
-    fontFamily: "Anastasia Script, cursive"
-    fontSize: "clamp(30px, 3.5vw, 46px)"
+    fontFamily: "OP Instrument Serif, Georgia, serif"
+    fontSize: "clamp(32px, 5.2vw, 62px)"
     fontWeight: 400
-    lineHeight: 1.18
+    lineHeight: 1.12
   countdown-heading:
     fontFamily: "Anastasia Script, cursive"
     fontSize: "clamp(22px, 4.5vw, 50px)"
@@ -171,9 +171,9 @@ The opening's primary silhouette is the closed landscape envelope with its point
 
 ## Components
 
-### Garden opening
+### Seaside opening
 
-A supplied watercolor garden fills the viewport; the image button shows a generated ivory lace-trimmed floral envelope. “Tap the envelope to open” sits below it. The control waits for critical imagery and font readiness, handles image failure, guards repeated activation, and supports keyboard activation. The envelope lifts and gently enlarges while it fades; the garden then fades to the already mounted invitation. Reduced motion uses short fades without spatial movement. The former moving-logo morph is no longer used.
+A cleaned version of the supplied Cove Garden seaside screenshot fills the viewport beneath the existing 80% olive wash. The image button shows an ivory lace-trimmed envelope with calla lilies at upper left and an O&P monogram impressed into its gold wax seal. “TAP THE ENVELOPE TO OPEN” sits below it. The control waits for critical imagery and font readiness, handles image failure, guards repeated activation, and supports keyboard activation. The envelope lifts and gently enlarges while it fades; the seaside then fades to the already mounted invitation. Reduced motion uses short fades without spatial movement. The former moving-logo morph is no longer used.
 
 ### Ivory invitation artwork
 
@@ -250,4 +250,44 @@ Scroll reveal pacing is deliberately slower: text 1.6s, headings 1.9s, images 2.
 
 The selected venue sketches, gift-box illustration, hero couple, hero lace/gumamela, and four Wedding Party flower corners use a 2.6-second entrance followed by a gentle 4px float over a 10-second cycle. Entrances run once per mount. The float pauses outside the viewport and when the document is hidden, preserves existing mirrored/rotated artwork, and is disabled for reduced motion. Other imagery retains its existing reveal behavior.
 
-Opening backdrop: the supplied swan-pond photo replaces the painted garden behind the envelope. A centered viewport-sized layer rotates the original photo 90 degrees counterclockwise into upright landscape, then covers the viewport responsively. The olive wash is #4d5f19 at 80% opacity. The photo is stored as a client-local WebP with a static import; the envelope and opening handoff are unchanged. Mobile and desktop crops and the opening handoff were checked.
+Opening revision: the supplied Cove Garden seaside screenshot replaces the swan pond. ImageGen removed the browser/Maps overlays; the optimized WebP uses a static import and a responsive cover crop at 65% horizontal position. No rotation is needed. The olive wash remains #4d5f19 at 80% opacity. The envelope's upper-left flowers are now calla lilies; the seal carries a recessed O&P impression with wax-colored bevels and inner shadows. Its prompt is uppercase. The existing opening handoff and reduced-motion behavior are preserved.
+
+### Current supplied revisions — 3 December 2026
+
+These changes supersede the earlier script-name, colored-countdown, split-attire and collapsible-FAQ descriptions above.
+
+- The supplied watercolor calla-lily/orchid bouquet is background-extracted as one transparent asset, reused on the envelope, at the hero corners, in the attire divider, and beneath the FAQ heading. The envelope base retains the recessed O&P wax stamp and lower-right flowers. Opening waits for the added flower image and preserves the existing failure fallback and handoff.
+- The hero and footer names use upright OP Instrument Serif at clamp(32px, 5.2vw, 62px). The hero's invitation message and short Ecclesiastes 3:11 quotation/reference are small uppercase serif text. The script date remains. Sage and blush lace corners provide the requested pastel accents.
+- The couple illustration retains its drawing style but the groom now wears an embroidered cream barong without glasses; blush/sage accents appear in the bouquet and hair flowers.
+- Countdown, attire and gifts have plain white grounds. The countdown texture and gift paper texture are removed from those sections.
+- Wedding Party uses an upright serif heading and names, title-case role labels, and compact parent-name spacing. Confirmed ministers are Pastor Presco C. Estrada Jr. and Pastor Hyre N. Tangonan.
+- The Finer Details has a two-line introduction and one formal guide for Guests & Principal Sponsors. Women: pastel colors with a touch of Filipiniana. Men: shades of beige barong with black pants. The transparent illustration shows blush/sage gowns and beige barong with black trousers; it replaces the separate beige guest/blue sponsor images.
+- All five existing FAQ answers remain unchanged and visible in a semantic definition list. Disclosure controls, chevrons and the obsolete disclosure styles are removed. Scroll reveals target each complete question/answer group.
+
+### Timeline, location, RSVP and final page revisions
+
+The timeline header retains its ivory plaque and pink bow, with the supplied calla-lily cutout at each side. The list is reduced to four times/titles: 2:30 PM Guest Arrival, 3:00 PM Wedding Ceremony, 5:00 PM Refreshments & Cocktail Hour, and 7:00 PM Reception. Descriptions and end-time ranges are removed; the striped backdrop and oval remain.
+
+Location Guide is a visible white serif heading. Ceremony artwork is a fine line drawing of the supplied seaside lawn photo; reception reuses the original pavilion sketch. The superseded second reception building is no longer referenced. Map destinations remain unchanged.
+
+RSVP uses a white ground, existing pale lace/floral decor, a plain serif RSVP heading, and an ivory card containing the O&P mark and the February 18, 2027 deadline. The name field starts blank. Its full instruction sits above a short placeholder so narrow screens do not clip it. The existing browser-only sample mode remains explicitly labeled, and live mode remains disabled. Preview notices are condensed, not hidden; sample names and synthetic submission behavior remain in the existing preview module.
+
+The #with-love footer is now a full white thank-you page immediately after RSVP, with QR space, the reference gratitude/gift/future messages, With Love, OLIVER AND PRECIOUS, the wedding date, and Back to envelope. No third-party reference QR is reused. With gifts.registryQr unset, a text placeholder states that the code will be shared later. The return button removes the hash, resets scroll, hides and inerts the invitation, remounts the guarded opening screen, and focuses it. The invitation can then be reopened normally.
+
+Latest seal: the standalone realistic gold O&P cutout is now the visible envelope stamp. A transparent 384px WebP is statically imported and layered at the existing stamp center (49.2%, 67.6%), at 21% of envelope width to cover the baked-in seal. Its responsive sizes track the actual 80vw/480px envelope; the cover waits for its load/error before revealing. It moves and fades with the existing envelope button. Mobile/desktop alignment and keyboard opening were checked.
+
+Latest hero flowers: wide outline calla lilies replace the watercolor bouquets only at the hero's lower corners. The supplied outline reference has transparent negative space and is used as a CSS alpha mask with --op-invitation-ink (#4d5f19) at 0.85 opacity. Flexible mobile widths and 220px/280px tablet/desktop widths keep the artwork at the edges. Text and the date remain clear. The existing op-invitation-calla reveal hook continues to apply to both masked spans.
+
+Hero lace color refinement: both upper lace corners now render at full opacity for clearer pastel color. Left sage is #92ba88 and right blush pink is #e69bb7. Artwork dimensions, masks, placement and motion remain the same. Mobile and desktop layouts were checked.
+
+The Finer Details heading now uses upright OP Instrument Serif instead of Anastasia Script, matching the non-cursive display direction. Its responsive scale and existing color are retained; mobile and desktop layouts were checked.
+
+The Wedding Timeline header now uses the supplied pink calla-lily bouquet on both sides of the ivory bow plaque, replacing the white bouquet in this header only. The background-extracted transparent asset is assets/design/timeline-pink-calla-lilies.webp. Responsive sizing, mirrored placement, timeline text and other section flowers are preserved. Mobile and desktop title clearance were checked.
+
+RSVP color refinement: the card now uses pastel blush #f2ccdc, local dark ink #49313e, berry buttons #8a425f with #6f354e hover, and a rounded ivory #fffaf5 search input with rose border and clear focus treatment. The outer RSVP section remains white. Search-field styling is shared by preview, live and unavailable states through rsvp-form-styles.ts. Mobile/desktop layouts, focus visibility and local sample lookup were checked. RSVP behavior and preview labeling remain unchanged.
+
+The final thank-you page now has a warm cream #fff8ed background, sage/blush lace in the upper corners, and the existing pink calla-lily cutouts at the lower corners. The shared artwork module reuses the existing lace mask and flower asset. Artwork is decorative, non-interactive, and layered behind the unchanged QR space, gratitude copy, names/date and Back to envelope control. Flower widths are 100px mobile, 150px tablet and 180px desktop, with appropriate responsive image sizes. Mobile and desktop layouts and text/QR clearance were checked.
+
+The countdown scene now uses the client-local off-white tone #fcfaf4, replacing its pure white ground. The ornate plaque, typography, timing and responsive layout are unchanged. Mobile and desktop color/layout were checked.
+
+Both hero lace corners now use the same full-opacity pastel pink #e69bb7. The former sage left corner is superseded, and the right corner no longer needs an inline color override. Thank-you page lace colors remain as previously designed.

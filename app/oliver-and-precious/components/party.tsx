@@ -13,7 +13,7 @@ export function Names({
 }) {
   return (
     <div
-      className={`op-names grid gap-y-2.5 [@media(max-width:700px)]:gap-y-2 ${paired ? "grid-cols-2 gap-x-6 [@media(max-width:700px)]:gap-x-4" : ""}`}
+      className={`op-names grid gap-y-1 ${paired ? "grid-cols-2 gap-x-6 [@media(max-width:700px)]:gap-x-4" : ""}`}
     >
       {names.map((person, index) => (
         <p key={`${person.name}-${index}`}>

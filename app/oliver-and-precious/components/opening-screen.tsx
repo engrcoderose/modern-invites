@@ -8,13 +8,15 @@ import { wedding } from "../data";
 
 export default function OpeningScreen({ onOpen, onOpened }: { onOpen: () => void; onOpened: () => void }) {
   const [opening, setOpening] = useState(false);
-  const [gardenReady, setGardenReady] = useState(false);
+  const [backgroundReady, setBackgroundReady] = useState(false);
   const [envelopeReady, setEnvelopeReady] = useState(false);
+  const [flowersReady, setFlowersReady] = useState(false);
+  const [sealReady, setSealReady] = useState(false);
   const [fontReady, setFontReady] = useState(false);
   const entrance = useRef<HTMLDivElement>(null);
   const activated = useRef(false);
   const reducedMotion = useReducedMotion();
-  const ready = gardenReady && envelopeReady && fontReady;
+  const ready = backgroundReady && envelopeReady && flowersReady && sealReady && fontReady;
   const backgroundOpacity = useMotionValue(0);
   const envelopeOpacity = useMotionValue(0);
   const envelopeScale = useMotionValue(1);
@@ -73,15 +75,18 @@ export default function OpeningScreen({ onOpen, onOpened }: { onOpen: () => void
     }}>
       <h1 id="op-opening-title" className="sr-only">{wedding.title} — your wedding invitation</h1>
       <motion.div className="absolute inset-0" style={{ opacity: backgroundOpacity }} aria-hidden="true">
-        <div className="absolute left-1/2 top-1/2 h-[100vw] w-[100dvh] -translate-x-1/2 -translate-y-1/2 -rotate-90">
-          <Image src={designMedia.openingPond} alt="" fill priority sizes="100vh" className="object-cover" onLoad={() => setGardenReady(true)} onError={() => setGardenReady(true)} />
-        </div>
-        <div className="op-garden-wash absolute inset-0" />
+        <Image src={designMedia.openingSeaside} alt="" fill priority sizes="(max-aspect-ratio: 147 / 107) 138vh, 100vw" className="object-cover object-[65%_center]" onLoad={() => setBackgroundReady(true)} onError={() => setBackgroundReady(true)} />
+        <div className="op-opening-wash absolute inset-0" />
       </motion.div>
       <div className="relative mx-auto flex h-full w-full max-w-[680px] flex-col items-center justify-center gap-6 px-6 py-8">
         <motion.button type="button" className="op-envelope-button relative block w-[min(80vw,480px)] max-w-full rounded-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-8 focus-visible:outline-[#fffaf1]" disabled={!ready || opening} onClick={openInvitation} aria-label={`Open ${wedding.title}’s wedding invitation`} style={{ opacity: envelopeOpacity, scale: envelopeScale, y: envelopeY }}>
-          <Image src={designMedia.envelope} alt="Ivory lace-trimmed envelope sealed with gold wax and decorated with flowers" priority sizes="(max-width: 700px) 80vw, 480px" className="block h-auto w-full" onLoad={() => setEnvelopeReady(true)} onError={() => setEnvelopeReady(true)} />
-          <motion.span className="op-envelope-prompt mx-auto mt-6 inline-block rounded-full px-5 py-3 text-center text-[12px] tracking-[0.08em]" style={{ opacity: promptOpacity }}>{ready ? "Tap the envelope to open" : "Preparing your invitation…"}</motion.span>
+          <span className="relative block">
+            <Image src={designMedia.envelope} alt="Ivory lace-trimmed envelope with calla lilies and an O&P gold wax seal" priority sizes="(max-width: 600px) 80vw, 480px" className="block h-auto w-full" onLoad={() => setEnvelopeReady(true)} onError={() => setEnvelopeReady(true)} />
+            <Image src={designMedia.callaLilies} alt="" aria-hidden="true" priority sizes="(max-width: 600px) 21vw, 125px" className="pointer-events-none absolute left-0 top-0 h-auto w-[26%]" onLoad={() => setFlowersReady(true)} onError={() => setFlowersReady(true)} />
+            {/* Align the cutout over the stamp baked into the envelope artwork. */}
+            <Image src={designMedia.waxSeal} alt="" aria-hidden="true" priority sizes="(max-width: 600px) 16.8vw, 101px" className="pointer-events-none absolute left-[49.2%] top-[67.6%] h-auto w-[21%] -translate-x-1/2 -translate-y-1/2" onLoad={() => setSealReady(true)} onError={() => setSealReady(true)} />
+          </span>
+          <motion.span className="op-envelope-prompt mx-auto mt-6 inline-block rounded-full px-5 py-3 text-center text-[12px] uppercase tracking-[0.08em]" style={{ opacity: promptOpacity }}>{ready ? "Tap the envelope to open" : "Preparing your invitation…"}</motion.span>
         </motion.button>
       </div>
     </div>
