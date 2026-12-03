@@ -4,6 +4,7 @@ import { useEffect, useRef, useState, type FormEvent } from "react";
 import { Check } from "lucide-react";
 import { wedding } from "../data/wedding";
 import RsvpForm from "./RsvpForm";
+import Reveal from "./Reveal";
 import styles from "../styles/rsvp.module.css";
 
 export type RsvpDraft = { name: string; attendance: "attending" | "declined"; message: string };
@@ -34,16 +35,16 @@ export default function RsvpPreview() {
     <section id="rsvp" className={`${styles.section} px-4 py-16 sm:px-8 md:py-24`} aria-labelledby="rsvp-heading">
       <div className="mx-auto w-full max-w-[560px]">
         <div className={styles.ticketHeader}>
-          <h2 id="rsvp-heading" className={`${styles.passTitle} px-4 py-4 text-center`}>Boarding pass</h2>
+          <Reveal as="h2" variant="text" id="rsvp-heading" className={`${styles.passTitle} px-4 py-4 text-center`}>Boarding pass</Reveal>
           <div className="space-y-2 p-3 sm:p-4">
             <p className={`${styles.infoStrip} px-3 py-2`}>The wedding of: <strong>{wedding.names}</strong></p>
             <p className={`${styles.infoStrip} px-3 py-2`}>Destination: <strong>Abuyog, Leyte</strong></p>
           </div>
         </div>
         <div className={`${styles.formPanel} relative px-5 py-7 sm:px-8 sm:py-8`}>
-          <h3 className={`${styles.formTitle} mb-4 text-center`}>RSVP: {wedding.names}</h3>
-          <p className="mb-4 text-sm leading-7">Your presence would make our day even more special. We would love to know if you’ll be joining us.</p>
-          <p className="mb-5 text-sm leading-7">{wedding.guestNote}</p>
+          <Reveal as="h3" variant="text" delay={0.1} className={`${styles.formTitle} mb-4 text-center`}>Kindly Reply</Reveal>
+          <Reveal as="p" variant="text" delay={0.16} className="mb-4 text-sm leading-7">Your presence would make our day even more special. We would love to know if you’ll be joining us.</Reveal>
+          <Reveal as="p" variant="text" delay={0.22} className="mb-5 text-sm leading-7">{wedding.guestNote}</Reveal>
           {reply ? (
             <div id="bg-rsvp-summary" ref={summary} role="status" tabIndex={-1} className="py-8 text-center">
               <Check size={28} strokeWidth={1.2} className="mx-auto mb-4" aria-hidden="true" />

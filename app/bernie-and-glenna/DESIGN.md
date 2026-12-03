@@ -34,7 +34,19 @@ colors:
   dress-code-ink: "#4d6035"
   dress-code-heading: "#62773e"
   dress-code-route: "#819654"
+  postcard-stage: "#dfe6d7"
+  postcard-paper: "#faf8ee"
+  postcard-print: "#fffdf6"
+  postcard-postage: "#74866a"
 typography:
+  postcard-message:
+    fontFamily: "var(--font-bg-script), cursive"
+    fontSize: "clamp(2.1rem, 6vw, 3.8rem)"
+    lineHeight: 1
+  postcard-names:
+    fontFamily: "var(--font-bg-script), cursive"
+    fontSize: "clamp(1.5rem, 4.5vw, 2.6rem)"
+    lineHeight: 1.5
   dress-code-lead:
     fontFamily: "Georgia, serif"
     fontSize: "clamp(1.1rem, 3vw, 1.35rem)"
@@ -127,6 +139,10 @@ spacing:
   section: "80px"
   section-desktop: "112px"
 components:
+  farewell-postcard:
+    backgroundColor: "{colors.postcard-paper}"
+    textColor: "{colors.deep-sage}"
+    padding: "20px 20px 24px"
   button-silver:
     backgroundColor: "linear-gradient(115deg, #c3cbc8, #f2f4f0 45%, #c8d0cb)"
     textColor: "#2f4637"
@@ -306,6 +322,18 @@ Scroll reveals start visibly rendered (`initial={false}`), run once at a 0.12 vi
 
 The upper square frame uses the questionnaire photo. The lower 0.68 portrait frame uses the separately supplied IMG_8744.jpeg, normalized and resized to an 800px-wide WebP with `object-position: 50% 20%`. Both photos have descriptive alt text. The supplied transparent heart.png replaces the generic heart icon; its 160px-wide lossless WebP sits above the names. Each added asset has an origin sidecar. Preserve responsive Next Image configuration: the backdrop targets the 560px sheet, and photos/stamps use their individual frame sizes. The five user-supplied PNG artworks were locally converted to client-local WebP assets in `assets/passport/`, preserving stamp alpha; the passport was cropped to remove its outer white margin. Each shipping WebP retains its matching `.webp.json` provenance sidecar. These supplied assets replace the previous hero's CSS destination stamp and arch, without changing the original opening cover. The countdown uses its own separately supplied artwork documented above. The footer song link has been removed as requested; the supplied song reference remains in client data.
 
+### Postcard Footer
+
+The farewell is a sage-and-cream postcard composition derived from the supplied reference: a three-photo strip on the left, handwritten closing on the right and airplane postage. `sections/PostcardFooter.tsx` and `styles/postcard-footer.module.css` own it. The existing couple memories photos and celebration photo are reused as static imports; the existing dress-code world map sits behind them at 0.12 opacity. No new photography or global styling is introduced.
+
+**The Farewell Keepsake Rule.** Keep the three-photo strip, handwritten closing and airplane postage together as the footer's travel keepsake.
+
+The mobile-first composition retains two columns, with a 28% photo track and flexible postcard track, inside a 760px maximum width. The strip overlaps the postcard and rotates -7 degrees; the postcard rotates 2 degrees and starts 48px lower, increasing to 80px at 640px. Footer gutters increase from 24px to 48px at 640px; top padding increases from 64px to 96px, while bottom padding stays 32px. Photo frames use a 0.9 aspect ratio, center 28% focal placement and responsive Next Image sizes of 200px from 900px, otherwise 25vw. The decorative map uses 100vw.
+
+Warm cream paper has a fine border and an inset Sage outline offset by -6px. The strip casts a soft `0 8px 22px #30483d26` shadow; the postcard uses `0 10px 28px #30483d1a`. Airplane postage has a 2px dashed border and 8-degree rotation. Georgia italic letters spell LOVE in four small outlined squares. These paper and postage details remain scoped to this composition.
+
+“From our hearts,” “See you at / our forever” and the couple's names use the existing script variable. The date uses Georgia at `clamp(0.65rem, 1.8vw, 0.875rem)`; the message and names use the frontmatter postcard scales. The confirmed date and hashtag continue to come from wedding data, and “Made with love by Modern Invites” remains below. Photo and text Reveal wrappers inherit the invitation's default-visible, reduced-motion behavior; decorative map, pin, plane and LOVE tiles stay hidden from assistive technology while photographs retain alt text.
+
 ## Do's and Don'ts
 
 ### Do:
@@ -328,3 +356,33 @@ All prominent section and ticket titles now use Imperial Script at weight 400 an
 
 ### Passport title font exceptions
 Per client revision, Passport to marriage retains its original uppercase Georgia treatment (600 weight, 0.2em tracking, 0.875–1.2rem). A passport to forever retains its uppercase body-family treatment (700 weight, 0.8–1.1rem; 14px on mobile). Both remain centered; other section titles keep their confirmed script style.
+
+### Couple memories collage
+Before the entourage, CoupleMemories presents the two client-supplied selfies as full portrait photo prints on a warm #f7f4e9 field. A 640px two-column composition uses -12deg/+9deg rotations, -18px/+24px vertical offsets, off-white borders, deep-sage caption bands and cream Georgia italic captions. Reuse the supplied B&G stamp, with extra clearance below captions on phones. Photos are orientation-normalized, 900px WebPs at quality 85, static imported with responsive sizes and lazy loading. Captions identify the couple and express Together, always; no unconfirmed dates or milestones are added.
+
+The couple memories section fills at least 100svh and centers its full-width, 640px-capped collage vertically and horizontally. Retain natural height growth on short screens to avoid clipping the rotated prints.
+
+Collage decoration now reuses the supplied Sydney, travel-plane and Philippines stamps around the outer photo corners, alongside B&G. Decorative stamps keep empty alt text and pointer-events disabled; 0.8 opacity and individual rotations retain the passport aesthetic without obscuring faces or captions.
+
+The photo collage now shares the existing countdown stamp-pattern asset, repeated at 760px width with 0.35 opacity over warm paper. Keep the pattern behind the photos and individual stamps in an isolated decorative layer.
+
+### Invitation-wide motion
+The existing opening transition hands off to InvitationMotion only once opened. Reveal uses the existing Framer Motion runtime, default-visible content and once-only 0.12 visibility triggers. Section entrances travel 16px with 0.8-to-1 opacity over 700ms; photos add a restrained 0.98-to-1 scale. Text travels 8px, with name delays capped at 240ms. Collage stamps settle from 1.08 scale over 500ms, staggered by150–300ms. Entourage list semantics and aligned grid rows remain intact. Hero, itinerary, countdown, collage, entourage, dress code, RSVP and footer participate. Reduced motion skips all entrance movement and delays. No loops or new dependencies.
+
+Text and artwork now animate individually within sections: hero names and passport title, photos and stamps, countdown title/message and ticket, entourage titles, dress-code ticket/dividers/attire/copy/swatches, and RSVP title/intro. Semantic heading IDs are preserved through Reveal; text delays remain bounded below 350ms. Typography and event content stay unchanged; existing reduced-motion and default-visible behavior apply.
+
+### Guest reminders
+GuestReminders follows the wedding hashtag and sits immediately before RSVP. A centered script heading introduces the confirmed RSVP deadline (December 30, 2026), arrival 30 minutes before ceremony, and direction to proceed to reception after ceremony. Semantic definition pairs use readable body type, 32px separation and bounded text reveals, within a 576px measure.
+
+### Wedding hashtag
+A dedicated WeddingHashtag section sits between the dress-code section and guest reminders. Centered script heading, readable medium body hashtag, pale sage background and gentle text reveals. Preserve the exact hashtag from wedding data and allow a natural optional wrap before Extraor on narrow phones. The duplicate hashtag was removed from the footer.
+
+### Background music
+The user-supplied Westlife MP3 is stored under client assets/music and imported through the repository's existing MP3 asset rule. Starts synchronously from the Open invitation gesture at volume0.4 and loops. No preload before opening. Accessible fixed lower-right play/pause control appears after opening, with loading/error status and retry. Opening animation and form behavior remain independent of playback success.
+
+### Hinged passport opening
+The cover rotates from its left spine to -155deg over1.25s using easing[0.45,0,0.15,1], with a paper backside and stationary innerpage. The book shifts24% and scales0.9 to balance the spread. The real invitation becomes visible beneath the still-opaque opening stage, then the stage fades out over500ms. Scroll stays locked and focus transfers only after dismissal. Reduced motion skips the turn and fade. Music still starts in the original click gesture; repeat clicks are guarded and animation controls stop on unmount.
+
+
+
+The guest reminders now reuse the itinerary boarding-pass design: sage paper, thin border, dashed separators, script panel titles and a matching airplane/date/barcode stub. Three note panels share a desktop row and stack vertically on mobile. Exact reminder text and position before RSVP are preserved.

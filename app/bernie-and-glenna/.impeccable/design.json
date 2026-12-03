@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-02T19:38:21.345373+00:00",
+  "generatedAt": "2026-12-03T07:21:26.253943+00:00",
   "title": "Design System: Bernie & Glenna",
   "extensions": {
     "colorMeta": {
@@ -281,6 +281,66 @@
           "oklch(84% 0.08 120)",
           "oklch(95% 0.08 120)"
         ]
+      },
+      "postcard-stage": {
+        "role": "primary",
+        "displayName": "Farewell Sage",
+        "canonical": "#dfe6d7",
+        "tonalRamp": [
+          "oklch(15% 0.024 125)",
+          "oklch(26% 0.024 125)",
+          "oklch(38% 0.024 125)",
+          "oklch(49% 0.024 125)",
+          "oklch(61% 0.024 125)",
+          "oklch(72% 0.024 125)",
+          "oklch(84% 0.024 125)",
+          "oklch(95% 0.024 125)"
+        ]
+      },
+      "postcard-paper": {
+        "role": "neutral",
+        "displayName": "Postcard Cream",
+        "canonical": "#faf8ee",
+        "tonalRamp": [
+          "oklch(15% 0.014 95)",
+          "oklch(26% 0.014 95)",
+          "oklch(38% 0.014 95)",
+          "oklch(49% 0.014 95)",
+          "oklch(61% 0.014 95)",
+          "oklch(72% 0.014 95)",
+          "oklch(84% 0.014 95)",
+          "oklch(95% 0.014 95)"
+        ]
+      },
+      "postcard-print": {
+        "role": "neutral",
+        "displayName": "Photo Print Cream",
+        "canonical": "#fffdf6",
+        "tonalRamp": [
+          "oklch(15% 0.009 95)",
+          "oklch(26% 0.009 95)",
+          "oklch(38% 0.009 95)",
+          "oklch(49% 0.009 95)",
+          "oklch(61% 0.009 95)",
+          "oklch(72% 0.009 95)",
+          "oklch(84% 0.009 95)",
+          "oklch(95% 0.009 95)"
+        ]
+      },
+      "postcard-postage": {
+        "role": "primary",
+        "displayName": "Postage Sage",
+        "canonical": "#74866a",
+        "tonalRamp": [
+          "oklch(15% 0.044 130)",
+          "oklch(26% 0.044 130)",
+          "oklch(38% 0.044 130)",
+          "oklch(49% 0.044 130)",
+          "oklch(61% 0.044 130)",
+          "oklch(72% 0.044 130)",
+          "oklch(84% 0.044 130)",
+          "oklch(95% 0.044 130)"
+        ]
       }
     },
     "typographyMeta": {
@@ -352,6 +412,16 @@
         "name": "hero-passport-sheet",
         "value": "0 8px 18px #38432f38",
         "purpose": "Textured hero passport sheet on its sage field; separate from the original opening cover."
+      },
+      {
+        "name": "postcard-photo-strip",
+        "value": "0 8px 22px #30483d26",
+        "purpose": "Soft lift behind the farewell three-photo strip."
+      },
+      {
+        "name": "postcard-paper",
+        "value": "0 10px 28px #30483d1a",
+        "purpose": "Soft lift behind the farewell postcard."
       }
     ],
     "motion": [
@@ -407,7 +477,11 @@
       "dressCodeComponent": "sections/GuestGuide.tsx",
       "dressCodeLayout": "Separate full-screen section after entourage: flex centered, min-height 100svh, natural content growth; 896px content maximum. Gutters 24px/48px and vertical padding 48px/64px at 768px. Ticket 240px maximum; heading left 13%, top 22%, width 62%. Copy 672px maximum. Swatches 64px/80px with gaps and top margins 32px/40px at 640px. Flight dividers 224px by 28px; upper divider top/bottom margins 20px/24px, attire bottom margin 24px/32px, lower divider top margin 32px/40px, all changing at 640px. Lower divider rotated 180deg. Top and bottom 12px #a0b18c strips distinguish adjacent sections; flat paper without cast shadow.",
       "dressCodeArtwork": "Static imports assets/dress-code/ticket.webp and world-map.webp from user-supplied artwork. Ticket sizes 240px, auto height. World map fill uses object-cover, opacity 0.23, sizes (min-width: 1400px) 1400px, 100vw. Both have empty alt text. Live semantic heading and colour labels remain separate from decorative artwork.",
-      "dressCodeContent": "The / Dress code; Semi-formal; Dress for a day of love and celebration. Our wedding colours are sage green and metallic silver. Visible swatch labels: Sage green and Metallic silver. Existing content preserved; existing Reveal reduced-motion behavior retained."
+      "dressCodeContent": "The / Dress code; Semi-formal; Dress for a day of love and celebration. Our wedding colours are sage green and metallic silver. Visible swatch labels: Sage green and Metallic silver. Existing content preserved; existing Reveal reduced-motion behavior retained.",
+      "coupleMemoriesComponent": "sections/CoupleMemories.tsx; composed immediately before Entourage in components/Invitation.tsx.",
+      "coupleMemoriesStylesheet": "styles/memories.module.css",
+      "coupleMemoriesLayout": "Warm #f7f4e9 section; two-column grid, 640px maximum, 12px inner horizontal padding. Section gutters 32px/56px and vertical padding 96px/128px change at 640px; grid gaps 8px/20px. Off-white #fffdf6 photo prints rotate -12deg/+9deg and translate vertically -18px/+24px, with 0 8px 20px #3b42351f ambient shadows. Images retain full natural proportions with width 100% and auto height. Caption bands #435d4e carry #f0e2ac Georgia italic 600 clamp(0.65rem,2.5vw,1rem)/1.3. Reused decorative B&G stamp rotates -17deg; width 80px/120px, left -8px and bottom -56px/-36px at 640px. Existing Reveal provides accessible entrance behavior.",
+      "coupleMemoriesArtwork": "Static imports assets/memories/couple-8764.webp and couple-8762.webp from user-supplied IMG_8764.jpeg and IMG_8762.jpeg. Their origin sidecars record EXIF normalization, 900px width and WebP quality 85. Both use descriptive alt text, natural auto height without object-cover cropping, default lazy loading and sizes (min-width: 768px) 300px, (min-width: 640px) 40vw, 42vw. Reuse assets/passport/initial-stamp.webp with empty alt and sizes (min-width: 640px) 120px, 80px. Captions: Bernie & Glenna; Together, always. No invented milestones."
     }
   },
   "components": [
@@ -478,6 +552,21 @@
       "description": "Text and swatch specimen of the separate full-screen guide. Supplied ticket and world-map raster artwork are omitted from this self-contained preview; production retains both static imports and decorative plane icons.",
       "html": "<section class=\"ds-dress-guide\"><div class=\"ds-dress-content\"><h2><span>The</span>Dress code</h2><div class=\"ds-dress-route\"><svg viewBox=\"0 0 280 28\" fill=\"none\" aria-hidden=\"true\"><path d=\"M18 14C44-3 60 31 87 14S130-3 157 14S200 31 227 14S260-1 276 14\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\" stroke-linecap=\"round\"/></svg></div><p class=\"ds-dress-attire\">Semi-formal</p><p class=\"ds-dress-copy\">Dress for a day of love and celebration. Our wedding colours are sage green and metallic silver.</p><div class=\"ds-dress-swatches\"><div><span class=\"ds-dress-sage\" aria-hidden=\"true\"></span>Sage green</div><div><span class=\"ds-dress-silver\" aria-hidden=\"true\"></span>Metallic silver</div></div><div class=\"ds-dress-route ds-dress-reverse\"><svg viewBox=\"0 0 280 28\" fill=\"none\" aria-hidden=\"true\"><path d=\"M18 14C44-3 60 31 87 14S130-3 157 14S200 31 227 14S260-1 276 14\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\" stroke-linecap=\"round\"/></svg></div></div></section>",
       "css": ".ds-dress-guide{display:flex;align-items:center;justify-content:center;min-height:100svh;padding:48px 24px;background:#e4eadf;color:#4d6035;border-block:12px solid #a0b18c;font:16px/1.6 Inter,Arial,sans-serif}.ds-dress-content{width:100%;max-width:896px;margin:auto;text-align:center}.ds-dress-guide h2{max-width:240px;margin:auto;color:#62773e;font:400 clamp(1.9rem,4.5vw,2.4rem)/1.05 \"Imperial Script\",cursive}.ds-dress-guide h2 span{display:block;font:400 clamp(1.1rem,3vw,1.35rem)/1 Georgia,serif;text-transform:uppercase}.ds-dress-route{width:224px;max-width:100%;height:28px;margin:20px auto;color:#819654}.ds-dress-route svg{width:100%;height:100%}.ds-dress-attire{margin:0 0 24px;font:400 clamp(2.6rem,6vw,3.3rem)/1.15 \"Imperial Script\",cursive}.ds-dress-copy{max-width:672px;margin:auto;font:14px/1.6 Georgia,serif;letter-spacing:.07em;text-transform:uppercase;text-wrap:balance}.ds-dress-swatches{display:flex;justify-content:center;gap:32px;margin-top:32px;font-size:14px}.ds-dress-swatches span{display:block;width:64px;height:64px;margin:0 auto 8px;border-radius:50%}.ds-dress-sage{background:#a0b18c}.ds-dress-silver{background:linear-gradient(130deg,#9ca7a1 4%,#cbd2ce 33%,#edf0ed 48%,#adb8b2 66%,#87968d)}.ds-dress-reverse{margin-top:32px;margin-bottom:0;transform:rotate(180deg)}@media(min-width:640px){.ds-dress-route{margin-block:24px}.ds-dress-attire{margin-bottom:32px}.ds-dress-reverse{margin-top:40px;margin-bottom:0}.ds-dress-swatches{gap:40px;margin-top:40px}.ds-dress-swatches span{width:80px;height:80px}}@media(min-width:768px){.ds-dress-guide{padding:64px 48px}}"
+    },
+    {
+      "name": "Couple memories photo-print treatment",
+      "kind": "custom",
+      "description": "Paper and caption treatment from the paired collage before entourage. This self-contained specimen intentionally omits the two supplied photographs and B&G raster stamp; production uses uncropped natural-height static imports documented in source.coupleMemoriesArtwork. Empty print interiors are specimen placeholders, not production content.",
+      "html": "<section class=\"ds-memories\" aria-label=\"Photo-print treatment\"><div class=\"ds-memory-pair\"><figure class=\"ds-memory-print ds-memory-first\"><div class=\"ds-memory-placeholder\" aria-hidden=\"true\"></div><figcaption>Bernie &amp; Glenna</figcaption></figure><figure class=\"ds-memory-print ds-memory-second\"><div class=\"ds-memory-placeholder\" aria-hidden=\"true\"></div><figcaption>Together, always</figcaption></figure></div></section>",
+      "css": ".ds-memories{overflow:hidden;padding:96px 32px;background:#f7f4e9}.ds-memory-pair{position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;max-width:640px;margin:auto;padding-inline:12px}.ds-memory-print{position:relative;min-width:0;margin:0;padding:6px 6px 0;background:#fffdf6;box-shadow:0 8px 20px #3b42351f}.ds-memory-first{transform:translateY(-18px) rotate(-12deg)}.ds-memory-second{transform:translateY(24px) rotate(9deg)}.ds-memory-placeholder{min-height:160px}.ds-memory-print figcaption{margin:6px -6px 0;padding:12px 4px;background:#435d4e;color:#f0e2ac;text-align:center;font:italic 600 clamp(.65rem,2.5vw,1rem)/1.3 Georgia,serif}@media(min-width:640px){.ds-memories{padding:128px 56px}.ds-memory-pair{gap:20px}.ds-memory-print{padding:8px 8px 0}.ds-memory-print figcaption{margin:8px -8px 0;padding-block:16px}}"
+    },
+    {
+      "name": "Farewell postcard",
+      "kind": "custom",
+      "refersTo": "farewell-postcard",
+      "description": "Scoped paper, handwriting and airplane-postage specimen of the farewell. Production reuses the three supplied photos; this preview omits photo/map assets.",
+      "html": "<section class=\"ds-farewell\"><div class=\"ds-postcard\"><div class=\"ds-postcard-top\"><span>From our hearts</span><span class=\"ds-postage\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"><path d=\"M17.8 8.2 22 12l-1 1-7-2-3 3v4l-2 2-1-5-5-1 2-2h4l3-3-2-7 1-1 3.8 4.2Z\"/></svg></span></div><p class=\"ds-closing\">See you at<br>our forever</p><p class=\"ds-postcard-names\">Bernie &amp; Glenna</p><p class=\"ds-postcard-date\">10 January 2027</p></div></section>",
+      "css": ".ds-farewell{padding:40px 24px;background:#dfe6d7;color:#435d4e}.ds-postcard{max-width:500px;padding:20px 20px 24px;background:#faf8ee;border:1px solid #fffdf6;outline:1px solid #a8b7a0;outline-offset:-6px;rotate:2deg;box-shadow:0 10px 28px #30483d1a}.ds-postcard-top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:32px;font:clamp(1rem,3vw,1.65rem)/1 var(--font-bg-script),cursive}.ds-postage{display:flex;align-items:center;justify-content:center;width:40px;height:40px;border:2px dashed #74866a;transform:rotate(8deg)}.ds-postage svg{width:26px;height:26px}.ds-closing{margin:0 0 16px;text-align:center;font:clamp(2.1rem,6vw,3.8rem)/1 var(--font-bg-script),cursive}.ds-postcard-names{margin:0 0 8px;border-bottom:1px solid #a8b7a0;text-align:center;font:clamp(1.5rem,4.5vw,2.6rem)/1.5 var(--font-bg-script),cursive}.ds-postcard-date{margin:0;text-align:center;font:clamp(.65rem,1.8vw,.875rem) Georgia,serif}@media(min-width:640px){.ds-postcard{padding:28px 40px 40px}.ds-postcard-top{margin-bottom:48px}.ds-postage{width:56px;height:56px}}"
     }
   ],
   "narrative": {
@@ -500,6 +589,11 @@
         "name": "The Readable Detail Rule",
         "body": "Keep essential instructions, form labels and long copy out of the decorative script.",
         "section": "typography"
+      },
+      {
+        "name": "The Farewell Keepsake Rule",
+        "body": "Keep the three-photo strip, handwritten closing and airplane postage together as the footer's travel keepsake.",
+        "section": "components"
       }
     ],
     "dos": [
@@ -519,5 +613,35 @@
       "Don't hide essential information behind an animation's initial state.",
       "Don't move this client's styling into shared global theme files."
     ]
+  },
+  "source": {
+    "coupleMemoriesFullscreen": "Section: min-height100svh, flex centered bothaxes, naturalheight growth, width100% collage max640px.",
+    "coupleMemoriesStamps": "Reuse Sydney at upperleft96/144px, travelplane upperright64/88px, Philippines lowerright56/80px, B&G lowerleft80/120px. Added stamps opacity0.8, decorative emptyalt, pointereventsnone.",
+    "coupleMemoriesPattern": "Existing bg-countdown.webp static import; repeat760pxauto, opacity0.35, decorative isolated background behind photographs.",
+    "invitationMotion": {
+      "scope": "Whole invitation after opening",
+      "runtime": "Existing Framer Motion",
+      "section": "700ms ease[0.22,1,0.36,1], y16px to0, opacity0.8 to1",
+      "text": "y8px, delay capped240ms",
+      "photo": "scale0.98 to1,y20px",
+      "stamp": "500ms,scale1.08 to1,delay150–300ms",
+      "accessibility": "Default visible, run once, reduced motion skips entrances and delays, no loops"
+    },
+    "individualMotion": "Semantic h1/h2/h3/p Reveal tags preserve IDs and fonts; individually staged hero names/photos/stamps, countdownticket/title/message, entouragetitles, dresscodeartwork/copy/swatches, RSVPintro. Delays100–330ms; defaultvisible and reducedmotionsupported.",
+    "postcardFooter": {
+      "files": [
+        "sections/PostcardFooter.tsx",
+        "styles/postcard-footer.module.css"
+      ],
+      "scope": "Farewell footer only; sage-and-cream interpretation of supplied postcard reference.",
+      "assets": "Reuses couple-8764.webp, couple-8762.webp, bernie-and-glenna-celebration.webp and dress-code/world-map.webp via static imports.",
+      "layout": "760px maximum; 28%/flexible two-column grid at every size; strip -7deg, card 2deg; mobile gutters24px, 48px from640px.",
+      "images": "Photo aspect-ratio0.9, center28%; sizes (min-width:900px)200px,25vw; map100vw at opacity0.12.",
+      "content": "Wedding date and hashtag remain data-driven; Modern Invites credit preserved.",
+      "motion": "Existing photo/text Reveal, default-visible and reduced-motion alternatives inherited."
+    },
+    "backgroundMusic": "User-supplied Westlife I Wanna Grow Old with You MP3; clientstaticimport; preloadnone; openinggesture playback;volume0.4;loop;fixed12sizeplaypause; loadinganderrorretry.",
+    "passportOpening": "Leftspine3Dturn -155deg/1250ms; innerpaper andbackside; bookx24%scale0.9; revealmainunderopaquestage then500msfade; scrolllock/focushandoffafterdismiss; reducedmotionskip; clickgesture music preserved.",
+    "guestReminders": "Reuse boardingPass/venue/venueHeading/ticketStub styles from itinerary;3notes+150pxstub desktop at768px,stackmobile;maxwidth1152px;scriptheadings,unchangedcopy,beforeRSVP."
   }
 }

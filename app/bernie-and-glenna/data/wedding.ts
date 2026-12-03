@@ -8,6 +8,7 @@ export const wedding = {
   email: "glennadennlopezreas@gmail.com",
   hashtag: "BERNIEfoundhisExtraorGLENNArylove",
   music: {
+    src: music,
     title: "I Wanna Grow Old with You",
     artist: "Westlife",
     url: "https://www.youtube.com/results?search_query=i+wanna+grow+old+with+you+westlife",
@@ -18,3 +19,4 @@ export const wedding = {
     { title: "The reception", name: "Judge Eliseo Nitafan Lopez Function Hall", address: "Abuyog Academy, Brgy. Bito, Abuyog, Leyte", time: "After the ceremony", note: "Kindly proceed to the reception venue after the ceremony.", query: "Judge Eliseo Nitafan Lopez Function Hall Abuyog Academy Bito Abuyog Leyte" },
   ],
 } as const;
+import music from "../assets/music/i-wanna-grow-old-with-you.mp3";

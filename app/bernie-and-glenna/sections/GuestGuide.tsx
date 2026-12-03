@@ -19,19 +19,19 @@ export default function GuestGuide() {
     <section id="guest-guide" className={`${styles.section} relative isolate flex min-h-svh items-center justify-center overflow-hidden px-6 py-12 md:px-12 md:py-16`} aria-labelledby="guide-heading">
       <Image src={worldMap} alt="" fill sizes="(min-width: 1400px) 1400px, 100vw" className={`${styles.mapPattern} pointer-events-none -z-10 object-cover`} />
       <Reveal className="mx-auto w-full max-w-4xl text-center">
-        <div className="relative mx-auto w-full max-w-[240px]">
+        <Reveal variant="stamp" className="relative mx-auto w-full max-w-[240px]">
           <Image src={ticket} alt="" className="h-auto w-full" sizes="240px" />
           <h2 id="guide-heading" className={`${styles.ticketTitle} absolute left-[13%] top-[22%] w-[62%] text-center`}><span className={`${styles.titleLead} block`}>The</span><span className={`${styles.titleScript} block`}>Dress code</span></h2>
-        </div>
-        <div className="mb-5 mt-5 sm:mb-6 sm:mt-6"><FlightDivider /></div>
-        <p className={`${styles.attire} mb-6 sm:mb-8`}>Semi-formal</p>
-        <p className={`${styles.description} mx-auto max-w-2xl`}>Dress for a day of love and celebration. Our wedding colours are sage green and metallic silver.</p>
+        </Reveal>
+        <Reveal delay={0.1} className="mb-5 mt-5 sm:mb-6 sm:mt-6"><FlightDivider /></Reveal>
+        <Reveal as="p" variant="text" delay={0.15} className={`${styles.attire} mb-6 sm:mb-8`}>Semi-formal</Reveal>
+        <Reveal as="p" variant="text" delay={0.2} className={`${styles.description} mx-auto max-w-2xl`}>Dress for a day of love and celebration. Our wedding colours are sage green and metallic silver.</Reveal>
         <div className="mt-8 flex justify-center gap-8 sm:mt-10 sm:gap-10">
-          {[{ name: "Sage green", className: styles.sageSwatch }, { name: "Metallic silver", className: styles.silverSwatch }].map((color) => (
-            <div key={color.name}><span aria-hidden="true" className={`${color.className} mx-auto mb-2 block size-16 rounded-full sm:size-20`} /><span className="text-sm">{color.name}</span></div>
+          {[{ name: "Sage green", className: styles.sageSwatch }, { name: "Metallic silver", className: styles.silverSwatch }].map((color, index) => (
+            <Reveal variant="stamp" delay={0.25 + index * 0.08} key={color.name}><span aria-hidden="true" className={`${color.className} mx-auto mb-2 block size-16 rounded-full sm:size-20`} /><span className="text-sm">{color.name}</span></Reveal>
           ))}
         </div>
-        <div className="mt-8 sm:mt-10"><FlightDivider reverse /></div>
+        <Reveal delay={0.3} className="mt-8 sm:mt-10"><FlightDivider reverse /></Reveal>
       </Reveal>
     </section>
   );
