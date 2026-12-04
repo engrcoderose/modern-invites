@@ -36,6 +36,7 @@ const assignedEvent: AssignedDashboardEvent = {
 
 test("View invitation uses the public domain for migrated invitations", () => {
   for (const [slug, url] of [
+    ["bernie-and-glenna", "https://bernieandglennawedding.moderninvites.com/"],
     ["marian-and-deejay", "https://mariananddeejaywedding.moderninvites.com/"],
     ["jaydee-and-bea", "https://jaydeeandbeawedding.moderninvites.com/"],
     ["edcel-and-apreal", "https://edcelandaprealwedding.moderninvites.com/"],

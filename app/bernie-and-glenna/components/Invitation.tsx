@@ -8,14 +8,14 @@ import Itinerary from "../sections/Itinerary";
 import Entourage from "../sections/Entourage";
 import CoupleMemories from "../sections/CoupleMemories";
 import GuestGuide from "../sections/GuestGuide";
-import RsvpPreview from "./RsvpPreview";
+import Rsvp from "../sections/Rsvp";
 import PostcardFooter from "../sections/PostcardFooter";
 import GuestReminders from "../sections/GuestReminders";
 import WeddingHashtag from "../sections/WeddingHashtag";
 import BackgroundMusic, { type BackgroundMusicHandle } from "./BackgroundMusic";
 import { wedding } from "../data/wedding";
 import styles from "../styles/wedding.module.css";
-import Reveal, { InvitationMotion } from "./Reveal";
+import { InvitationMotion } from "./Reveal";
 
 const links = [{ href: "#itinerary", label: "The day" }, { href: "#entourage", label: "Entourage" }, { href: "#guest-guide", label: "Guest guide" }, { href: "#rsvp", label: "RSVP" }];
 
@@ -47,7 +47,7 @@ export default function Invitation() {
         {menuOpen && <nav id="bg-menu" aria-label="Mobile wedding navigation" className={`${styles.mobileMenu} absolute inset-x-0 top-full grid px-6 pb-5 md:hidden`}>{links.map((link) => <a key={link.href} href={link.href} className="flex min-h-12 items-center" onClick={() => setMenuOpen(false)}>{link.label}</a>)}</nav>}
       </header>
       <InvitationMotion.Provider value={opened}>
-      <main id="main-invitation" ref={heading} tabIndex={-1}><Introduction /><Itinerary /><CoupleMemories /><Entourage /><GuestGuide /><WeddingHashtag /><GuestReminders /><Reveal><RsvpPreview /></Reveal></main>
+      <main id="main-invitation" ref={heading} tabIndex={-1}><Introduction /><Itinerary /><CoupleMemories /><Entourage /><GuestGuide /><WeddingHashtag /><GuestReminders /><Rsvp /></main>
       <PostcardFooter />
       </InvitationMotion.Provider>
     </div>

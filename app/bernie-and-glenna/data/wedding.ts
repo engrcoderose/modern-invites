@@ -5,8 +5,11 @@ export const wedding = {
   date: "January 10, 2027",
   datetime: "2027-01-10T13:00:00+08:00",
   deadline: "December 30, 2026",
+  deadlineDate: "2026-12-30",
+  deadlineWeekday: "Wednesday",
   email: "glennadennlopezreas@gmail.com",
   hashtag: "BERNIEfoundhisExtraorGLENNArylove",
+  rsvpUrl: "https://view.page/3y6NfU",
   music: {
     src: music,
     title: "I Wanna Grow Old with You",

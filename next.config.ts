@@ -91,6 +91,11 @@ const nextConfig: NextConfig = {
       beforeFiles: [
         {
           source: "/",
+          has: [{ type: "host", value: "bernieandglennawedding\\.moderninvites\\.com" }],
+          destination: "/bernie-and-glenna",
+        },
+        {
+          source: "/",
           has: [{ type: "host", value: "christinaandrebodenwedding\\.moderninvites\\.com" }],
           destination: "/christina-and-reboden",
         },

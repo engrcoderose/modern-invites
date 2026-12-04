@@ -1,5 +1,6 @@
 // RSVP event identifiers stay stable when invitations move to a public domain.
 const publicInvitationUrls = new Map<string, string>([
+  ["bernie-and-glenna", "https://bernieandglennawedding.moderninvites.com/"],
   ["christina-and-reboden", "https://christinaandrebodenwedding.moderninvites.com/"],
   ["marian-and-deejay", "https://mariananddeejaywedding.moderninvites.com/"],
   ["jaydee-and-bea", "https://jaydeeandbeawedding.moderninvites.com/"],

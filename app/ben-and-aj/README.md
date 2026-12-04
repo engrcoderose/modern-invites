@@ -19,9 +19,11 @@ Story, schedule, FAQs, settings: `data/wedding.ts`. Complete family, sponsor pai
 
 ## RSVP integration
 
-The default RSVP is a browser-only sample with fictional Alex Reyes/Jamie Reyes guests. It supports name validation, per-guest accept/decline, loading, and an explicit sample completion. Nothing is sent, persisted, or posted to an API. Refresh clears the sample. No admin records or identifiers were created.
+The user created the admin event and confirmed its identifier as `ben-and-aj`. `wedding.rsvpEventSlug` now connects `RsvpSection.tsx` directly to the existing shared `SmartRsvpFlow` with invited-name search. The fictional sample component and its draft notices were removed. Search, household loading, attendance responses, success, retry, and closed-RSVP handling use the existing shared APIs. Unlisted replies are disabled, matching the confirmed invitation-only guest policy; email, dietary restrictions, and message remain omitted.
 
-After the draft is finalized, the user creates/configures the real event and guest list in the existing admin workflow. Set `pending.rsvpEventSlug` to that confirmed event’s slug. `RsvpSection.tsx` then uses the existing shared `SmartRsvpFlow` with `name_search` access, matching Anjo and Jasmin. Confirm that name-search RSVP is enabled and configure the deadline for the real event. No Supabase calls or private credentials were used during development.
+No admin records or settings were created or modified. The admin event must enable invited-name search and have the intended guest list, RSVP availability, and deadline. Live event settings and submissions were not checked against Supabase, in accordance with repository boundaries. Isolated frontend checks use no private credentials or real guest responses.
+
+Connection validation: scoped ESLint and the isolated production build/type/static-generation checks passed. A temporary localhost fixture intercepted every API call, verified the `ben-and-aj` slug, and supplied synthetic guests only. Browser checks covered an unknown name, matched invitation selection, a disabled submit button until both guests were answered, one accept/one decline, the resulting 1/1 confirmation totals, and the shared closed notice. Phone and desktop layouts were inspected, with no horizontal overflow at 320px, 390px, and 1440px. Fixture servers were stopped afterward. The design-only preview has a separate local API guard that explains live guest data is unavailable; that guard and all synthetic fixture data are outside the production invitation source.
 
 ## Asset origins
 

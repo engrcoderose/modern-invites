@@ -119,8 +119,10 @@
 .op-is-cover .op-page-content { padding: 0; }
 .op-page-content > .op-opening-layout { max-width: none; }
 .op-invitation-calla { background-color: var(--op-invitation-ink); mask-size: contain; mask-position: center; mask-repeat: no-repeat; opacity: 0.85; }
-.op-invitation-lace { background-color: #e69bb7; mask-size: contain; mask-position: center; mask-repeat: no-repeat; opacity: 1; }
+.op-invitation-pastel { opacity: 0.95; }
 .op-couple-names { font-family: "OP Instrument Serif", Georgia, serif; font-size: clamp(32px, 5.2vw, 62px); font-style: normal; line-height: 1.12; text-wrap: balance; }
+.op-opening-panel .op-couple-names { font-size: clamp(44px, 5.2vw, 62px); }
+.op-envelope-names { font-family: "OP Instrument Serif", Georgia, serif; font-size: clamp(38px, min(14vw, 11svh), 80px); font-style: normal; line-height: 1.02; }
 
 /* The supplied venue photo stays dark and grainy; pale panels carry the details. */
 .op-woodland { background: #263420; }
@@ -136,7 +138,8 @@
 .op-venue-name { font-size: clamp(32px, 3.6vw, 46px); color: var(--op-pink-ink); text-wrap: balance; }
 .op-book h2.op-location-heading { font-family: "OP Instrument Serif", Georgia, serif; font-size: clamp(40px, 5vw, 60px); color: #fffaf1; line-height: 1.12; }
 .op-map { border: 0; margin: 20px auto 0; }
-.op-names { font-size: 17px; font-style: normal; line-height: 1.45; }
+.op-names { font-size: 17px; font-style: normal; line-height: 1.25; }
+.op-names.op-parent-names { font-size: clamp(14px, 2.8vw, 17px); }
 .op-wedding #entourage { background: #f9e9e7; }
 .op-wedding .op-party-flower { width: min(34vw, 300px); height: auto; }
 .op-book h2.op-party-heading { font-family: "OP Instrument Serif", Georgia, serif; font-size: clamp(44px, 6vw, 64px); line-height: 1.12; color: var(--op-pink-ink); }
@@ -180,7 +183,7 @@
 .op-book h2.op-rsvp-heading, .op-book h2.op-thank-you-heading { font-family: "OP Instrument Serif", Georgia, serif; font-size: clamp(42px, 5vw, 60px); line-height: 1.12; color: var(--op-pink-ink); }
 .op-rsvp-card { --op-pink-ink: #8a425f; --op-ink: #49313e; background: #f2ccdc; color: var(--op-ink); border-radius: 24px; box-shadow: 0 14px 36px #7836502b; }
 .op-rsvp-card .op-button-solid:hover { background: #6f354e; }
-.op-thank-you-lace { background-color: #92ba88; mask-size: contain; mask-position: center; mask-repeat: no-repeat; opacity: 0.85; }
+.op-thank-you-calla { background-color: #92ba88; mask-size: contain; mask-position: center; mask-repeat: no-repeat; opacity: 0.85; }
 .op-dialog { position: fixed; inset: 0; margin: auto; width: calc(100% - 36px); max-width: 490px; max-height: 85dvh; padding: 40px 30px; background: var(--op-paper); color: var(--op-ink); text-align: center; border: 1px solid var(--op-pink-rule); border-radius: 24px; box-shadow: 0 24px 70px #40333d33; }
 .op-dialog::backdrop { background: #40333d77; backdrop-filter: blur(4px); }
 .op-dialog .op-heading { font-size: 42px; }

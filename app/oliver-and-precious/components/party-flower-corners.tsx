@@ -1,5 +1,5 @@
 import Image from "next/image";
-import flowers from "../assets/design/party-gumamela-corner.webp";
+import flowers from "../assets/design/party-floral-green.webp";
 
 export function PartyFlowerCorners() {
   return (

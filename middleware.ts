@@ -7,6 +7,7 @@ export async function middleware(request: NextRequest) {
   // retired page paths must not serve a second copy of these invitations.
   const pathname = request.nextUrl.pathname.replace(/\/+$/, "");
   if ([
+    "/bernie-and-glenna",
     "/christina-and-reboden",
     "/mario-and-inah", "/edcel-and-apreal", "/jaydee-and-bea",
     "/marian-and-deejay", "/marian-and-deejay/calendar",
@@ -33,6 +34,7 @@ export async function middleware(request: NextRequest) {
 
 export const config = {
   matcher: [
+    "/bernie-and-glenna",
     "/christina-and-reboden",
     "/mario-and-inah",
     "/edcel-and-apreal",

@@ -7,13 +7,15 @@ import { Ornament } from "./artwork";
 export function Names({
   names,
   paired = false,
+  className = "",
 }: {
   names: EntourageName[];
   paired?: boolean;
+  className?: string;
 }) {
   return (
     <div
-      className={`op-names grid gap-y-1 ${paired ? "grid-cols-2 gap-x-6 [@media(max-width:700px)]:gap-x-4" : ""}`}
+      className={`op-names grid gap-y-0.5 ${paired ? "grid-cols-2 gap-x-6 [@media(max-width:700px)]:gap-x-4" : ""} ${className}`}
     >
       {names.map((person, index) => (
         <p key={`${person.name}-${index}`}>
@@ -31,15 +33,20 @@ export function PartyGroup({
   title,
   names,
   paired = false,
+  portrait,
+  namesClassName,
 }: {
   title: string;
   names: EntourageName[];
   paired?: boolean;
+  portrait?: ReactNode;
+  namesClassName?: string;
 }) {
   return (
-    <div className="op-party-group flex flex-col gap-3 [@media(max-width:700px)]:gap-2.5">
+    <div className="op-party-group flex flex-col items-center gap-2.5">
+      {portrait}
       <h3 className="op-label">{title}</h3>
-      <Names names={names} paired={paired} />
+      <Names names={names} paired={paired} className={namesClassName} />
     </div>
   );
 }

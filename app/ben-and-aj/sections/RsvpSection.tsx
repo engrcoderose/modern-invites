@@ -1,11 +1,11 @@
 import Image from "next/image";
 import { SmartRsvpFlow } from "@/components/smart-rsvp";
 import type { SmartRsvpTheme } from "@/components/smart-rsvp/theme";
-import { pending, wedding } from "../data/wedding";
+import { coupleRsvpClosedMessage } from "@/components/smart-rsvp/RsvpClosedNotice";
+import { wedding } from "../data/wedding";
 import { photos } from "../data/media";
 import { BrownFlowerWavyLine } from "../data/artwork";
 import Reveal from "../components/Reveal";
-import RsvpPreview from "../components/RsvpPreview";
 import ArtworkScroll from "../components/motion/ArtworkScroll";
 
 const theme: SmartRsvpTheme = {
@@ -20,10 +20,24 @@ export default function RsvpSection() {
       <div className="relative mx-auto grid max-w-6xl items-center gap-10 lg:grid-cols-[.9fr_1.1fr] lg:gap-16">
         <Reveal className="mx-auto w-full max-w-md"><figure className="ba-photo-mount relative aspect-[2/3] overflow-hidden"><Image src={photos.rsvp.src} alt={photos.rsvp.alt} fill quality={85} sizes="(max-width:487px) calc(100vw - 40px),448px" className="ba-photograph object-cover" style={{objectPosition:photos.rsvp.position}} /></figure></Reveal>
         <Reveal delay={.1} className="mx-auto w-full min-w-0 max-w-2xl">
-          <h2 id="rsvp-title" className="font-meaCulpa text-5xl leading-[1.2] sm:text-6xl">Kindly <span className="ba-rsvp-word">RSVP</span> here</h2>
-          <p className="mt-4 text-base leading-8">Find your invitation to let us know if you can join us.</p>
-          <p className="mt-3 text-base font-semibold">On or before {wedding.rsvpDeadline}</p>
-          {pending.rsvpEventSlug ? <SmartRsvpFlow eventSlug={pending.rsvpEventSlug} accessMode="name_search" theme={theme} searchAppearance="minimal" fields={{email:false,dietaryRestrictions:false,message:false}} /> : <RsvpPreview />}
+          <div className="text-center">
+            <h2 id="rsvp-title" className="font-meaCulpa text-5xl leading-[1.2] sm:text-6xl">Kindly <span className="ba-rsvp-word">RSVP</span> here</h2>
+            <p className="mt-4 text-base leading-8">Find your invitation to let us know if you can join us.</p>
+            <p className="mt-3 text-base font-semibold">On or before {wedding.rsvpDeadline}</p>
+          </div>
+          <SmartRsvpFlow
+            eventSlug={wedding.rsvpEventSlug}
+            accessMode="name_search"
+            allowUnlistedReplies={false}
+            theme={theme}
+            className="mt-8"
+            searchAppearance="minimal"
+            searchHeader={{ title: "Find your invitation", titleClassName: "font-instrumentSerif text-3xl", showVerification: false }}
+            partyDisplay={{ appearance: "minimal", showBackToSearch: true, householdNameClassName: "font-instrumentSerif text-3xl" }}
+            closedMessage={coupleRsvpClosedMessage}
+            closedTitleClassName="font-instrumentSerif text-3xl"
+            fields={{ email: false, dietaryRestrictions: false, message: false }}
+          />
         </Reveal>
       </div>
     </section>

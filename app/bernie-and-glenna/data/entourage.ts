@@ -11,25 +11,25 @@ export const sponsors = [
   ["Lino Nodalo Lopez", "Connie Lopez Villamor"],
   ["Stuart Roberts", "Marilyn Pajanostan Roberts"],
   ["Lyle Lopez Molina", "Leilani Cumpio Molina"],
-  ["Ian Moracecilio", "Ma. Birgita Jane Lopez Bramida"],
+  ["Ian Mora Cecilio", "Maria Birgita Jane Lopez Bramida"],
   ["Nilo Guston", "Gliceria Guston"],
 ];
 
 export const weddingParty = [
   { role: "Best man", names: ["Steve Bryan"] },
   { role: "Matron of honor", names: ["Juvy Lyn Reas Bryan"] },
-  { role: "Veil sponsors", names: ["Bryan Lopez Aresgado", "Loreles Galleto Aresgado"] },
+  { role: "Veil sponsors", names: ["Loreles Galleto Aresgado"] },
   { role: "Candle sponsors", names: ["Jeffrey Bulawit", "Phoebe Cates Viscayno Bulawit"] },
   { role: "Cord sponsors", names: ["John Mark Lopez Pasadas", "Jhoanna Marie Pasadas Taburnal"] },
   { role: "Bridesmaids", names: ["Maricris Garzelazo Day", "Ma. Anna Liza Joy Lopez Bramida", "Alaika Culaban Aguillon", "Leana Jean Reas Tisado", "Ma. Grace Amahan Survilla", "Lenneth Santos Lopez", "Maria Mae Lopez Bramida", "Caroline Joy Lopez Capin", "Chona Catunga Gaviola"] },
-  { role: "Groomsmen", names: ["Dan Julius Lopez Reas", "Leo Fresnido Erne", "Neil Kristian Montaño Deliso", "Rodel Rodes Tisado", "Joven Manatad Survilla", "Leinard Kent Aquino Molina", "Kimley Egos Lagunzad", "Irwayne Boy Lopez Bramida", "Virgilio Reas Gaviola Jr"] },
+  { role: "Groomsmen", names: ["Dan Julius Lopez Reas", "Leo Fresnido Erne", "Neil Kristian Montaño Deliso", "Rodel Rodes Tisado", "Joven Manatad Survilla", "Leinard Kent Aquino Molina", "Kimley Egos Lagunzad", "Irwayne Boy Lopez Bramida", "Virgilio Reas Gaviola Jr", "Bryan Denez Lopez Aresgado"] },
   { role: "Junior bridesmaids", names: ["Crystal Alexa Reas", "Mia Stefanie Reas Bryan", "Yasmine Pelostratos Manatad", "Maria Jessica Manatad Survilla"] },
   { role: "Junior groomsmen", names: ["Chris Denielyno Reas", "Dave Survilla Alvero", "Monico Valero Survilla IV", "Kimm Reas Gaviola"] },
-  { role: "Flower girls", names: ["Cataleya Valida Molina", "Athena Jeanelle Noble", "Nickaella Lagarto Gaviola", "Lylie Collin Malto"] },
+  { role: "Flower girls", names: ["Cataleya Valida Molina", "Athena Jeanelle Noble", "Nickaella Lagarto Gaviola", "Lylie Collin Malto", "Jiane Ezri Irlin Bramida Cecilio"] },
   { role: "Ring bearer", names: ["Zach Reas Manatad"] },
   { role: "Bible bearer", names: ["Elijandro Kimm Lagunzad"] },
   { role: "Coin bearer", names: ["Jhames Breille Bramida"] },
-  { role: "Offertory", names: ["Lydia Santos Lopez", "Luchie Lopez Pasadas", "Arnel Reas Gaviola", "Christine Lopez Reas", "Lina Villamor Lopez", "Reynaldo Redrendo Reas"] },
+  { role: "Offertory", names: ["Lydia Santos Lopez", "Luchie Lopez Pasadas", "Arnel Reas Gaviola", "Christine Lopez Reas", "Lina Villamor Lopez", "Reynaldo Redrendo Reas", "Brenelyn Mediona Makiling", "Jerica Millen Albert Lopez Pasadas"] },
 ];
 
 export const weddingPartyRows = [

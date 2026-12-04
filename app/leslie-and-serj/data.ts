@@ -119,7 +119,7 @@ export const entourage = {
   ],
   // Women precede men in each pair; preserve the confirmed names and pairings.
   principal: [
-    [name("Angelica C. San Jose"), name("Aldreneil S. San Jose")],
+    [name("Angelica C. San Jose"), name("Elias G. Zaldua")],
     [name("Engr. Lorna L. Yumul"), name("Engr. Sammy T. Yumul")],
     [name("Eva Z. Frivaldo"), name("Engr. Jeffrick T. Ditona")],
     [name("Helen Q. Diaz"), name("Robert C. Uy")],
@@ -162,7 +162,7 @@ export const entourage = {
   flowers: [
     name("Jillian Rose F. Sergio"),
     name("Al John B. Martinez"),
-    name("Leandro A. De Torres"),
+    name("Sheryl R. Eresmas"),
   ],
 };
 

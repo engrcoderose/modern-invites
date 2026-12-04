@@ -26,7 +26,7 @@ export default function OpeningCover({ onComplete, onReveal, onOpen }: { onCompl
     const transition = { duration: 1.25, ease: [0.45, 0, 0.15, 1] as const };
     await Promise.all([
       turn.start({ rotateY: -155, transition }),
-      book.start({ x: "24%", scale: 0.9, transition }),
+      book.start({ scale: 0.9, transition }),
     ]);
     if (!mounted.current) return;
     onReveal();

@@ -7,6 +7,7 @@ export const wedding = {
   slug: "oliver-and-precious",
   title: "Oliver & Precious",
   openingCaption: "Together with our families",
+  openingDate: "03.18.27",
   invitationMessage: "We invite you to join in the celebration of our marriage",
   invitationVerse: {
     text: "He has made everything beautiful in its time.",

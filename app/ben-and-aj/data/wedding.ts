@@ -9,6 +9,7 @@ export const wedding = {
   ceremonyTime: "3:00 PM",
   countdownDate: "2027-01-08T14:30:00+08:00",
   rsvpDeadline: "December 18, 2026",
+  rsvpEventSlug: "ben-and-aj",
   ceremony: "Ina ng Laging Saklolo",
   ceremonyLocation: "Tagaytay",
   reception: "Four Hills Villas and Events Place",
@@ -54,7 +55,6 @@ export const pending = {
   giftNote: "",
   registryUrl: "",
   attireArtwork: "",
-  rsvpEventSlug: "",
   // Connect only a confirmed, published seat-finder URL.
   seatFinderUrl: "",
 };

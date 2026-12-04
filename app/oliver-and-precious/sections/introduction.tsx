@@ -30,14 +30,15 @@ export function introductionPages(): InvitationPage[] {
               />
             </div>
             <h1 className="op-couple-names flex w-full max-w-[800px] flex-col items-center text-[var(--op-invitation-ink)]">
-              <span>{wedding.groom}</span><span className="my-2 text-[0.45em] tracking-[0.08em]">and</span><span>{wedding.bride}</span>
+              <span className="uppercase">{wedding.groomShort}</span><span className="my-2 text-[0.45em] tracking-[0.08em]">and</span><span className="uppercase">{wedding.brideShort}</span>
             </h1>
             <p className="max-w-[400px] text-[11px] uppercase leading-[1.8] tracking-[0.1em] sm:text-xs">
+              <span className="block">{wedding.openingCaption}</span>
               {wedding.invitationMessage}
             </p>
-            <p className="max-w-[400px] text-[11px] uppercase leading-[1.8] tracking-[0.08em] text-[var(--op-invitation-ink)] sm:text-xs">
+            <p className="max-w-[400px] text-[11px] uppercase leading-[1.45] tracking-[0.08em] text-[var(--op-invitation-ink)] sm:text-xs">
               {wedding.invitationVerse.text}
-              <span className="mt-1 block">{wedding.invitationVerse.reference}</span>
+              <span className="block">{wedding.invitationVerse.reference}</span>
             </p>
             <p className="op-script-heading !text-[34px] text-[var(--op-invitation-ink)] [@media(max-width:700px)]:!text-[28px]">
               {wedding.date}

@@ -19,7 +19,6 @@
 .invitation section { scroll-margin-top: 24px; }
 .invitation a { text-underline-offset: 5px; }
 .coverStage { background: #b1bea9; perspective: 1600px; color: #edf0eb; }
-.coverStage::before { content: ""; position: absolute; inset: 20px; border: 1px solid #5c735a55; pointer-events: none; }
 .passportBook { transform-style: preserve-3d; }
 .turningCover { position: relative; transform-style: preserve-3d; transform-origin: 0% 50%; }
 .passport { background: #526b55; border-radius: 5px 20px 20px 5px; box-shadow: 12px 22px 60px #2f422d38, inset 5px 0 9px #263e3840; backface-visibility: hidden; transform: translateZ(2px); }

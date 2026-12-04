@@ -35,6 +35,7 @@ function loadMiddleware(environment: "development" | "production"): MiddlewareUn
 }
 
 for (const [name, slug, domain] of [
+  ["Bernie and Glenna", "bernie-and-glenna", "bernieandglennawedding.moderninvites.com"],
   ["Christina", "christina-and-reboden", "christinaandrebodenwedding.moderninvites.com"],
   ["Edcel", "edcel-and-apreal", "edcelandaprealwedding.moderninvites.com"],
   ["Jaydee", "jaydee-and-bea", "jaydeeandbeawedding.moderninvites.com"],
@@ -84,6 +85,9 @@ for (const [name, slug, domain] of [
 test("the retired-page matcher excludes public roots, RSVP APIs and invitation media", () => {
   const { config } = loadMiddleware("production");
   const origin = "https://edcelandaprealwedding.moderninvites.com";
+  for (const pathname of ["/bernie-and-glenna", "/bernie-and-glenna/"]) {
+    assert.equal(unstable_doesMiddlewareMatch({ config, nextConfig: {}, url: `${origin}${pathname}` }), true);
+  }
   for (const pathname of ["/christina-and-reboden", "/christina-and-reboden/", "/jaydee-and-bea", "/jaydee-and-bea/", "/edcel-and-apreal", "/edcel-and-apreal/", "/mario-and-inah", "/marian-and-deejay", "/marian-and-deejay/", "/marian-and-deejay/calendar", "/marian-and-dee-jay", "/marian-and-dee-jay/calendar", "/admin/events"]) {
     assert.equal(unstable_doesMiddlewareMatch({ config, nextConfig: {}, url: `${origin}${pathname}` }), true);
   }

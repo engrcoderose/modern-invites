@@ -9,6 +9,28 @@ import nextConfig from "../next.config.ts";
 import { getInvitationUrl } from "../lib/invitation-url.ts";
 import { isCrossSiteRequest } from "../lib/rsvp/security.ts";
 
+test("Bernie and Glenna's requested domain serves the invitation and preserves query parameters", async () => {
+  const origin = "https://bernieandglennawedding.moderninvites.com";
+  assert.equal(getInvitationUrl("bernie-and-glenna"), `${origin}/`);
+  const response = await unstable_getResponseFromNextConfig({ url: `${origin}/?ref=invitation`, nextConfig });
+  assert.equal(getRewrittenUrl(response), `${origin}/bernie-and-glenna?ref=invitation`);
+  assert.equal(getRedirectUrl(response), null);
+
+  for (const pathname of ["/bernie-and-glenna", "/api/rsvp/submit", "/_next/image", "/_next/static/chunk.js", "/icon.png"]) {
+    const result = await unstable_getResponseFromNextConfig({ url: `${origin}${pathname}`, nextConfig });
+    assert.equal(getRewrittenUrl(result), null);
+    assert.equal(getRedirectUrl(result), null);
+  }
+});
+
+test("Bernie and Glenna's local test route is not redirected", async () => {
+  for (const origin of ["http://localhost:3000", "http://127.0.0.1:3018", "http://[::1]:3018"]) {
+    const response = await unstable_getResponseFromNextConfig({ url: `${origin}/bernie-and-glenna?ref=preview`, nextConfig });
+    assert.equal(getRedirectUrl(response), null);
+    assert.equal(getRewrittenUrl(response), null);
+  }
+});
+
 test("Christina and Reboden's public domain serves the invitation and preserves guest links", async () => {
   const origin = "https://christinaandrebodenwedding.moderninvites.com";
   assert.equal(getInvitationUrl("christina-and-reboden"), `${origin}/`);
@@ -262,6 +284,9 @@ test("the main site and nonmatching hosts keep their root routes", async () => {
   for (const host of [
     "moderninvites.com",
     "www.moderninvites.com",
+    "otherbernieandglennawedding.moderninvites.com",
+    "bernieandglennaweddingXmoderninvitesXcom",
+    "bernieandglennawedding.moderninvites.com.example.org",
     "otherchristinaandrebodenwedding.moderninvites.com",
     "christinaandrebodenweddingXmoderninvitesXcom",
     "christinaandrebodenwedding.moderninvites.com.example.org",

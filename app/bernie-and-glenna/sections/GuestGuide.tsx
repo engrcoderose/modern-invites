@@ -25,9 +25,9 @@ export default function GuestGuide() {
         </Reveal>
         <Reveal delay={0.1} className="mb-5 mt-5 sm:mb-6 sm:mt-6"><FlightDivider /></Reveal>
         <Reveal as="p" variant="text" delay={0.15} className={`${styles.attire} mb-6 sm:mb-8`}>Semi-formal</Reveal>
-        <Reveal as="p" variant="text" delay={0.2} className={`${styles.description} mx-auto max-w-2xl`}>Dress for a day of love and celebration. Our wedding colours are sage green and metallic silver.</Reveal>
-        <div className="mt-8 flex justify-center gap-8 sm:mt-10 sm:gap-10">
-          {[{ name: "Sage green", className: styles.sageSwatch }, { name: "Metallic silver", className: styles.silverSwatch }].map((color, index) => (
+        <Reveal as="p" variant="text" delay={0.2} className={`${styles.description} mx-auto max-w-2xl`}>Dress for a day of love and celebration. Our wedding colours are sage green, metallic silver, forest green, and warm beige.</Reveal>
+        <div className="mx-auto mt-8 grid max-w-md grid-cols-2 justify-items-center gap-x-8 gap-y-6 sm:mt-10 sm:max-w-none sm:grid-cols-4 sm:gap-10">
+          {[{ name: "Sage green", className: styles.sageSwatch }, { name: "Metallic silver", className: styles.silverSwatch }, { name: "Forest green", className: styles.forestSwatch }, { name: "Warm beige", className: styles.beigeSwatch }].map((color, index) => (
             <Reveal variant="stamp" delay={0.25 + index * 0.08} key={color.name}><span aria-hidden="true" className={`${color.className} mx-auto mb-2 block size-16 rounded-full sm:size-20`} /><span className="text-sm">{color.name}</span></Reveal>
           ))}
         </div>

@@ -9,6 +9,7 @@ export const entourage = {
     { name: "Josiebel M. Tangunan" },
   ] satisfies EntourageName[],
   officiatingMinisters: [
+    { name: "Pastor Porferio E. Lagunday Jr." },
     { name: "Pastor Presco C. Estrada Jr." },
     { name: "Pastor Hyre N. Tangonan" },
   ] satisfies EntourageName[],

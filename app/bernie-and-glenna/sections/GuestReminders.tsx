@@ -14,7 +14,7 @@ export default function GuestReminders() {
       <Reveal as="h2" variant="text" id="reminders-heading" className={`${styles.sectionHeading} mb-10 text-center`}>A few gentle reminders</Reveal>
       <div className={`${styles.boardingPass} grid overflow-hidden md:grid-cols-[1fr_1fr_1fr_150px]`}>
         {reminders.map(({ title, message }, index) => (
-          <Reveal as="article" key={title} variant="text" delay={index * 0.08} className={`${styles.venue} p-7 sm:p-9`}>
+          <Reveal as="article" key={title} variant="text" delay={index * 0.08} className={`${styles.venue} p-7 sm:p-9 md:flex md:flex-col md:justify-center md:text-center`}>
             <h3 className={`${styles.venueHeading} mb-6 text-center`}>{title}</h3>
             <p className="text-sm leading-7">{message}</p>
           </Reveal>
