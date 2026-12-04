@@ -1,0 +1,40 @@
+{
+  "format": "WebP",
+  "quality": 85,
+  "maxEdge": 1600,
+  "autoOriented": true,
+  "photos": [
+    {
+      "original": "John Dimain-1561.jpeg",
+      "filename": "proposal-sparklers-v1.webp",
+      "before": 14534285,
+      "after": 195904,
+      "width": 1600,
+      "height": 1066
+    },
+    {
+      "original": "_MG_0215.jpeg",
+      "filename": "engagement-portrait-v1.webp",
+      "before": 8142375,
+      "after": 143956,
+      "width": 1067,
+      "height": 1600
+    },
+    {
+      "original": "John Dimain-1566.jpeg",
+      "filename": "proposal-embrace-v1.webp",
+      "before": 17379753,
+      "after": 50640,
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "original": "John Dimain-1589.jpeg",
+      "filename": "engagement-ring-v1.webp",
+      "before": 22385400,
+      "after": 277284,
+      "width": 1067,
+      "height": 1600
+    }
+  ]
+}

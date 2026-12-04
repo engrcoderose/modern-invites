@@ -1,0 +1,416 @@
+@font-face { font-family:"BA Imperial"; src:url("../assets/fonts/imperial-script.ttf") format("truetype"); font-weight:400; font-display:swap; }
+@font-face { font-family:"BA Instrument"; src:url("../assets/fonts/instrument-serif.ttf") format("truetype"); font-weight:400; font-display:swap; }
+@font-face { font-family:"BA Mea Culpa"; src:url("../assets/fonts/mea-culpa-latin.woff2") format("woff2"); font-weight:400; font-display:swap; }
+@font-face { font-family:"BA Inter"; src:url("../assets/fonts/inter-latin.woff2") format("woff2"); font-weight:100 900; font-display:swap; }
+@font-face { font-family:"BA Noto"; src:url("../assets/fonts/noto-serif-latin.woff2") format("woff2"); font-weight:400 600; font-display:swap; }
+.ben-aj-invitation .ba-rsvp-word {
+  font-family: "BA Noto", Georgia, serif;
+}
+
+.ben-aj-invitation {
+  --ba-beige: 232 221 203;
+  --ba-cream: var(--ba-beige);
+  --ba-chocolate: 46 33 30;
+  --ba-gold: 177 158 112;
+  --ba-paper: var(--ba-beige);
+  --ba-ink: 49 39 35;
+  --ba-muted: 104 95 80;
+  --ba-accent: 82 89 58;
+  --ba-accent-dark: 68 75 48;
+  --ba-line: 153 143 114;
+  --ba-olive: 88 92 65;
+  --ba-olive-deep: 58 63 44;
+  --ba-olive-shadow: 34 37 28;
+  --ba-sage: 172 176 148;
+  --ba-ivory: 248 244 235;
+  --ba-clay: 173 157 129;
+  --ba-sand: 224 210 187;
+  --ba-error: 146 47 37;
+  --radius: .5rem;
+  --font-inter: "BA Inter";
+  --font-imperial: "BA Imperial";
+  --font-instrument-serif: "BA Instrument";
+  --font-mea-culpa: "BA Mea Culpa";
+  font-family: "BA Noto", Georgia, serif;
+  color-scheme: light;
+}
+
+
+
+.ben-aj-invitation .ba-botanical {
+  filter: saturate(.45) sepia(.18);
+}
+
+.ben-aj-invitation section[id] {
+  scroll-margin-top: 5rem;
+}
+
+/* Reference navigation and section interaction details. */
+.ben-aj-invitation .ba-nav-link::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 7px;
+  height: 1px;
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 350ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.ben-aj-invitation .ba-nav-link:hover::after,
+.ben-aj-invitation .ba-nav-link:focus-visible::after {
+  transform: scaleX(1);
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .ben-aj-invitation .ba-hover-card {
+    transition: transform 450ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .ben-aj-invitation .ba-hover-card:hover {
+    transform: translateY(-5px);
+  }
+}
+
+
+
+.ben-aj-invitation .ba-entourage { background: rgb(var(--ba-chocolate)); }
+.ben-aj-invitation .ba-entourage-pattern {
+  background-size: 760px auto;
+  background-repeat: repeat;
+  mix-blend-mode: screen;
+  opacity: 0.12;
+}
+
+.ben-aj-invitation .ba-entourage-sponsors {
+  background: radial-gradient(ellipse at center, rgb(var(--ba-ivory) / 0.05), transparent 72%);
+}
+.ben-aj-invitation .ba-entourage-sponsors::before,
+.ben-aj-invitation .ba-entourage-sponsors::after {
+  content: "";
+  position: absolute;
+  left: 8%;
+  right: 8%;
+  height: 1px;
+  background: linear-gradient(to right, transparent, rgb(var(--ba-ivory) / 0.3), transparent);
+  pointer-events: none;
+}
+.ben-aj-invitation .ba-entourage-sponsors::before {
+  top: 0;
+}
+.ben-aj-invitation .ba-entourage-sponsors::after {
+  bottom: 0;
+}
+
+
+
+.ben-aj-invitation .ba-prenup-frame::before,
+.ben-aj-invitation .ba-prenup-frame::after {
+  content: "";
+  position: absolute;
+  inset: -3px;
+  pointer-events: none;
+  border: 1px solid rgb(var(--ba-line));
+  border-radius: 7px;
+}
+@media (min-width: 640px) {
+  .ben-aj-invitation .ba-prenup-frame::before,
+  .ben-aj-invitation .ba-prenup-frame::after {
+    inset: -7px;
+    border-radius: 17px;
+  }
+}
+.ben-aj-invitation .ba-prenup-frame::before {
+  clip-path: polygon(0 0, 22px 0, 22px 22px, calc(100% - 22px) 22px, calc(100% - 22px) 0, 100% 0, 100% 22px, 0 22px);
+}
+.ben-aj-invitation .ba-prenup-frame::after {
+  clip-path: polygon(0 calc(100% - 22px), 100% calc(100% - 22px), 100% 100%, calc(100% - 22px) 100%, calc(100% - 22px) calc(100% - 22px), 22px calc(100% - 22px), 22px 100%, 0 100%);
+}
+/* Brown cotton-paper mail composition on a warm beige surface. */
+.ben-aj-invitation .ba-envelope-table { background: rgb(var(--ba-beige)); }
+.ben-aj-invitation .ba-opening-flowers { filter: drop-shadow(2px 4px 3px #3a221d20); }
+.ben-aj-invitation .ba-envelope-scene {
+  perspective: 1600px;
+  perspective-origin: 50% 20%;
+  isolation: isolate;
+  background: #5a3930;
+  box-shadow: 0 2px 3px #27251440, 5px 15px 22px #514b3429, 15px 38px 65px #514b342e;
+}
+.ben-aj-invitation .ba-envelope-paper {
+  background-color: #5a3930;
+  background-image: linear-gradient(#20120f38, #20120f38), var(--ba-envelope-paper);
+  background-blend-mode: multiply, luminosity;
+  background-size: auto, 420px 420px;
+}
+.ben-aj-invitation .ba-envelope-back {
+  filter: brightness(.64);
+  box-shadow: inset 0 8px 20px #21141066;
+}
+.ben-aj-invitation .ba-envelope-left {
+  clip-path: polygon(0 0, 55% 55%, 0 100%);
+  filter: brightness(.94);
+}
+.ben-aj-invitation .ba-envelope-right {
+  clip-path: polygon(100% 0, 45% 55%, 100% 100%);
+  filter: brightness(.88);
+}
+.ben-aj-invitation .ba-envelope-bottom {
+  border-radius: 0 0 5px 5px;
+  clip-path: polygon(0 100%, 0 98%, 37% 47%, 63% 47%, 100% 98%, 100% 100%);
+  box-shadow: inset 0 -1px 1px #c4a28c55;
+}
+.ben-aj-invitation .ba-envelope-flap { transform-style: preserve-3d; }
+.ben-aj-invitation .ba-envelope-flap-face {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  clip-path: var(--ba-envelope-flap-clip);
+}
+.ben-aj-invitation .ba-envelope-flap-rim {
+  background: #2f1a14;
+  transform: translate3d(0, 2px, 0);
+}
+.ben-aj-invitation .ba-envelope-flap-front { transform: translateZ(1px); }
+.ben-aj-invitation .ba-envelope-flap-back {
+  filter: brightness(.87);
+  transform: rotateY(180deg);
+}
+.ben-aj-invitation .ba-envelope-seal-position {
+  transform: translate(-50%, -50%);
+  transform-style: preserve-3d;
+}
+.ben-aj-invitation .ba-envelope-pocket-shade {
+  clip-path: polygon(0 0, 50% 55%, 100% 0, 100% 100%, 0 100%);
+  background: linear-gradient(90deg, #21141038, transparent 16% 80%, #2114104d), linear-gradient(0deg, #21141066, transparent 45%);
+  box-shadow: inset 0 -2px 3px #21141077, inset 1px 0 1px #ffffff12;
+}
+.ben-aj-invitation .ba-envelope-seal { backface-visibility: hidden; filter: drop-shadow(2px 4px 2px #25140e8c) drop-shadow(4px 9px 7px #25140e38); }
+.ben-aj-invitation .ba-envelope-lift-shadow { filter: blur(2px) drop-shadow(1px 5px 3px #21141070); }
+.ben-aj-invitation .ba-envelope-flap-shadow-shape { background: #352019; clip-path: var(--ba-envelope-flap-clip); }
+
+/* Layered photo cards retain the invitation's warm palette. */
+.ben-aj-invitation .ba-gallery-stage {
+  perspective: 1200px;
+}
+.ben-aj-invitation .ba-gallery-photo {
+  backface-visibility: hidden;
+  box-shadow: 0 18px 40px -16px #51463e55;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ben-aj-invitation *,
+  .ben-aj-invitation *::before,
+  .ben-aj-invitation *::after {
+    animation: none !important;
+    transition-duration: 0s !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Gentle hero entrance and photo movement follow the slideshow playback state. */
+.ben-aj-invitation .hero-reveal {
+  animation-name: ba-hero-reveal;
+  animation-duration: 1800ms;
+  animation-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+  animation-fill-mode: both;
+}
+.ben-aj-invitation .hero-name {
+  animation-name: ba-hero-name-unveil;
+  animation-duration: 4200ms;
+  animation-timing-function: cubic-bezier(0.32, 0, 0.2, 1);
+}
+.ben-aj-invitation .hero-ampersand {
+  animation-name: ba-hero-ampersand;
+  animation-duration: 3200ms;
+  animation-timing-function: cubic-bezier(0.32, 0, 0.2, 1);
+}
+
+.ben-aj-invitation .hero-scroll-cue {
+  animation: ba-hero-scroll 2400ms ease-in-out infinite;
+  animation-play-state: paused;
+}
+.ben-aj-invitation #top[data-playing="true"] .hero-scroll-cue {
+  animation-play-state: running;
+}
+.ben-aj-invitation #top[data-visible="false"] .hero-reveal {
+  animation-play-state: paused;
+}
+@keyframes ba-hero-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+    filter: blur(3px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+  }
+}
+/* Reveal each complete name to retain the script font's connected strokes. */
+@keyframes ba-hero-name-unveil {
+  from {
+    opacity: 0;
+    clip-path: inset(-35% 110% -35% -25%);
+    transform: translateY(14px) rotate(-0.8deg) scale(0.985);
+    filter: blur(3px);
+  }
+  45% {
+    opacity: 1;
+    filter: blur(0);
+  }
+  to {
+    opacity: 1;
+    clip-path: inset(-35% -25% -35% -25%);
+    transform: translateY(0) rotate(0) scale(1);
+    filter: blur(0);
+  }
+}
+@keyframes ba-hero-ampersand {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+    filter: blur(3px);
+    text-shadow: 0 0 22px #e0c3ad80;
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+    filter: blur(0);
+    text-shadow: 0 0 0 transparent;
+  }
+}
+
+@keyframes ba-hero-scroll {
+  0%,
+  100% {
+    transform: translateY(0);
+    opacity: 0.5;
+  }
+  50% {
+    transform: translateY(12px);
+    opacity: 1;
+  }
+}
+
+.ben-aj-invitation :is(a,button,input,select,summary):focus-visible {outline:2px solid currentColor;outline-offset:4px;}
+.ben-aj-invitation input::placeholder {color:rgb(var(--ba-muted));opacity:1;}
+.ben-aj-invitation ::selection {color:rgb(var(--ba-ivory));background:rgb(var(--ba-accent));}
+.ben-aj-invitation :is(input,select) {caret-color:rgb(var(--ba-accent));}
+.ben-aj-invitation .ba-script {font-family:var(--font-imperial),cursive;font-weight:400;}
+.ben-aj-invitation .ba-display {font-family:var(--font-instrument-serif),Georgia,serif;font-weight:400;}
+.ben-aj-invitation .ba-crossfade-layer {transition-property:opacity;transition-timing-function:ease-in-out;}
+.ben-aj-invitation .ba-hero-photo { object-position: var(--ba-photo-position, center); }
+@media (max-width: 767px) {
+  .ben-aj-invitation .ba-hero-photo {
+    object-position: var(--ba-mobile-photo-position, center top);
+  }
+}
+
+/* Muted paper stocks and engraved details tie the suite together. */
+.ben-aj-invitation .ba-stationery::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: url("../assets/artwork/olive-fiber-paper-v1.webp") repeat;
+  background-size: 420px 420px;
+  filter: grayscale(1);
+  opacity: var(--ba-paper-grain, .12);
+  mix-blend-mode: multiply;
+  pointer-events: none;
+}
+.ben-aj-invitation .ba-ivory-paper { --ba-paper-grain: .035; background-color: rgb(var(--ba-paper)); }
+.ben-aj-invitation .ba-olive-paper { background-color: rgb(var(--ba-olive)); }
+.ben-aj-invitation .ba-chocolate-paper { background-color: rgb(var(--ba-chocolate)); }
+.ben-aj-invitation .ba-dark-paper {
+  --ba-ink: 243 239 229;
+  --ba-muted: 222 215 198;
+  --ba-accent-dark: 212 197 161;
+  --ba-line: 166 158 125;
+}
+.ben-aj-invitation .ba-stationery-frame {
+  color: rgb(var(--ba-line) / var(--ba-frame-opacity, .65));
+  border: 1px solid currentColor;
+}
+.ben-aj-invitation .ba-stationery-frame::before {
+  content: "";
+  position: absolute;
+  inset: 5px;
+  border: 1px solid rgb(var(--ba-line) / var(--ba-frame-inner-opacity, .3));
+}
+.ben-aj-invitation .ba-stationery-frame svg {
+  stroke: currentColor;
+  stroke-width: .8;
+  background-color: inherit;
+}
+.ben-aj-invitation .ba-venue-card,
+.ben-aj-invitation .ba-seat-finder-card {
+  --ba-line: var(--ba-olive-deep);
+  --ba-accent-dark: var(--ba-olive-deep);
+  --ba-frame-opacity: 1;
+  --ba-frame-inner-opacity: 1;
+}
+.ben-aj-invitation .ba-photograph {
+  filter: var(--tw-blur, ) saturate(.76) sepia(.12) contrast(.96) brightness(.94);
+}
+.ben-aj-invitation .ba-navigation { font-family: var(--font-inter), Arial, sans-serif; }
+.ben-aj-invitation .ba-photo-mount { border: 7px solid rgb(var(--ba-cream)); box-shadow: 0 10px 24px -14px #2e211e77; }
+.ben-aj-invitation .ba-stationery img[alt=""]:not([data-original-colors]) { filter: saturate(.5) sepia(.18); }
+
+
+/* A lace-edged paper band with photographic overlaps, scoped to Our Story. */
+.ben-aj-invitation .ba-story-board { background-color: rgb(var(--ba-chocolate)); }
+.ben-aj-invitation .ba-story-paper { box-shadow: 0 14px 40px #00000030; }
+.ben-aj-invitation .ba-story-lace {
+  background-image: var(--ba-story-lace);
+  background-repeat: repeat-x;
+  background-size: auto 100%;
+  filter: drop-shadow(0 2px 1px #00000030);
+}
+.ben-aj-invitation .ba-story-print { box-shadow: 0 8px 18px #00000030; }
+.ben-aj-invitation .ba-story-gold-frame { filter: drop-shadow(4px 10px 6px #00000070); }
+
+/* Scale the live type with the supplied plaque, keeping its gold edge clear. */
+.ben-aj-invitation .ba-countdown-plaque {
+  container-type: inline-size;
+  color: #56372d;
+  filter: drop-shadow(0 3px 3px #3b24141c);
+}
+.ben-aj-invitation .ba-countdown-heading { font-size: clamp(1.25rem, 6cqw, 3rem); }
+.ben-aj-invitation .ba-countdown-number { font-size: clamp(1.55rem, 10.2cqw, 5rem); }
+.ben-aj-invitation .ba-countdown-label { font-size: clamp(.625rem, 2.2cqw, 1rem); }
+.ben-aj-invitation .ba-countdown-lace {
+  background-image: var(--ba-countdown-lace);
+  background-repeat: repeat-x;
+  background-size: auto 100%;
+}
+
+/* Cream cartouche, original-color florals, and dark textured paper. */
+.ben-aj-invitation .ba-sharing-plaque { container-type: inline-size; }
+.ben-aj-invitation .ba-sharing-title { color: #636b2f; font-size: clamp(1.85rem, 10cqw, 6rem); }
+.ben-aj-invitation .ba-sharing-message { color: #5d632e; font-size: clamp(.6875rem, 2.5cqw, 1.25rem); }
+.ben-aj-invitation .ba-sharing-pending { font-size: clamp(.625rem, 2cqw, 1rem); }
+
+/* Reference-inspired interactions, confined to the scrolling invitation. */
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .ben-aj-invitation .ba-strip-hover { transition: border-color 500ms ease, box-shadow 500ms ease; }
+  .ben-aj-invitation :is(.ba-strip-hover, .ba-story-print, .ba-photo-mount) img { transition: transform 1000ms cubic-bezier(.22,.7,.2,1); }
+  .ben-aj-invitation :is(.ba-strip-hover, .ba-story-print, .ba-photo-mount):hover img { transform: scale(1.08); }
+  .ben-aj-invitation .ba-strip-hover:hover { border-color: rgb(var(--ba-gold)); box-shadow: 0 8px 28px #00000050, 0 0 15px #b19e7040; }
+  .ben-aj-invitation .ba-strip-hover::after {
+    content: "";
+    position: absolute;
+    inset: 0 auto 0 0;
+    width: 45%;
+    pointer-events: none;
+    background: linear-gradient(90deg, transparent, #fff4dc45, transparent);
+    transform: translateX(-180%) skewX(-18deg);
+  }
+  .ben-aj-invitation .ba-strip-hover:hover::after { animation: ba-photo-sheen 1100ms ease-out; }
+  .ben-aj-invitation .ba-entourage li:hover { color: rgb(var(--ba-gold)); }
+  .ben-aj-invitation #rsvp button { transition: box-shadow 400ms ease, translate 400ms ease; }
+  .ben-aj-invitation #rsvp button:hover { box-shadow: 0 0 0 3px #b19e7040, 0 8px 20px #31272326; translate: 0 -2px; }
+  .ben-aj-invitation #faq button:hover > svg { filter: drop-shadow(0 0 4px #b19e70); }
+}
+@keyframes ba-photo-sheen {
+  from { transform: translateX(-180%) skewX(-18deg); }
+  to { transform: translateX(360%) skewX(-18deg); }
+}

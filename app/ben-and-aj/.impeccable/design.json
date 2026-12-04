@@ -1,0 +1,503 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-03T10:23:45.666Z",
+  "title": "Design System: Ben and AJ",
+  "extensions": {
+    "colorMeta": {
+      "chocolate": {
+        "role": "primary",
+        "displayName": "Chocolate",
+        "tonalRamp": [
+          "oklch(15% 0.0268 41.47)",
+          "oklch(26% 0.0268 41.47)",
+          "oklch(38% 0.0268 41.47)",
+          "oklch(49% 0.0268 41.47)",
+          "oklch(61% 0.0268 41.47)",
+          "oklch(72% 0.0268 41.47)",
+          "oklch(84% 0.0268 41.47)",
+          "oklch(95% 0.0268 41.47)"
+        ]
+      },
+      "cream": {
+        "role": "neutral",
+        "displayName": "Cream",
+        "tonalRamp": [
+          "oklch(15% 0.0270 80.24)",
+          "oklch(26% 0.0270 80.24)",
+          "oklch(38% 0.0270 80.24)",
+          "oklch(49% 0.0270 80.24)",
+          "oklch(61% 0.0270 80.24)",
+          "oklch(72% 0.0270 80.24)",
+          "oklch(84% 0.0270 80.24)",
+          "oklch(95% 0.0270 80.24)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Warm Paper",
+        "tonalRamp": [
+          "oklch(15% 0.0160 82.79)",
+          "oklch(26% 0.0160 82.79)",
+          "oklch(38% 0.0160 82.79)",
+          "oklch(49% 0.0160 82.79)",
+          "oklch(61% 0.0160 82.79)",
+          "oklch(72% 0.0160 82.79)",
+          "oklch(84% 0.0160 82.79)",
+          "oklch(95% 0.0160 82.79)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Warm Ink",
+        "tonalRamp": [
+          "oklch(15% 0.0243 47.89)",
+          "oklch(26% 0.0243 47.89)",
+          "oklch(38% 0.0243 47.89)",
+          "oklch(49% 0.0243 47.89)",
+          "oklch(61% 0.0243 47.89)",
+          "oklch(72% 0.0243 47.89)",
+          "oklch(84% 0.0243 47.89)",
+          "oklch(95% 0.0243 47.89)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted Brown",
+        "tonalRamp": [
+          "oklch(15% 0.0295 68.97)",
+          "oklch(26% 0.0295 68.97)",
+          "oklch(38% 0.0295 68.97)",
+          "oklch(49% 0.0295 68.97)",
+          "oklch(61% 0.0295 68.97)",
+          "oklch(72% 0.0295 68.97)",
+          "oklch(84% 0.0295 68.97)",
+          "oklch(95% 0.0295 68.97)"
+        ]
+      },
+      "accent": {
+        "role": "primary",
+        "displayName": "Olive Accent",
+        "tonalRamp": [
+          "oklch(15% 0.0531 116.38)",
+          "oklch(26% 0.0531 116.38)",
+          "oklch(38% 0.0531 116.38)",
+          "oklch(49% 0.0531 116.38)",
+          "oklch(61% 0.0531 116.38)",
+          "oklch(72% 0.0531 116.38)",
+          "oklch(84% 0.0531 116.38)",
+          "oklch(95% 0.0531 116.38)"
+        ]
+      },
+      "accent-dark": {
+        "role": "primary",
+        "displayName": "Dark Olive Accent",
+        "tonalRamp": [
+          "oklch(15% 0.0484 120.82)",
+          "oklch(26% 0.0484 120.82)",
+          "oklch(38% 0.0484 120.82)",
+          "oklch(49% 0.0484 120.82)",
+          "oklch(61% 0.0484 120.82)",
+          "oklch(72% 0.0484 120.82)",
+          "oklch(84% 0.0484 120.82)",
+          "oklch(95% 0.0484 120.82)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Warm Line",
+        "tonalRamp": [
+          "oklch(15% 0.0417 79.84)",
+          "oklch(26% 0.0417 79.84)",
+          "oklch(38% 0.0417 79.84)",
+          "oklch(49% 0.0417 79.84)",
+          "oklch(61% 0.0417 79.84)",
+          "oklch(72% 0.0417 79.84)",
+          "oklch(84% 0.0417 79.84)",
+          "oklch(95% 0.0417 79.84)"
+        ]
+      },
+      "olive": {
+        "role": "primary",
+        "displayName": "Olive",
+        "tonalRamp": [
+          "oklch(15% 0.0531 116.38)",
+          "oklch(26% 0.0531 116.38)",
+          "oklch(38% 0.0531 116.38)",
+          "oklch(49% 0.0531 116.38)",
+          "oklch(61% 0.0531 116.38)",
+          "oklch(72% 0.0531 116.38)",
+          "oklch(84% 0.0531 116.38)",
+          "oklch(95% 0.0531 116.38)"
+        ]
+      },
+      "olive-deep": {
+        "role": "primary",
+        "displayName": "Deep Olive",
+        "tonalRamp": [
+          "oklch(15% 0.0305 128.39)",
+          "oklch(26% 0.0305 128.39)",
+          "oklch(38% 0.0305 128.39)",
+          "oklch(49% 0.0305 128.39)",
+          "oklch(61% 0.0305 128.39)",
+          "oklch(72% 0.0305 128.39)",
+          "oklch(84% 0.0305 128.39)",
+          "oklch(95% 0.0305 128.39)"
+        ]
+      },
+      "olive-shadow": {
+        "role": "neutral",
+        "displayName": "Olive Shadow",
+        "tonalRamp": [
+          "oklch(15% 0.0189 125.40)",
+          "oklch(26% 0.0189 125.40)",
+          "oklch(38% 0.0189 125.40)",
+          "oklch(49% 0.0189 125.40)",
+          "oklch(61% 0.0189 125.40)",
+          "oklch(72% 0.0189 125.40)",
+          "oklch(84% 0.0189 125.40)",
+          "oklch(95% 0.0189 125.40)"
+        ]
+      },
+      "sage": {
+        "role": "secondary",
+        "displayName": "Sage",
+        "tonalRamp": [
+          "oklch(15% 0.0381 108.89)",
+          "oklch(26% 0.0381 108.89)",
+          "oklch(38% 0.0381 108.89)",
+          "oklch(49% 0.0381 108.89)",
+          "oklch(61% 0.0381 108.89)",
+          "oklch(72% 0.0381 108.89)",
+          "oklch(84% 0.0381 108.89)",
+          "oklch(95% 0.0381 108.89)"
+        ]
+      },
+      "ivory": {
+        "role": "neutral",
+        "displayName": "Ivory",
+        "tonalRamp": [
+          "oklch(15% 0.0186 75.33)",
+          "oklch(26% 0.0186 75.33)",
+          "oklch(38% 0.0186 75.33)",
+          "oklch(49% 0.0186 75.33)",
+          "oklch(61% 0.0186 75.33)",
+          "oklch(72% 0.0186 75.33)",
+          "oklch(84% 0.0186 75.33)",
+          "oklch(95% 0.0186 75.33)"
+        ]
+      },
+      "clay": {
+        "role": "secondary",
+        "displayName": "Clay",
+        "tonalRamp": [
+          "oklch(15% 0.0503 70.99)",
+          "oklch(26% 0.0503 70.99)",
+          "oklch(38% 0.0503 70.99)",
+          "oklch(49% 0.0503 70.99)",
+          "oklch(61% 0.0503 70.99)",
+          "oklch(72% 0.0503 70.99)",
+          "oklch(84% 0.0503 70.99)",
+          "oklch(95% 0.0503 70.99)"
+        ]
+      },
+      "sand": {
+        "role": "neutral",
+        "displayName": "Sand",
+        "tonalRamp": [
+          "oklch(15% 0.0346 80.29)",
+          "oklch(26% 0.0346 80.29)",
+          "oklch(38% 0.0346 80.29)",
+          "oklch(49% 0.0346 80.29)",
+          "oklch(61% 0.0346 80.29)",
+          "oklch(72% 0.0346 80.29)",
+          "oklch(84% 0.0346 80.29)",
+          "oklch(95% 0.0346 80.29)"
+        ]
+      },
+      "error": {
+        "role": "error",
+        "displayName": "Form Error",
+        "tonalRamp": [
+          "oklch(15% 0.1353 29.19)",
+          "oklch(26% 0.1353 29.19)",
+          "oklch(38% 0.1353 29.19)",
+          "oklch(49% 0.1353 29.19)",
+          "oklch(61% 0.1353 29.19)",
+          "oklch(72% 0.1353 29.19)",
+          "oklch(84% 0.1353 29.19)",
+          "oklch(95% 0.1353 29.19)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Imperial Names",
+        "purpose": "Whole connected hero names; stacked mobile, inline from 768px."
+      },
+      "headline": {
+        "displayName": "Instrument Editorial",
+        "purpose": "Uppercase story headline and editorial section hierarchy."
+      },
+      "accent": {
+        "displayName": "Mea Culpa Accents",
+        "purpose": "Expressive heading words, countdown, RSVP phrase, and footer names."
+      },
+      "body": {
+        "displayName": "Inter Reading",
+        "purpose": "Readable prose, controls, labels, and navigation."
+      },
+      "label": {
+        "displayName": "Tracked Inter Label",
+        "purpose": "Uppercase section eyebrows; keep ordinary form labels untracked."
+      },
+      "rsvp-word": {
+        "displayName": "Noto RSVP Word",
+        "purpose": "Only the RSVP word within its surrounding Mea Culpa phrase."
+      },
+      "label-compact": {
+        "displayName": "Compact Opening Label",
+        "purpose": "The on-envelope Tap to open label uses Inter at 10px, tracking .28em; it becomes 12px from 640px."
+      }
+    },
+    "shadows": [
+      {
+        "name": "gallery-card",
+        "value": "0 18px 40px -16px #51463e55",
+        "purpose": "Layered photo-card perspective."
+      },
+      {
+        "name": "timeline-paper",
+        "value": "0 24px 70px -40px #57361c55",
+        "purpose": "Paper card separation from sand."
+      },
+      {
+        "name": "venue-card",
+        "value": "0 20px 60px -30px #211b1480",
+        "purpose": "Warm paper over darkened photography."
+      },
+      {
+        "name": "opening-media",
+        "value": "0 24px 80px #00000045",
+        "purpose": "Framed film-placeholder still."
+      },
+      {
+        "name": "framed-memories",
+        "value": "0 24px 65px #00000050",
+        "purpose": "Centered foreground over matching blurred background."
+      },
+      {
+        "name": "seal",
+        "value": "drop-shadow(2px 4px 2px #1d241b8c) drop-shadow(4px 9px 7px #1d241b38)",
+        "purpose": "Grounds the antique-gold For You raster seal before its independent release."
+      },
+      {
+        "name": "envelope",
+        "value": "0 2px 3px #27251440, 5px 15px 22px #514b3429, 15px 38px 65px #514b342e",
+        "purpose": "Olive cotton-paper envelope over the user-requested beige ground."
+      },
+      {
+        "name": "opening-florals",
+        "value": "drop-shadow(8px 18px 16px #4b483024)",
+        "purpose": "White/green photographic cutout separation from beige."
+      },
+      {
+        "name": "cream-card",
+        "value": "1px 5px 9px #1b231834",
+        "purpose": "Light separation behind the front envelope pocket during draw."
+      }
+    ],
+    "motion": [
+      {
+        "name": "envelope-lift",
+        "value": "1.2s cubic-bezier(0.42,0,0.2,1), 160ms delay",
+        "purpose": "Rounded triangular flap rotates to 180 degrees; guarded stacking moves it behind the card after 90 degrees; skipped for reduced motion."
+      },
+      {
+        "name": "seal-release",
+        "value": "380ms cubic-bezier(0.22,1,0.36,1)",
+        "purpose": "For You seal lifts, rotates -9 degrees, scales to 1.12, and fades independently."
+      },
+      {
+        "name": "card-draw",
+        "value": "1.2s cubic-bezier(0.22,1,0.36,1), 1.32s delay",
+        "purpose": "Cream card rises from 6% to -48% behind the pocket, then triggers cover fade."
+      },
+      {
+        "name": "envelope-settle",
+        "value": "1.25s cubic-bezier(0.22,1,0.36,1)",
+        "purpose": "Envelope moves down 12% and scales to .82 during normal opening to leave room for its open flap; skipped for reduced motion."
+      },
+      {
+        "name": "cover-fade",
+        "value": "450ms; 150ms reduced motion",
+        "purpose": "Normal fade begins on cream-card draw completion; reduced motion skips the spatial sequence and starts its short fade immediately before focus handoff."
+      },
+      {
+        "name": "scroll-reveal",
+        "value": "850ms cubic-bezier(0.22,1,0.36,1)",
+        "purpose": "Once-only configurable offset/scale and blur removal; delay capped at 240ms, content initially visible."
+      },
+      {
+        "name": "gallery",
+        "value": "650ms cubic-bezier(0.22,1,0.36,1)",
+        "purpose": "Side-card perspective, horizontal position, opacity, and scale; instant for reduced motion."
+      },
+      {
+        "name": "crossfade",
+        "value": "1s ease-in-out",
+        "purpose": "CSS opacity on the decoded incoming photo, with opaque outgoing layer until transition completion."
+      },
+      {
+        "name": "autoplay",
+        "value": "4000ms",
+        "purpose": "Between settled slides; pauses outside view, on hidden tabs, manual selection, and reduced motion."
+      },
+      {
+        "name": "nav-underline",
+        "value": "350ms cubic-bezier(0.22,1,0.36,1)",
+        "purpose": "Underline reveals left to right on hover/focus."
+      },
+      {
+        "name": "hover-card",
+        "value": "450ms cubic-bezier(0.22,1,0.36,1)",
+        "purpose": "Five-pixel upward lift only for hover-capable devices without reduced motion."
+      },
+      {
+        "name": "hero-name",
+        "value": "4200ms cubic-bezier(0.32,0,0.2,1)",
+        "purpose": "Unveils each whole connected name, with separate 3200ms ampersand treatment and delayed supporting copy."
+      },
+      {
+        "name": "photo-drift",
+        "value": "scroll-linked -18px to 18px",
+        "purpose": "Small desktop-only photo drift with scale 1.045; disabled for reduced motion."
+      },
+      {
+        "name": "footer-breeze",
+        "value": "8s ease-in-out infinite alternate",
+        "purpose": "Flower sway runs only while footer is in view and tab is visible; omitted for reduced motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      },
+      {
+        "name": "xl",
+        "value": "1280px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Map Action",
+      "kind": "button",
+      "refersTo": "button-map",
+      "description": "Rounded olive venue action with a contrasting hover.",
+      "html": "<a href=\"#location\" class=\"ds-map\"><svg viewBox=\"0 0 24 24\" width=\"15\" height=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" aria-hidden=\"true\"><path d=\"M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z\"/><circle cx=\"12\" cy=\"10\" r=\"2.5\"/></svg>View on map</a>",
+      "css": ".ds-map{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 24px;border:0;border-radius:6px;background:rgb(var(--ba-accent,91 97 62));color:rgb(var(--ba-ivory,255 246 234));text-decoration:none;cursor:pointer;transition:background-color 150ms ease;font:400 14px/20px 'BA Inter',Arial,sans-serif}.ds-map:hover{background:rgb(var(--ba-accent-dark,66 74 44))}.ds-map:focus-visible{outline:2px solid currentColor;outline-offset:4px}@media(prefers-reduced-motion:reduce){.ds-map{transition:none}}"
+    },
+    {
+      "name": "Preview Submission",
+      "kind": "button",
+      "refersTo": "button-preview",
+      "description": "Square, full-width submission action for the explicitly labeled browser-only sample.",
+      "html": "<button type=\"button\" class=\"ds-submit\">Find sample invitation</button>",
+      "css": ".ds-submit{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 24px;border:0;border-radius:6px;background:rgb(var(--ba-accent,91 97 62));color:rgb(var(--ba-ivory,255 246 234));text-decoration:none;cursor:pointer;transition:background-color 150ms ease;font:400 14px/20px 'BA Inter',Arial,sans-serif;width:100%;border-radius:0;padding:16px 24px;gap:12px}.ds-submit:hover{background:rgb(var(--ba-accent-dark,66 74 44))}.ds-submit:focus-visible{outline:2px solid currentColor;outline-offset:4px}.ds-submit:disabled{opacity:.6;cursor:wait}@media(prefers-reduced-motion:reduce){.ds-submit{transition:none}}"
+    },
+    {
+      "name": "Underlined RSVP Field",
+      "kind": "input",
+      "refersTo": "field",
+      "description": "Visible Inter label, full-opacity muted placeholder, and a single bottom rule.",
+      "html": "<div class=\"ds-field-ground\"><label class=\"ds-label\" for=\"ds-full-name\">Full invited name</label><input class=\"ds-field\" id=\"ds-full-name\" type=\"text\" placeholder=\"Try Alex Reyes\" autocomplete=\"off\"></div>",
+      "css": ".ds-field-ground{padding:24px;background:rgb(var(--ba-paper,246 240 229));color:rgb(var(--ba-ink,56 42 35));font:400 16px/24px 'BA Inter',Arial,sans-serif}.ds-label{display:block}.ds-field{display:block;width:100%;margin-top:8px;padding:12px 0;border:0;border-bottom:1px solid rgb(var(--ba-line,155 139 113));border-radius:0;background:transparent;color:rgb(var(--ba-ink,56 42 35));font:400 16px/24px 'BA Inter',Arial,sans-serif;caret-color:rgb(var(--ba-accent,91 97 62))}.ds-field::placeholder{color:rgb(var(--ba-muted,105 91 76));opacity:1}.ds-field:focus-visible{outline:2px solid currentColor;outline-offset:4px}"
+    },
+    {
+      "name": "Scrolled Navigation",
+      "kind": "nav",
+      "refersTo": "navigation-scrolled",
+      "description": "Deep-olive navigation state; the native disclosure is a static-panel stand-in for the React menu.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Invitation navigation\"><a href=\"#invitation\" class=\"ds-nav-mark\" aria-label=\"Ben and AJ, back to top\">B<span>&amp;</span><small>AJ</small></a><div class=\"ds-nav-links\"><a href=\"#story\">Our Story</a><a href=\"#program\">Program</a><a href=\"#rsvp\">RSVP</a></div><details class=\"ds-nav-menu\"><summary aria-label=\"Open navigation\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" aria-hidden=\"true\"><path d=\"M4 6h16M4 12h16M4 18h16\"/></svg></summary><div class=\"ds-nav-panel\"><a href=\"#story\">Our Story</a><a href=\"#program\">Program</a><a href=\"#rsvp\">RSVP</a></div></details></nav>",
+      "css": ".ds-nav{position:relative;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:12px 20px;background:rgb(var(--ba-olive-deep,53 61 44));color:white;font:400 14px/20px 'BA Inter',Arial,sans-serif}.ds-nav a{color:inherit;text-decoration:none}.ds-nav-mark{display:flex;align-items:center;justify-content:center;width:44px;height:44px;border:1px solid #fff9;border-radius:9999px;font:400 25px/1 'BA Instrument',serif}.ds-nav-mark span{font-family:'BA Imperial',cursive;font-size:.65em}.ds-nav-mark small{font-size:.72em}.ds-nav-links{display:none;gap:24px;align-items:center}.ds-nav-links a{position:relative;display:grid;min-height:44px;place-items:center}.ds-nav-links a:after{content:'';position:absolute;inset:auto 0 7px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform 350ms cubic-bezier(.22,1,.36,1)}.ds-nav-links a:hover:after,.ds-nav-links a:focus-visible:after{transform:scaleX(1)}.ds-nav-menu summary{display:grid;width:44px;height:44px;place-items:center;cursor:pointer;list-style:none}.ds-nav-menu summary::-webkit-details-marker{display:none}.ds-nav-panel{position:absolute;inset:100% 0 auto;z-index:2;display:flex;flex-direction:column;align-items:center;gap:8px;max-height:calc(100svh - 68px);overflow:auto;padding:20px;background:rgb(var(--ba-olive-deep,53 61 44));border-top:1px solid #fff3}.ds-nav-panel a{padding:12px 32px;font:400 20px/28px Georgia,serif}.ds-nav :is(a,summary):focus-visible{outline:2px solid currentColor;outline-offset:4px}@media(min-width:1280px){.ds-nav-links{display:flex}.ds-nav-menu{display:none}}@media(prefers-reduced-motion:reduce){.ds-nav-links a:after{transition:none}}"
+    },
+    {
+      "name": "Venue Card",
+      "kind": "card",
+      "refersTo": "venue-card",
+      "description": "Typography and action excerpt of the paper venue card; decorative source artwork is omitted from this self-contained specimen.",
+      "html": "<article class=\"ds-venue\"><h3 class=\"ds-venue-category\">The ceremony</h3><h4 class=\"ds-venue-name\">Ina ng Laging Saklolo</h4><p class=\"ds-venue-location\">Tagaytay</p><p class=\"ds-venue-time\">Entrance 2:30 PM · Ceremony 3:00 PM</p><a href=\"#location\" class=\"ds-venue-action\">View on map</a></article>",
+      "css": ".ds-venue{display:flex;flex-direction:column;padding:32px 24px;border-radius:8px;background:rgb(var(--ba-paper,246 240 229));color:rgb(var(--ba-ink,56 42 35));text-align:center;box-shadow:0 20px 60px -30px #211b1480}.ds-venue-category{margin:12px 0 24px;font:400 36px/1.25 'BA Imperial',script;color:rgb(var(--ba-accent-dark,66 74 44))}.ds-venue-name{margin:0;font:400 30px/1.25 'BA Instrument',serif}.ds-venue-location{margin:12px 0 0;font:400 16px/28px 'BA Inter',Arial,sans-serif;color:rgb(var(--ba-muted,105 91 76))}.ds-venue-time{margin:16px 0;padding:12px 0;font:400 14px/20px 'BA Inter',Arial,sans-serif}.ds-venue-action{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 24px;border:0;border-radius:6px;background:rgb(var(--ba-accent,91 97 62));color:rgb(var(--ba-ivory,255 246 234));text-decoration:none;cursor:pointer;transition:background-color 150ms ease;font:400 14px/20px 'BA Inter',Arial,sans-serif;align-self:center;margin-top:auto}.ds-venue-action:hover{background:rgb(var(--ba-accent-dark,66 74 44))}.ds-venue-action:focus-visible{outline:2px solid currentColor;outline-offset:4px}@media(hover:hover) and (prefers-reduced-motion:no-preference){.ds-venue{transition:transform 450ms cubic-bezier(.22,1,.36,1)}.ds-venue:hover{transform:translateY(-5px)}}@media(prefers-reduced-motion:reduce){.ds-venue-action{transition:none}}"
+    },
+    {
+      "name": "Timeline Paper",
+      "kind": "card",
+      "refersTo": "timeline-card",
+      "description": "Inset paper framing and editorial heading excerpt of the illustrated vertical timeline.",
+      "html": "<article class=\"ds-timeline\"><h2 class=\"ds-timeline-title\">Wedding <em>timeline</em></h2><p class=\"ds-timeline-date\">January 8, 2027</p><ol class=\"ds-timeline-list\"><li><time>2:30 PM</time><span>The entrance</span></li><li><time>3:00 PM</time><span>The ceremony</span></li></ol></article>",
+      "css": ".ds-timeline{position:relative;padding:48px 20px;border:1px solid rgb(var(--ba-line,155 139 113)/.7);border-radius:16px;background:rgb(var(--ba-paper,246 240 229));color:rgb(var(--ba-ink,56 42 35));box-shadow:0 24px 70px -40px #57361c55}.ds-timeline:before{content:'';position:absolute;inset:9px;border:1px solid rgb(var(--ba-line,155 139 113)/.45);border-radius:inherit;pointer-events:none}.ds-timeline-title{position:relative;margin:0;text-align:center;font:400 36px/1.1 'BA Instrument',serif}.ds-timeline-title em{font-family:'BA Mea Culpa',serif;font-weight:400;color:rgb(var(--ba-accent-dark,66 74 44))}.ds-timeline-date{margin:16px 0 0;text-align:center;text-transform:uppercase;letter-spacing:.2em;font:400 12px/16px 'BA Inter',Arial,sans-serif;color:rgb(var(--ba-muted,105 91 76))}.ds-timeline-list{margin:40px auto 0;padding:0 0 0 24px;max-width:256px;list-style:none;border-left:1px dashed rgb(var(--ba-line,155 139 113))}.ds-timeline-list li{display:flex;flex-direction:column;gap:8px;min-height:96px;font:400 20px/1.25 'BA Instrument',serif}.ds-timeline-list time{font-size:30px;color:rgb(var(--ba-accent-dark,66 74 44))}"
+    },
+    {
+      "name": "Numbered FAQ Row",
+      "kind": "custom",
+      "description": "Numbered editorial prompt on paper; native disclosure represents the shared single-open accordion in the static panel.",
+      "html": "<div class=\"ds-faq-ground\"><details class=\"ds-faq\"><summary class=\"ds-faq-question\"><span class=\"ds-faq-number\">01</span><span>When should I RSVP?</span><svg viewBox=\"0 0 16 16\" width=\"20\" height=\"20\" aria-hidden=\"true\"><path d=\"m4 6 4 4 4-4\" fill=\"none\" stroke=\"currentColor\"/></svg></summary><p class=\"ds-faq-answer\">Please reply on or before December 18, 2026 so we can prepare for the celebration.</p></details></div>",
+      "css": ".ds-faq-ground{padding:0 20px;border-block:1px solid rgb(var(--ba-line,155 139 113));background:rgb(var(--ba-paper,246 240 229)/.7);color:rgb(var(--ba-ink,56 42 35))}.ds-faq{border-bottom:1px solid rgb(var(--ba-line,155 139 113)/.6)}.ds-faq-question{display:flex;align-items:center;gap:16px;padding:24px 0;cursor:pointer;list-style:none;font:400 20px/28px 'BA Instrument',serif}.ds-faq-question::-webkit-details-marker{display:none}.ds-faq-question svg{margin-left:auto;flex-shrink:0;color:rgb(var(--ba-accent-dark,66 74 44))}.ds-faq-number{font:400 10px/1 'BA Inter',Arial,sans-serif;letter-spacing:.12em;color:rgb(var(--ba-accent-dark,66 74 44))}.ds-faq-question:focus-visible{outline:2px solid currentColor;outline-offset:4px}.ds-faq[open] svg{transform:rotate(180deg)}.ds-faq-answer{margin:0;padding:0 0 24px;color:rgb(var(--ba-muted,105 91 76));font:400 14px/32px 'BA Inter',Arial,sans-serif}"
+    },
+    {
+      "name": "B and AJ Monogram",
+      "kind": "custom",
+      "description": "Fine circular outline with Instrument initials and an Imperial ampersand.",
+      "html": "<span class=\"ds-monogram\" role=\"img\" aria-label=\"Ben and AJ monogram\"><span class=\"ds-monogram-ring\" aria-hidden=\"true\"></span><span class=\"ds-monogram-type\" aria-hidden=\"true\">B<span class=\"ds-monogram-and\">&amp;</span><span class=\"ds-monogram-aj\">AJ</span></span></span>",
+      "css": ".ds-monogram{position:relative;display:inline-flex;align-items:center;justify-content:center;width:96px;height:96px;color:rgb(var(--ba-ink,56 42 35));font-size:20px}.ds-monogram-ring{position:absolute;inset:7%;border:1px solid currentColor;border-radius:9999px;opacity:.7}.ds-monogram-type{font:400 1.8em/1 'BA Instrument',serif}.ds-monogram-and{margin:0 2px;font-family:'BA Imperial',script;font-size:.65em}.ds-monogram-aj{font-size:.72em}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Botanical Wedding Keepsake",
+    "overview": "This client invitation preserves the accepted Anjo and Jasmin reconstruction for its framed media, photographic pauses, layered gallery, editorial story, illustrated timeline, and typography roles. The opening has its own newer authority: the user's supplied realistic olive cotton-paper envelope with a rounded triangular flap, gold For You wax seal, and white/green florals, followed by their explicit beige-background request. That opening replaces the former scalloped embossed envelope; the remaining invitation composition stays intact.\n\nWarm paper surfaces alternate with olive photography and chocolate entourage material. Inter makes the long invitation readable; Imperial Script, Instrument Serif, and Mea Culpa supply distinct expressive roles. The system is scoped to `app/ben-and-aj/`; root marketing tokens do not prescribe this invitation. This record captures the rebuilt code-led implementation, with no separate image comp.",
+    "keyCharacteristics": [
+      "Olive cotton-paper envelope, rounded triangular flap, antique gold For You seal, and white/green florals on beige.",
+      "Photographic full sections, framed compositions, and an interactive layered gallery.",
+      "Editorial serif hierarchy, connected script names, and Inter reading text.",
+      "Illustrated vertical timeline, paired entourage names, and quiet botanical detail.",
+      "Deliberate opening handoff, decoded photo crossfades, and reduced-motion alternatives."
+    ],
+    "rules": [
+      {
+        "name": "The Material Continuity Rule",
+        "body": "Preserve the accepted invitation's paper, photographic, olive, and chocolate section relationships, with the user's newer beige-and-olive opening. Do not replace them with a uniform background or a marketing palette.",
+        "section": "colors"
+      },
+      {
+        "name": "The Five Roles Rule",
+        "body": "Inter reads, Imperial names, Instrument structures, Mea Culpa accents, and Noto marks the RSVP word. Preserve those distinctions when adding content.",
+        "section": "typography"
+      }
+    ],
+    "dos": [
+      "Do preserve the accepted reference composition and typography roles after the user-authorized opening replacement.",
+      "Do keep the beige opening, olive fiber paper, rounded triangular flap, gold For You seal, and white/green florals.",
+      "Do retain paired mobile parents/sponsors, the editorial story, and illustrated timeline.",
+      "Do preserve decoded CSS crossfades, complete outgoing coverage, and reduced-motion behavior.",
+      "Do label authorized placeholder photography, pending film/media, and sample RSVP honestly.",
+      "Do keep source media and artwork in the client folder and applicable data modules with asset provenance."
+    ],
+    "donts": [
+      "Don't treat matching fonts and floral assets alone as a match to the reference.",
+      "Don't restore the superseded scalloped embossed opening, chocolate monogram seal, detached opening button, or arched portrait layout.",
+      "Don't impose root marketing colors, type, or component shapes on the invitation.",
+      "Don't split connected script names into separately animated letters.",
+      "Don't fade the outgoing photo before the incoming opacity transition completes.",
+      "Don't fabricate film playback, attire restrictions, upload links, venue art accuracy, registry requests, or persisted RSVP responses."
+    ]
+  }
+}

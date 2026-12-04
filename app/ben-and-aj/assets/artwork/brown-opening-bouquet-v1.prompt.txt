@@ -1,0 +1,4 @@
+Built-in image_gen; background-extraction.
+Edit target: codex-clipboard-95823f9a-6ee4-4a0e-8d54-d28875eecc0c.png.
+Remove ONLY the white and gray checkerboard background, including gaps between leaves and stems, replacing it with true transparent alpha. Preserve the exact bouquet, all flowers, leaf shapes, fine ink veins, paper watercolor texture, warm brown rust taupe beige colors, scale, orientation and composition. Do not add, redraw, rearrange or crop any flowers or leaves. Clean natural edges, no gray/white fringe, no shadow, no text. Output one transparent cutout of the existing bouquet.
+Optimized to 760px width, WebP quality 85, alpha quality 100.

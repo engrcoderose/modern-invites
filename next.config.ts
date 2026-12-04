@@ -223,6 +223,13 @@ const nextConfig: NextConfig = {
         protocol: 'https',
         hostname: 'assets.moderninvites.com',
         port: '',
+        pathname: '/ben-and-aj/images/**',
+        search: '',
+      },
+      {
+        protocol: 'https',
+        hostname: 'assets.moderninvites.com',
+        port: '',
         pathname: '/edcel-and-apreal/images/prenup/**',
         search: '',
       },

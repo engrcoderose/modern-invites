@@ -1,0 +1,4 @@
+Built-in image_gen; background-extraction.
+Edit target: codex-clipboard-b64cac39-d4d0-4925-8970-a058696f2812.png.
+Remove ONLY the white and gray checkerboard background, including all spaces between stems, leaves and petals, replacing it with true transparent alpha. Preserve the exact original flowers and buds, delicate stems, fine leaf shapes, watercolor texture, warm brown copper beige colors, orientation and vertical composition. Do not add, redraw, rearrange or crop flowers/stems. Clean natural edges with no gray/white fringe, no drop shadow, no text. Output one transparent cutout of the existing illustration.
+Optimized to 520px width, WebP quality 85, alpha quality 100.

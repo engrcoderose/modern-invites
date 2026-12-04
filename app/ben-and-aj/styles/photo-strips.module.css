@@ -1,0 +1,16 @@
+.track {
+  animation: photo-strip-drift 64s linear infinite;
+  animation-play-state: paused;
+}
+.section[data-running="true"] .track { animation-play-state: running; }
+
+@keyframes photo-strip-drift {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .viewport { scrollbar-width: thin; }
+  .track { animation: none; }
+  .group[aria-hidden="true"] { display: none; }
+}

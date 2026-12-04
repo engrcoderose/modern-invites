@@ -1,0 +1,38 @@
+.artwork { position: relative; animation: artwork-float 9s ease-in-out infinite; }
+.sparkle {
+  position: absolute;
+  left: 10%;
+  top: 28%;
+  width: 6px;
+  height: 6px;
+  pointer-events: none;
+  background: rgb(var(--ba-gold));
+  clip-path: polygon(50% 0, 61% 39%, 100% 50%, 61% 61%, 50% 100%, 39% 61%, 0 50%, 39% 39%);
+  opacity: 0;
+  animation: artwork-twinkle 5.6s ease-in-out infinite;
+}
+.sparkleLater { left: auto; right: 8%; top: 68%; animation-delay: -2.8s; }
+.photoZoom { animation: photo-breathe 20s ease-in-out infinite alternate; }
+.staggerItem { transition: opacity 750ms ease, translate 750ms cubic-bezier(0.22, 0.7, 0.2, 1), color 450ms ease; }
+[data-reveal-state="waiting"] .staggerItem { opacity: 0; translate: 0 8px; transition-duration: 0s; }
+[data-reveal-state="shown"] .staggerItem { opacity: 1; translate: 0 0; }
+.artwork, .sparkle, .photoZoom { animation-play-state: paused; }
+[data-ambient-running="true"] .artwork,
+[data-ambient-running="true"] .sparkle,
+[data-photo-running="true"] > .photoZoom { animation-play-state: running; }
+
+@keyframes artwork-float {
+  0%, 100% { translate: 0 0; rotate: -0.65deg; }
+  50% { translate: 0 -5px; rotate: 0.65deg; }
+}
+@keyframes artwork-twinkle {
+  0%, 65%, 100% { opacity: 0; scale: 0.6; }
+  78% { opacity: 0.65; scale: 1; }
+}
+@keyframes photo-breathe { from { scale: 1; } to { scale: 1.025; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .artwork, .sparkle, .photoZoom { animation: none; }
+  .sparkle { display: none; }
+  .staggerItem { transition: none; }
+}

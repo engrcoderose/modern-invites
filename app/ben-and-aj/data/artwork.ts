@@ -1,0 +1,21 @@
+import brownFlower2 from "../assets/artwork/brown-flower-2.png";
+import brownLine from "../assets/artwork/brow-line-flower.png";
+import wavy from "../assets/artwork/brown-flower-wavy-line.png";
+import pattern from "../assets/artwork/botanical-pattern.png";
+import bouquet from "../assets/artwork/botanical.png";
+import whitePetals from "../assets/artwork/white-petals.png";
+import pinkPetals from "../assets/artwork/pink-petals.png";
+import church from "../assets/artwork/timeline-church.png";
+import cocktails from "../assets/artwork/timeline-cocktail.png";
+import dinner from "../assets/artwork/timeline-dinner.png";
+import party from "../assets/artwork/timeline-party.png";
+import program from "../assets/artwork/timeline-program.png";
+
+export const BrownFlower2 = brownFlower2;
+export const BrownLineFlower = brownLine;
+export const BrownFlowerWavyLine = wavy;
+export const FlowerPattern = pattern;
+export const FlowerBorder = bouquet;
+export const WhitePetals = whitePetals;
+export const PinkPetals = pinkPetals;
+export const timelineIllustrations = [church, church, cocktails, program, dinner, party];
