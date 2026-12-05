@@ -1,0 +1,344 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-05T09:30:24.134843Z",
+  "title": "Design System: Photo-sharing client demo",
+  "extensions": {
+    "colorMeta": {
+      "brand-purple": {
+        "role": "primary",
+        "displayName": "Brand Purple",
+        "tonalRamp": [
+          "oklch(15% 0.2233 294.76)",
+          "oklch(26% 0.2233 294.76)",
+          "oklch(38% 0.2233 294.76)",
+          "oklch(49% 0.2233 294.76)",
+          "oklch(61% 0.2233 294.76)",
+          "oklch(72% 0.2233 294.76)",
+          "oklch(84% 0.2233 294.76)",
+          "oklch(95% 0.2233 294.76)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "tonalRamp": [
+          "oklch(15% 0.0469 302.06)",
+          "oklch(26% 0.0469 302.06)",
+          "oklch(38% 0.0469 302.06)",
+          "oklch(49% 0.0469 302.06)",
+          "oklch(61% 0.0469 302.06)",
+          "oklch(72% 0.0469 302.06)",
+          "oklch(84% 0.0469 302.06)",
+          "oklch(95% 0.0469 302.06)"
+        ]
+      },
+      "muted-ink": {
+        "role": "neutral",
+        "displayName": "Muted Ink",
+        "tonalRamp": [
+          "oklch(15% 0.0595 314.37)",
+          "oklch(26% 0.0595 314.37)",
+          "oklch(38% 0.0595 314.37)",
+          "oklch(49% 0.0595 314.37)",
+          "oklch(61% 0.0595 314.37)",
+          "oklch(72% 0.0595 314.37)",
+          "oklch(84% 0.0595 314.37)",
+          "oklch(95% 0.0595 314.37)"
+        ]
+      },
+      "hairline": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "tonalRamp": [
+          "oklch(15% 0.0637 292.99)",
+          "oklch(26% 0.0637 292.99)",
+          "oklch(38% 0.0637 292.99)",
+          "oklch(49% 0.0637 292.99)",
+          "oklch(61% 0.0637 292.99)",
+          "oklch(72% 0.0637 292.99)",
+          "oklch(84% 0.0637 292.99)",
+          "oklch(95% 0.0637 292.99)"
+        ]
+      },
+      "white-panel": {
+        "role": "neutral",
+        "displayName": "White Panel",
+        "tonalRamp": [
+          "oklch(15% 0.0000 89.88)",
+          "oklch(26% 0.0000 89.88)",
+          "oklch(38% 0.0000 89.88)",
+          "oklch(49% 0.0000 89.88)",
+          "oklch(61% 0.0000 89.88)",
+          "oklch(72% 0.0000 89.88)",
+          "oklch(84% 0.0000 89.88)",
+          "oklch(95% 0.0000 89.88)"
+        ]
+      },
+      "canvas": {
+        "role": "neutral",
+        "displayName": "Canvas",
+        "tonalRamp": [
+          "oklch(15% 0.0095 299.24)",
+          "oklch(26% 0.0095 299.24)",
+          "oklch(38% 0.0095 299.24)",
+          "oklch(49% 0.0095 299.24)",
+          "oklch(61% 0.0095 299.24)",
+          "oklch(72% 0.0095 299.24)",
+          "oklch(84% 0.0095 299.24)",
+          "oklch(95% 0.0095 299.24)"
+        ]
+      },
+      "lilac-wash": {
+        "role": "neutral",
+        "displayName": "Lilac Wash",
+        "tonalRamp": [
+          "oklch(15% 0.0396 293.51)",
+          "oklch(26% 0.0396 293.51)",
+          "oklch(38% 0.0396 293.51)",
+          "oklch(49% 0.0396 293.51)",
+          "oklch(61% 0.0396 293.51)",
+          "oklch(72% 0.0396 293.51)",
+          "oklch(84% 0.0396 293.51)",
+          "oklch(95% 0.0396 293.51)"
+        ]
+      },
+      "hover": {
+        "role": "neutral",
+        "displayName": "Hover",
+        "tonalRamp": [
+          "oklch(15% 0.0162 297.53)",
+          "oklch(26% 0.0162 297.53)",
+          "oklch(38% 0.0162 297.53)",
+          "oklch(49% 0.0162 297.53)",
+          "oklch(61% 0.0162 297.53)",
+          "oklch(72% 0.0162 297.53)",
+          "oklch(84% 0.0162 297.53)",
+          "oklch(95% 0.0162 297.53)"
+        ]
+      },
+      "drop-border": {
+        "role": "neutral",
+        "displayName": "Drop Border",
+        "tonalRamp": [
+          "oklch(15% 0.1726 297.66)",
+          "oklch(26% 0.1726 297.66)",
+          "oklch(38% 0.1726 297.66)",
+          "oklch(49% 0.1726 297.66)",
+          "oklch(61% 0.1726 297.66)",
+          "oklch(72% 0.1726 297.66)",
+          "oklch(84% 0.1726 297.66)",
+          "oklch(95% 0.1726 297.66)"
+        ]
+      },
+      "tab-ink": {
+        "role": "neutral",
+        "displayName": "Tab Ink",
+        "tonalRamp": [
+          "oklch(15% 0.1203 300.54)",
+          "oklch(26% 0.1203 300.54)",
+          "oklch(38% 0.1203 300.54)",
+          "oklch(49% 0.1203 300.54)",
+          "oklch(61% 0.1203 300.54)",
+          "oklch(72% 0.1203 300.54)",
+          "oklch(84% 0.1203 300.54)",
+          "oklch(95% 0.1203 300.54)"
+        ]
+      },
+      "deep-purple": {
+        "role": "neutral",
+        "displayName": "Deep Purple",
+        "tonalRamp": [
+          "oklch(15% 0.0846 299.22)",
+          "oklch(26% 0.0846 299.22)",
+          "oklch(38% 0.0846 299.22)",
+          "oklch(49% 0.0846 299.22)",
+          "oklch(61% 0.0846 299.22)",
+          "oklch(72% 0.0846 299.22)",
+          "oklch(84% 0.0846 299.22)",
+          "oklch(95% 0.0846 299.22)"
+        ]
+      },
+      "error-ink": {
+        "role": "neutral",
+        "displayName": "Error Ink",
+        "tonalRamp": [
+          "oklch(15% 0.1353 8.46)",
+          "oklch(26% 0.1353 8.46)",
+          "oklch(38% 0.1353 8.46)",
+          "oklch(49% 0.1353 8.46)",
+          "oklch(61% 0.1353 8.46)",
+          "oklch(72% 0.1353 8.46)",
+          "oklch(84% 0.1353 8.46)",
+          "oklch(95% 0.1353 8.46)"
+        ]
+      },
+      "error-ground": {
+        "role": "neutral",
+        "displayName": "Error Ground",
+        "tonalRamp": [
+          "oklch(15% 0.0166 3.65)",
+          "oklch(26% 0.0166 3.65)",
+          "oklch(38% 0.0166 3.65)",
+          "oklch(49% 0.0166 3.65)",
+          "oklch(61% 0.0166 3.65)",
+          "oklch(72% 0.0166 3.65)",
+          "oklch(84% 0.0166 3.65)",
+          "oklch(95% 0.0166 3.65)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Event name",
+        "purpose": "Centered event name; 3rem from 640px."
+      },
+      "headline": {
+        "displayName": "Section and metric",
+        "purpose": "Section headings and collection figures."
+      },
+      "title": {
+        "displayName": "Task title",
+        "purpose": "Gallery, album and empty-state titles."
+      },
+      "body": {
+        "displayName": "Task copy",
+        "purpose": "Fields, queue and descriptions."
+      },
+      "label": {
+        "displayName": "Supporting label",
+        "purpose": "Actions, tabs and instructions."
+      }
+    },
+    "shadows": [
+      {
+        "name": "task-panel",
+        "value": "0 8px 26px rgb(44 25 72 / 6%)",
+        "purpose": "White task surfaces."
+      },
+      {
+        "name": "metric-card",
+        "value": "0 5px 15px rgb(44 25 72 / 7%)",
+        "purpose": "Small collection metrics."
+      }
+    ],
+    "motion": [
+      {
+        "name": "state-change",
+        "value": "160ms ease",
+        "purpose": "Tab color and drop-area fill/border; disabled for reduced motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Add to demo gallery",
+      "kind": "button",
+      "description": "Explicit local simulation action; both packages use Modern Invites purple.",
+      "html": "<button class=\"ds-primary\">Add to demo gallery</button>",
+      "css": ".ds-primary{min-height:44px;padding:12px 20px;background:#6b2ac9;color:#fff;border:0;border-radius:8px;font:500 12px/16px var(--font-inter),sans-serif;letter-spacing:.05em}.ds-primary:hover{filter:brightness(.92)}.ds-primary:disabled{opacity:.55;cursor:not-allowed}.ds-primary:focus-visible{outline:2px solid #6b2ac9;outline-offset:4px}",
+      "refersTo": "button-primary"
+    },
+    {
+      "name": "Secondary action",
+      "kind": "button",
+      "description": "Clear, Pause and other supporting demo actions.",
+      "html": "<button class=\"ds-secondary\">Clear</button>",
+      "css": ".ds-secondary{min-height:44px;padding:12px 20px;background:#fff;color:#21172f;border:1px solid #d3cbf9;border-radius:8px;font:12px/16px var(--font-inter),sans-serif;letter-spacing:.05em}.ds-secondary:hover{background:#f6f3ff}.ds-secondary:disabled{opacity:.55;cursor:not-allowed}.ds-secondary:focus-visible{outline:2px solid #6b2ac9;outline-offset:4px}",
+      "refersTo": "button-secondary"
+    },
+    {
+      "name": "Optional guest name",
+      "kind": "input",
+      "description": "Optional self-reported name; no guest authentication or persistence.",
+      "html": "<label class=\"ds-label\" for=\"ds-name\">Your name (optional)</label><input class=\"ds-input\" id=\"ds-name\" placeholder=\"Your name (optional)\" autocomplete=\"name\" maxlength=\"80\">",
+      "css": ".ds-label{display:block;margin-bottom:8px;color:#412c4b;font:12px/16px var(--font-inter),sans-serif}.ds-input{min-height:44px;padding:12px 16px;border:1px solid #d3cbf9;border-radius:8px;background:#faf8ff;color:#21172f;caret-color:#6b2ac9;font:14px/20px var(--font-inter),sans-serif}.ds-input::placeholder{color:#412c4b;opacity:1}.ds-input:focus-visible{outline:2px solid #6b2ac9;outline-offset:4px}",
+      "refersTo": "input"
+    },
+    {
+      "name": "Demo task tabs",
+      "kind": "nav",
+      "description": "Two base tabs; add Albums only for the album option.",
+      "html": "<div class=\"ds-tabs\" role=\"tablist\" aria-label=\"Photo-sharing demo\"><button class=\"ds-tab\" role=\"tab\" aria-selected=\"true\">Upload</button><button class=\"ds-tab\" role=\"tab\" aria-selected=\"false\">Gallery</button></div>",
+      "css": ".ds-tabs{display:flex;border:1px solid #d3cbf9;border-radius:8px;background:#e1dcf9}.ds-tab{flex:1;min-width:0;min-height:44px;padding:12px 8px;border:0;border-radius:6px;background:transparent;color:#43236b;font:12px/16px var(--font-inter),sans-serif;letter-spacing:.05em;transition:background-color 160ms ease,color 160ms ease}.ds-tab[aria-selected=true]{background:#6b2ac9;color:#fff}.ds-tab:hover:not([aria-selected=true]){background:#ffffff70}.ds-tab:focus-visible{outline:2px solid #6b2ac9;outline-offset:4px}@media(prefers-reduced-motion:reduce){.ds-tab{transition:none}}"
+    },
+    {
+      "name": "White task panel",
+      "kind": "card",
+      "description": "Primary task surface, with responsive internal spacing.",
+      "html": "<section class=\"ds-panel\"><h2 class=\"ds-heading\">Share your moments</h2><p class=\"ds-copy\">No guest login · Photos &amp; videos welcome</p></section>",
+      "css": ".ds-panel{padding:20px;background:#fff;color:#21172f;border-radius:13px;box-shadow:0 8px 26px rgb(44 25 72 / 6%)}.ds-heading{margin:0;font:400 20px/28px var(--font-playfair),Georgia,serif;letter-spacing:.025em}.ds-copy{margin:4px 0 0;color:#412c4b;font:12px/24px var(--font-inter),sans-serif;letter-spacing:.025em}@media(min-width:640px){.ds-panel{padding:32px}.ds-heading{font-size:24px;line-height:32px}}",
+      "refersTo": "task-panel"
+    },
+    {
+      "name": "Collection metric",
+      "kind": "card",
+      "description": "Browser-local collection total; seeded with four sample photos.",
+      "html": "<dl class=\"ds-metric\"><dt>Photos</dt><dd>4</dd></dl>",
+      "css": ".ds-metric{display:flex;flex-direction:column;min-width:0;margin:0;padding:16px 8px;text-align:center;background:#fff;border-radius:10px;box-shadow:0 5px 15px rgb(44 25 72 / 7%)}.ds-metric dt{margin-top:4px;color:#412c4b;font:12px/16px var(--font-inter),sans-serif;letter-spacing:normal}.ds-metric dd{order:-1;margin:0;color:#6b2ac9;font:400 24px/32px var(--font-playfair),Georgia,serif;font-variant-numeric:tabular-nums}",
+      "refersTo": "metric-card"
+    },
+    {
+      "name": "Media selection area",
+      "kind": "custom",
+      "description": "A native multi-file input; selection stays local until the explicit simulation action.",
+      "html": "<label class=\"ds-drop\"><input type=\"file\" multiple aria-label=\"Choose demo photos and videos\" accept=\".jpg,.jpeg,.png,.webp,.heic,.heif,.mp4,.m4v,.mov,.webm\"><span class=\"ds-upload-icon\" aria-hidden=\"true\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.25\"><path d=\"M12 16V4m-5 5 5-5 5 5M4 16v4h16v-4\"/></svg></span><span><strong>Tap to choose</strong> or drag &amp; drop here</span><span class=\"ds-drop-note\">JPG, PNG, HEIC, MP4, MOV &amp; more</span></label>",
+      "css": ".ds-drop{position:relative;display:flex;min-height:192px;flex-direction:column;align-items:center;justify-content:center;gap:20px;padding:32px 16px;text-align:center;border:1px dashed #9268dd;border-radius:11px;background:#faf8ff;color:#21172f;font:14px/20px var(--font-inter),sans-serif;transition:background-color 160ms ease,border-color 160ms ease}.ds-drop input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}.ds-drop-note{color:#412c4b;font-size:12px;line-height:24px}.ds-drop:hover,.ds-drop[data-dragging=true]{background:#f6f3ff;border-color:#6b2ac9}.ds-drop:focus-within{outline:2px solid #6b2ac9;outline-offset:4px}@media(min-width:640px){.ds-drop{min-height:208px}}@media(prefers-reduced-motion:reduce){.ds-drop{transition:none}}.ds-upload-icon{display:flex;align-items:center;justify-content:center;width:48px;height:48px;border:1px solid #d3cbf9;border-radius:50%;color:#6b2ac9}"
+    },
+    {
+      "name": "Album choice",
+      "kind": "input",
+      "description": "Optional named-album destination in the premium demo.",
+      "html": "<label class=\"ds-album-label\" for=\"ds-album\">Add to album (optional)</label><select class=\"ds-album\" id=\"ds-album\"><option>No album · General</option><option>Ceremony</option><option>Reception</option></select>",
+      "css": ".ds-album-label{display:block;margin-bottom:8px;color:#412c4b;font:12px/16px var(--font-inter),sans-serif;letter-spacing:.025em}.ds-album{min-height:44px;padding:0 12px;border:1px solid #d3cbf9;border-radius:8px;background:#faf8ff;color:#21172f;font:14px/20px var(--font-inter),sans-serif}.ds-album:focus-visible{outline:2px solid #6b2ac9;outline-offset:4px}",
+      "refersTo": "input"
+    }
+  ],
+  "narrative": {
+    "northStar": "Memories of our celebration",
+    "overview": "This is the scoped visual system for the standalone public preview in `app/photo-sharing-demo/`. It records the approved reference adaptation as implemented in `styles/demo.module.css` and `components/`: expressive sample event names above a compact upload and browsing workspace. Soft colored ground, white panels, quiet depth and restrained controls give the task the character of a celebration invitation.\n\nBoth the simple-gallery and named-album options use the same Modern Invites purple theme. The direct URL determines the available album features, while the palette remains consistent. The fictional celebration is Alex & Sam, June 12, 2027; a notice above the header and repeated inline feedback make the preview status visible. The client portal, marketing website and individual invitations keep their own visual identities.\n\nThe simple preview is `/photo-sharing-demo`; `/photo-sharing-demo?package=album` adds named albums. These versions are selected through their direct URLs; the page displays no package switcher or prices. Selection, progress and gallery additions are simulated in React memory, with object URLs for local files. Refresh, opening the other version or Reset demo restores the sample collection. This surface has no backend, authentication, upload fetch, Supabase or R2 integration.",
+    "keyCharacteristics": [
+      "Centered serif event names and collection figures, paired with readable sans-serif controls.",
+      "A narrow, responsive workspace with small metric cards and a white task panel.",
+      "A faint diagonal ground, diffuse shadows and softly rounded rectangular forms.",
+      "Compact square media tiles and progressively available album controls."
+    ],
+    "rules": [
+      {
+        "name": "The Shared Purple Rule",
+        "body": "Both demo packages use the same Modern Invites purple palette; album availability does not change the theme.",
+        "section": "colors"
+      },
+      {
+        "name": "The Serif Hierarchy Rule",
+        "body": "Keep expressive serif type on names, headings and counts; controls and task instructions use the existing sans-serif.",
+        "section": "typography"
+      }
+    ],
+    "dos": [
+      "Do keep this visual system scoped to the standalone photo-sharing demo.",
+      "Do preserve the (732px) workspace, responsive grids and minimum (44px) controls.",
+      "Do reuse the existing Playfair Display and Inter resources.",
+      "Do use the same Modern Invites purple palette for both packages.",
+      "Do retain the subtle diagonal ground, metric cards, white task panel and compact gallery.",
+      "Do keep guest names optional and label sample content and local simulation clearly.",
+      "Do show Upload and Gallery for the simple option; add album selection, creation and Albums only for the named-album option."
+    ],
+    "donts": [
+      "Don't present the fictional event, sample contributors or simulated additions as real event submissions.",
+      "Don't require a guest account or represent self-reported names as authenticated identity.",
+      "Don't imply that Refresh preview retrieves remote data.",
+      "Don't use browser-zoom capture dimensions as layout tokens.",
+      "Don't add new fonts, decorative raster artwork or global styling to reproduce this world."
+    ]
+  }
+}
