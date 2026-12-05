@@ -15,7 +15,7 @@ export function attirePage(): InvitationPage {
           <h2 className="op-attire-title">{attireDetails.title}</h2>
           <p className="op-attire-subtitle uppercase">{attireDetails.subtitle}</p>
         </div>
-        <p className="op-body max-w-[640px]">{attireDetails.introduction}</p>
+        <p className="op-body op-attire-introduction max-w-[640px]">{attireDetails.introduction}</p>
         <Image src={designMedia.callaLilies} alt="" aria-hidden="true" sizes="72px" className="h-auto w-[72px]" />
         <div className="grid w-full grid-cols-1 gap-12 pb-20">
           {attireDetails.groups.map((group) => (
