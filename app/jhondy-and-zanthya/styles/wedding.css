@@ -1,0 +1,97 @@
+.jz-invitation {
+  --jz-paper: #fff9f3;
+  --jz-blush: #f6e8e5;
+  --jz-ink: #553b41;
+  --jz-mauve: #704855;
+  --jz-rose: #b98580;
+  --jz-gold: #aa795d;
+  --jz-line: #d7bcb0;
+  background: var(--jz-paper);
+  color: var(--jz-ink);
+  font-family: var(--font-libre-baskerville), Georgia, serif;
+  font-weight: 400;
+  scrollbar-color: var(--jz-rose) var(--jz-paper);
+}
+.jz-invitation ::selection { background: #dcb1b8; color: #38242b; }
+.jz-invitation :focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
+.jz-invitation [id] { scroll-margin-top: 24px; }
+.jz-invitation a { text-underline-offset: 5px; }
+.jz-invitation input, .jz-invitation textarea { caret-color: var(--jz-mauve); }
+.jz-invitation button, .jz-invitation input, .jz-invitation label, .jz-invitation .jz-navigation { font-family: var(--font-inter), Arial, sans-serif; }
+.jz-invitation .jz-script, .jz-invitation .jz-heading, .jz-invitation .jz-signature, .jz-invitation .jz-card-names, .jz-invitation .jz-monogram, .jz-invitation .jz-nav-mark { font-family: var(--font-imperial), "Brush Script MT", cursive; font-weight: 400; }
+.jz-invitation .jz-heading { font-size: clamp(2.8rem, 4.5vw, 4rem); line-height: 1.18; text-wrap: balance; }
+.jz-invitation .jz-signature { font-size: clamp(2.2rem, 4vw, 3rem); line-height: 1.2; }
+.jz-invitation .jz-paper, .jz-invitation .jz-mauve-paper { background-size: 520px; }
+.jz-invitation .jz-paper { background-color: var(--jz-paper); background-image: linear-gradient(#fff9f3d9, #fff9f3d9), var(--jz-paper-texture); }
+.jz-invitation .jz-mauve-paper { background-color: var(--jz-mauve); background-image: linear-gradient(#704855e6, #704855e6), var(--jz-paper-texture); color: var(--jz-paper); }
+.jz-invitation .jz-paper-rails::before, .jz-invitation .jz-paper-rails::after { content: ""; position: absolute; inset-block: 0; width: 9px; border-inline: 1px solid #9a76591a; box-shadow: 2px 0 2px #ffffff40; pointer-events: none; }
+.jz-invitation .jz-paper-rails::before { left: 18px; }
+.jz-invitation .jz-paper-rails::after { right: 18px; }
+.jz-invitation .jz-garden-scene { background: #36392d; }
+.jz-invitation .jz-garden-scene img { object-position: 50% 58%; }
+.jz-invitation .jz-garden-shade { background: #2d202b50; }
+.jz-invitation .jz-garden-monochrome img { filter: grayscale(1); object-position: 50% 65%; }
+.jz-invitation .jz-garden-monochrome .jz-garden-shade { background: #35293630; }
+.jz-invitation .jz-on-garden, .jz-invitation .jz-navigation { color: #fffdf9; }
+.jz-invitation .jz-navigation { background: linear-gradient(#1c241fc7, #1c241f00); }
+.jz-invitation .jz-navigation a:hover { text-decoration: underline; }
+.jz-invitation .jz-nav-mark { font-size: 2.6rem; }
+.jz-invitation .jz-cover { background: #36392d; }
+.jz-invitation .jz-cover-content { opacity: 1; transform: none; transition: opacity 800ms ease, transform 800ms cubic-bezier(.16,1,.3,1); }
+.jz-invitation .jz-cover-content[data-opening="true"] { opacity: 0; transform: translateY(-22px); pointer-events: none; }
+.jz-invitation .jz-lace-card { container-type: inline-size; max-width: 720px; aspect-ratio: 1000 / 780; }
+.jz-invitation .jz-lace-source { transform-origin: 0 0; transform: translate(125%, -7.333333%) rotate(90deg); filter: url(#jz-white-lace); }
+.jz-invitation .jz-lace-copy { inset: 18% 19%; color: var(--jz-ink); }
+.jz-invitation .jz-card-names { font-size: clamp(1.4rem, 6.4cqw, 3.25rem); line-height: 1.15; }
+.jz-invitation .jz-card-names > span:first-child { font-size: .7em; }
+.jz-invitation .jz-button { background: var(--jz-mauve); color: var(--jz-paper); border: 1px solid var(--jz-mauve); transition: background 200ms; }
+.jz-invitation .jz-button:hover { background: #573640; }
+.jz-invitation .jz-button:disabled { cursor: wait; opacity: .85; }
+.jz-invitation .jz-text-link { text-decoration: underline; }
+.jz-invitation .jz-date-ticket { border: 1px solid var(--jz-line); outline: 1px solid var(--jz-line); outline-offset: -7px; }
+.jz-invitation .jz-date-number { font-size: 4.5rem; line-height: 1; }
+.jz-invitation .jz-venue, .jz-invitation .jz-faq { border-color: var(--jz-line); }
+.jz-invitation .jz-family-rule { border-color: #ba969e; }
+.jz-invitation .jz-keepsake { aspect-ratio: 1.15; }
+.jz-invitation .jz-print { background: #fffcf5; padding: 11px; box-shadow: 0 7px 18px #553b4120; }
+.jz-invitation .jz-print-garden { width: 66%; left: 3%; top: 18%; transform: rotate(-7deg); z-index: 2; }
+.jz-invitation .jz-print-detail { width: 34%; right: 5%; top: 0; transform: rotate(7deg); }
+.jz-invitation .jz-reply-interlude { min-height: 610px; }
+.jz-invitation .jz-envelope { aspect-ratio: 1 / 1.08; transform: rotate(-8deg); color: var(--jz-ink); filter: drop-shadow(0 12px 19px #20131d40); }
+.jz-invitation .jz-envelope-back, .jz-invitation .jz-envelope-front, .jz-invitation .jz-reply-card { background-image: var(--jz-paper-texture); background-size: 400px; background-blend-mode: multiply; }
+.jz-invitation .jz-envelope-back { inset: 0; background-color: #eaded0; clip-path: polygon(50% 0, 100% 37%, 100% 100%, 0 100%, 0 37%); }
+.jz-invitation .jz-reply-card { inset: 17% 10% 23%; background-color: #fffdf7; box-shadow: 0 2px 4px #553b411c; }
+.jz-invitation .jz-envelope-front { height: 62%; background-color: #f2e6d8; clip-path: polygon(0 0, 50% 43%, 100% 0, 100% 100%, 0 100%); }
+.jz-invitation .jz-envelope-front::after { content: ""; position: absolute; inset: 0; background: linear-gradient(145deg, transparent 49.8%, #c5ab9030 50%, transparent 50.2%), linear-gradient(215deg, transparent 49.8%, #c5ab9030 50%, transparent 50.2%); pointer-events: none; }
+.jz-invitation .jz-envelope:hover .jz-reply-card { transform: translateY(-5px); }
+.jz-invitation .jz-reply-card { transition: transform 300ms ease; }
+.jz-invitation .jz-swatch { box-shadow: inset 0 0 0 1px #553b4130; }
+.jz-invitation .jz-rsvp-form { font-family: var(--font-inter), Arial, sans-serif; }
+.jz-invitation .jz-rsvp-form h3 { font-family: var(--font-libre-baskerville), Georgia, serif; font-size: 1.5rem; }
+.jz-invitation .jz-rsvp-form button[type="submit"] { min-height: 48px; border-radius: 0; font-size: 1rem; font-weight: 400; }
+.jz-invitation .jz-rsvp-form label { font-size: .9rem; }
+.jz-invitation .jz-faq[open] summary { color: var(--jz-mauve); }
+.jz-invitation .jz-monogram { color: #f1e1cf; font-size: 4rem; }
+.jz-invitation .jz-monogram span + span { margin-left: -.12em; transform: translateY(.09em); }
+.jz-invitation .jz-garden-footer { color: #fffdf9; }
+.jz-invitation .jz-garden-footer .jz-garden-shade { background: #1d201ac7; }
+.jz-invitation .jz-reveal { opacity: 1; transform: none; transition: opacity 650ms ease, transform 750ms cubic-bezier(.16,1,.3,1); }
+.jz-invitation .jz-reveal[data-state="waiting"] { opacity: 0; transform: translateY(16px); }
+.jz-invitation .jz-skip { background: var(--jz-mauve); color: var(--jz-paper); transform: translateY(-180%); }
+.jz-invitation .jz-skip:focus { transform: none; }
+.jz-invitation .jz-noscript { background: var(--jz-paper); }
+.jz-invitation .jz-noscript p { margin-top: 24px; line-height: 1.8; }
+.jz-invitation .jz-enter { animation: jz-enter 550ms ease both; }
+@keyframes jz-enter { from { opacity: .6; } to { opacity: 1; } }
+@media (max-width: 639px) {
+  .jz-invitation .jz-paper-rails::before { left: 8px; }
+  .jz-invitation .jz-paper-rails::after { right: 8px; }
+  .jz-invitation .jz-keepsake { max-width: 340px; }
+  .jz-invitation .jz-reply-interlude { min-height: 520px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .jz-invitation .jz-cover-content, .jz-invitation .jz-reveal, .jz-invitation .jz-reply-card, .jz-invitation .jz-button { transition: none; }
+  .jz-invitation .jz-reveal[data-state="waiting"] { opacity: 1; transform: none; }
+  .jz-invitation .jz-envelope:hover .jz-reply-card { transform: none; }
+  .jz-invitation .jz-enter { animation: none; }
+}

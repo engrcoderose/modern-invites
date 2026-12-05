@@ -29,7 +29,7 @@ export const weddingParty = [
   { role: "Ring bearer", names: ["Zach Reas Manatad"] },
   { role: "Bible bearer", names: ["Elijandro Kimm Lagunzad"] },
   { role: "Coin bearer", names: ["Jhames Breille Bramida"] },
-  { role: "Offertory", names: ["Lydia Santos Lopez", "Luchie Lopez Pasadas", "Arnel Reas Gaviola", "Christine Lopez Reas", "Lina Villamor Lopez", "Reynaldo Redrendo Reas", "Brenelyn Mediona Makiling", "Jerica Millen Albert Lopez Pasadas"] },
+  { role: "Offertory", names: ["Lydia Santos Lopez", "Luchie Lopez Pasadas", "Arnel Reas Gaviola", "Christine Lopez Reas", "Lina Villamor Lopez", "Roberto Redrendo Reas", "Brenelyn Mediona Makiling", "Jerica Millen Albert Lopez Pasadas"] },
 ];
 
 export const weddingPartyRows = [

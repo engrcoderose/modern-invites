@@ -1,0 +1,4 @@
+Original user-supplied lace graphic, compressed losslessly to WebP without retouching. Decoded pixel buffers were verified identical to the supplied PNG.
+Source: C:/Users/rosas/AppData/Local/Temp/codex-clipboard-463f39fd-b100-4080-90cb-c9167cf67c1a.png
+User instruction: use the lace here; avoid an AI-generated look.
+The browser displays the original white pixels with a scoped SVG color/alpha filter and rotates/crops the original framing through CSS. This preserves the supplied motifs instead of regenerating lace. The water backdrop is excluded by the alpha filter. The small lossless image bypasses lossy optimization deliberately: compression artifacts in a lossy derivative remove fine white lace when the alpha filter is applied. Other photographs use the Next optimizer normally.

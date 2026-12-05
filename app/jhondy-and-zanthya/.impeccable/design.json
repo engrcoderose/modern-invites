@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T18:21:34.382302+00:00",
+  "title": "Design System: Jhondy & Zanthya Jarnielle",
+  "extensions": {
+    "colorMeta": {
+      "paper": {
+        "role": "neutral",
+        "displayName": "Ivory Paper",
+        "tonalRamp": [
+          "oklch(15% 0.0102 67.71)",
+          "oklch(26% 0.0102 67.71)",
+          "oklch(38% 0.0102 67.71)",
+          "oklch(49% 0.0102 67.71)",
+          "oklch(61% 0.0102 67.71)",
+          "oklch(72% 0.0102 67.71)",
+          "oklch(84% 0.0102 67.71)",
+          "oklch(95% 0.0102 67.71)"
+        ]
+      },
+      "blush": {
+        "role": "neutral",
+        "displayName": "Blush Paper",
+        "tonalRamp": [
+          "oklch(15% 0.0158 32.01)",
+          "oklch(26% 0.0158 32.01)",
+          "oklch(38% 0.0158 32.01)",
+          "oklch(49% 0.0158 32.01)",
+          "oklch(61% 0.0158 32.01)",
+          "oklch(72% 0.0158 32.01)",
+          "oklch(84% 0.0158 32.01)",
+          "oklch(95% 0.0158 32.01)"
+        ]
+      },
+      "ink": {
+        "role": "primary",
+        "displayName": "Rose-Brown Ink",
+        "tonalRamp": [
+          "oklch(15% 0.0378 3.78)",
+          "oklch(26% 0.0378 3.78)",
+          "oklch(38% 0.0378 3.78)",
+          "oklch(49% 0.0378 3.78)",
+          "oklch(61% 0.0378 3.78)",
+          "oklch(72% 0.0378 3.78)",
+          "oklch(84% 0.0378 3.78)",
+          "oklch(95% 0.0378 3.78)"
+        ]
+      },
+      "mauve": {
+        "role": "primary",
+        "displayName": "Deep Vintage Mauve",
+        "tonalRamp": [
+          "oklch(15% 0.0575 358.59)",
+          "oklch(26% 0.0575 358.59)",
+          "oklch(38% 0.0575 358.59)",
+          "oklch(49% 0.0575 358.59)",
+          "oklch(61% 0.0575 358.59)",
+          "oklch(72% 0.0575 358.59)",
+          "oklch(84% 0.0575 358.59)",
+          "oklch(95% 0.0575 358.59)"
+        ]
+      },
+      "mauve-hover": {
+        "role": "primary",
+        "displayName": "Deep Vintage Mauve Hover",
+        "tonalRamp": [
+          "oklch(15% 0.0493 0.08)",
+          "oklch(26% 0.0493 0.08)",
+          "oklch(38% 0.0493 0.08)",
+          "oklch(49% 0.0493 0.08)",
+          "oklch(61% 0.0493 0.08)",
+          "oklch(72% 0.0493 0.08)",
+          "oklch(84% 0.0493 0.08)",
+          "oklch(95% 0.0493 0.08)"
+        ]
+      },
+      "rose": {
+        "role": "secondary",
+        "displayName": "Dusty Rose Accent",
+        "tonalRamp": [
+          "oklch(15% 0.0650 25.13)",
+          "oklch(26% 0.0650 25.13)",
+          "oklch(38% 0.0650 25.13)",
+          "oklch(49% 0.0650 25.13)",
+          "oklch(61% 0.0650 25.13)",
+          "oklch(72% 0.0650 25.13)",
+          "oklch(84% 0.0650 25.13)",
+          "oklch(95% 0.0650 25.13)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Champagne Rule",
+        "tonalRamp": [
+          "oklch(15% 0.0352 45.43)",
+          "oklch(26% 0.0352 45.43)",
+          "oklch(38% 0.0352 45.43)",
+          "oklch(49% 0.0352 45.43)",
+          "oklch(61% 0.0352 45.43)",
+          "oklch(72% 0.0352 45.43)",
+          "oklch(84% 0.0352 45.43)",
+          "oklch(95% 0.0352 45.43)"
+        ]
+      },
+      "garden-ground": {
+        "role": "neutral",
+        "displayName": "Garden Ground",
+        "tonalRamp": [
+          "oklch(15% 0.0207 118.92)",
+          "oklch(26% 0.0207 118.92)",
+          "oklch(38% 0.0207 118.92)",
+          "oklch(49% 0.0207 118.92)",
+          "oklch(61% 0.0207 118.92)",
+          "oklch(72% 0.0207 118.92)",
+          "oklch(84% 0.0207 118.92)",
+          "oklch(95% 0.0207 118.92)"
+        ]
+      },
+      "on-garden": {
+        "role": "neutral",
+        "displayName": "Garden White",
+        "tonalRamp": [
+          "oklch(15% 0.0057 84.57)",
+          "oklch(26% 0.0057 84.57)",
+          "oklch(38% 0.0057 84.57)",
+          "oklch(49% 0.0057 84.57)",
+          "oklch(61% 0.0057 84.57)",
+          "oklch(72% 0.0057 84.57)",
+          "oklch(84% 0.0057 84.57)",
+          "oklch(95% 0.0057 84.57)"
+        ]
+      },
+      "champagne-reference": {
+        "role": "tertiary",
+        "displayName": "Champagne Reference",
+        "tonalRamp": [
+          "oklch(15% 0.0578 66.91)",
+          "oklch(26% 0.0578 66.91)",
+          "oklch(38% 0.0578 66.91)",
+          "oklch(49% 0.0578 66.91)",
+          "oklch(61% 0.0578 66.91)",
+          "oklch(72% 0.0578 66.91)",
+          "oklch(84% 0.0578 66.91)",
+          "oklch(95% 0.0578 66.91)"
+        ]
+      },
+      "ivory-reference": {
+        "role": "tertiary",
+        "displayName": "Ivory Reference",
+        "tonalRamp": [
+          "oklch(15% 0.0182 70.24)",
+          "oklch(26% 0.0182 70.24)",
+          "oklch(38% 0.0182 70.24)",
+          "oklch(49% 0.0182 70.24)",
+          "oklch(61% 0.0182 70.24)",
+          "oklch(72% 0.0182 70.24)",
+          "oklch(84% 0.0182 70.24)",
+          "oklch(95% 0.0182 70.24)"
+        ]
+      },
+      "blush-pink-reference": {
+        "role": "tertiary",
+        "displayName": "Blush Pink Reference",
+        "tonalRamp": [
+          "oklch(15% 0.0727 18.76)",
+          "oklch(26% 0.0727 18.76)",
+          "oklch(38% 0.0727 18.76)",
+          "oklch(49% 0.0727 18.76)",
+          "oklch(61% 0.0727 18.76)",
+          "oklch(72% 0.0727 18.76)",
+          "oklch(84% 0.0727 18.76)",
+          "oklch(95% 0.0727 18.76)"
+        ]
+      },
+      "dusty-rose-reference": {
+        "role": "tertiary",
+        "displayName": "Dusty Rose Reference",
+        "tonalRamp": [
+          "oklch(15% 0.0767 23.34)",
+          "oklch(26% 0.0767 23.34)",
+          "oklch(38% 0.0767 23.34)",
+          "oklch(49% 0.0767 23.34)",
+          "oklch(61% 0.0767 23.34)",
+          "oklch(72% 0.0767 23.34)",
+          "oklch(84% 0.0767 23.34)",
+          "oklch(95% 0.0767 23.34)"
+        ]
+      },
+      "vintage-mauve-reference": {
+        "role": "tertiary",
+        "displayName": "Vintage Mauve Reference",
+        "tonalRamp": [
+          "oklch(15% 0.0623 1.07)",
+          "oklch(26% 0.0623 1.07)",
+          "oklch(38% 0.0623 1.07)",
+          "oklch(49% 0.0623 1.07)",
+          "oklch(61% 0.0623 1.07)",
+          "oklch(72% 0.0623 1.07)",
+          "oklch(84% 0.0623 1.07)",
+          "oklch(95% 0.0623 1.07)"
+        ]
+      },
+      "rose-gold-reference": {
+        "role": "tertiary",
+        "displayName": "Rose Gold Reference",
+        "tonalRamp": [
+          "oklch(15% 0.0914 54.58)",
+          "oklch(26% 0.0914 54.58)",
+          "oklch(38% 0.0914 54.58)",
+          "oklch(49% 0.0914 54.58)",
+          "oklch(61% 0.0914 54.58)",
+          "oklch(72% 0.0914 54.58)",
+          "oklch(84% 0.0914 54.58)",
+          "oklch(95% 0.0914 54.58)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Lace Card Names",
+        "purpose": "Container-relative couple names on white lace."
+      },
+      "headline": {
+        "displayName": "Script Heading",
+        "purpose": "Short balanced section headings."
+      },
+      "signature": {
+        "displayName": "Handwritten Signature",
+        "purpose": "Welcome sign-off and footer names."
+      },
+      "title": {
+        "displayName": "Printed Title",
+        "purpose": "Serif family and venue names."
+      },
+      "body": {
+        "displayName": "Letter Body",
+        "purpose": "Spacious reading text and event details."
+      },
+      "label": {
+        "displayName": "Practical Label",
+        "purpose": "Inter navigation and actions."
+      }
+    },
+    "shadows": [
+      {
+        "name": "botanical-print",
+        "value": "0 7px 18px #553b4120",
+        "purpose": "Loose botanical prints."
+      },
+      {
+        "name": "reply-envelope",
+        "value": "drop-shadow(0 12px 19px #20131d40)",
+        "purpose": "CSS filter following clipped envelope silhouette."
+      },
+      {
+        "name": "reply-insert",
+        "value": "0 2px 4px #553b411c",
+        "purpose": "Shallow paper separation."
+      },
+      {
+        "name": "swatch-edge",
+        "value": "inset 0 0 0 1px #553b4130",
+        "purpose": "Subtle swatch boundary."
+      }
+    ],
+    "motion": [
+      {
+        "name": "cover-opacity",
+        "value": "opacity 800ms ease",
+        "purpose": "Foreground fades over opaque garden; completion exposes main."
+      },
+      {
+        "name": "cover-lift",
+        "value": "transform 800ms cubic-bezier(.16,1,.3,1)",
+        "purpose": "Opening foreground moves upward 22px."
+      },
+      {
+        "name": "main-entry",
+        "value": "550ms ease",
+        "purpose": "Main fades from opacity .6 to 1."
+      },
+      {
+        "name": "reveal-opacity",
+        "value": "opacity 650ms ease",
+        "purpose": "One-time scroll reveal."
+      },
+      {
+        "name": "reveal-lift",
+        "value": "transform 750ms cubic-bezier(.16,1,.3,1)",
+        "purpose": "One-time 16px rise; delay capped at 180ms."
+      },
+      {
+        "name": "reply-insert-hover",
+        "value": "transform 300ms ease",
+        "purpose": "Insert lifts 5px; skipped under reduced motion."
+      },
+      {
+        "name": "button-hover",
+        "value": "background 200ms",
+        "purpose": "Opening action darkens; disabled under reduced motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Opening Action",
+      "kind": "button",
+      "description": "Square mauve action; disabled while the cover opens.",
+      "html": "<button type=\"button\" class=\"ds-open\">Open invitation</button>",
+      "css": ".ds-open{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 32px;border:1px solid #704855;border-radius:0;background:#704855;color:#fff9f3;font:400 14px/20px var(--font-inter,Inter),Arial,sans-serif;cursor:pointer;transition:background 200ms}.ds-open:hover{background:#573640}.ds-open:focus-visible{outline:2px solid currentColor;outline-offset:5px}.ds-open:disabled{cursor:wait;opacity:.85}@media(prefers-reduced-motion:reduce){.ds-open{transition:none}}",
+      "refersTo": "button-primary"
+    },
+    {
+      "name": "RSVP Submit",
+      "kind": "button",
+      "description": "Full-width ink action from the shared minimal RSVP form.",
+      "html": "<button type=\"button\" class=\"ds-submit\">Submit RSVP</button>",
+      "css": ".ds-submit{display:inline-flex;align-items:center;justify-content:center;width:100%;min-height:48px;padding:8px 24px;border:0;border-radius:0;background:#553b41;color:#fff;font:400 16px/24px var(--font-inter,Inter),Arial,sans-serif;cursor:pointer;box-shadow:0 1px 2px #0000000d;transition:opacity 150ms}.ds-submit:hover{opacity:.9}.ds-submit:focus-visible{outline:2px solid currentColor;outline-offset:5px}.ds-submit:disabled{pointer-events:none;opacity:.5}",
+      "refersTo": "button-submit"
+    },
+    {
+      "name": "Minimal RSVP Field",
+      "kind": "input",
+      "description": "Transparent square field; larger touch height from 640px.",
+      "html": "<label class=\"ds-field-label\" for=\"ds-name\">Full name</label><input id=\"ds-name\" class=\"ds-field\" autocomplete=\"name\" required minlength=\"2\" />",
+      "css": ".ds-field-label{display:block;margin-bottom:8px;color:#553b41;font:500 .9rem/1 var(--font-inter,Inter),Arial,sans-serif}.ds-field{width:100%;min-height:48px;padding:4px 12px;border:1px solid #d7bcb0;border-radius:0;background:transparent;color:#553b41;caret-color:#704855;font:400 16px/24px var(--font-inter,Inter),Arial,sans-serif;box-shadow:none;transition:color .15s,border-color .15s}.ds-field:focus-visible{outline:2px solid currentColor;outline-offset:5px;box-shadow:0 0 0 1px #704855}.ds-field:disabled{cursor:not-allowed;opacity:.5}@media(min-width:640px){.ds-field{min-height:56px}}",
+      "refersTo": "input"
+    },
+    {
+      "name": "Attendance Choices",
+      "kind": "custom",
+      "description": "Two square radio cells with mauve borders and blush selected fill.",
+      "html": "<fieldset class=\"ds-attendance\"><legend>Will you attend?</legend><label class=\"ds-choice\"><input type=\"radio\" name=\"ds-attendance\" checked />Yes</label><label class=\"ds-choice\"><input type=\"radio\" name=\"ds-attendance\" />No</label></fieldset>",
+      "css": ".ds-attendance{display:grid;grid-template-columns:1fr 1fr;gap:12px;border:0;padding:0;color:#553b41;font:400 .9rem/24px var(--font-inter,Inter),Arial,sans-serif}.ds-attendance legend{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}.ds-choice{display:flex;align-items:center;gap:12px;min-height:48px;padding:12px 16px;border:1px solid #d7bcb0;cursor:pointer;white-space:nowrap}.ds-choice:has(:checked){border-color:#704855;background:#f6e8e5}.ds-choice input{width:16px;height:16px;accent-color:#704855}.ds-choice input:focus-visible{outline:2px solid currentColor;outline-offset:4px}",
+      "refersTo": "attendance"
+    },
+    {
+      "name": "Garden Overlay Navigation",
+      "kind": "nav",
+      "description": "Absolute page overlay; this self-contained preview uses a plain garden-ground backing in place of the photograph.",
+      "html": "<div class=\"ds-nav-stage\"><nav class=\"ds-nav\" aria-label=\"Invitation sections\"><div><a href=\"#the-day\">The day</a><a href=\"#families\">Our families</a></div><a href=\"#invitation\" class=\"ds-mark\">J &amp; Z</a><div><a href=\"#attire\">Attire</a><a href=\"#rsvp\">RSVP</a></div></nav></div>",
+      "css": ".ds-nav-stage{background:#36392d}.ds-nav{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:12px 16px;background:linear-gradient(#1c241fc7,#1c241f00);color:#fffdf9}.ds-nav>div{display:flex;align-items:center;gap:8px}.ds-nav a{display:flex;align-items:center;min-height:44px;padding:0 4px;color:inherit;text-decoration:none;font:400 14px/20px var(--font-inter,Inter),Arial,sans-serif}.ds-nav a:hover{text-decoration:underline;text-underline-offset:5px}.ds-nav a:focus-visible{outline:2px solid currentColor;outline-offset:5px}.ds-nav a.ds-mark{display:none;min-height:56px;padding:0 32px;font:400 2.6rem/1.5 var(--font-imperial,\"Imperial Script\"),\"Brush Script MT\",cursive}@media(min-width:640px){.ds-nav{padding:20px 32px}.ds-nav>div{gap:28px}.ds-nav a.ds-mark{display:flex}}",
+      "refersTo": "navigation"
+    },
+    {
+      "name": "Date Ticket",
+      "kind": "card",
+      "description": "A flat double-line calendar keepsake beside the venues.",
+      "html": "<div class=\"ds-ticket\"><span>January</span><span class=\"ds-day\">18</span><span>2027</span><span class=\"ds-day-note\">Monday in Tagum City</span></div>",
+      "css": ".ds-ticket{display:flex;flex-direction:column;align-items:center;max-width:260px;padding:32px;border:1px solid #d7bcb0;outline:1px solid #d7bcb0;outline-offset:-7px;background:#fff9f3;color:#553b41;text-align:center;font:400 16px/24px var(--font-libre-baskerville,\"Libre Baskerville\"),Georgia,serif}.ds-day{margin:12px 0;font-size:4.5rem;line-height:1}.ds-day-note{margin-top:20px;font-size:14px;line-height:20px;font-style:italic}",
+      "refersTo": "date-ticket"
+    },
+    {
+      "name": "Map Text Link",
+      "kind": "custom",
+      "description": "Underlined practical link with a small inline line icon.",
+      "html": "<a class=\"ds-link\" href=\"https://www.google.com/maps/search/?api=1&amp;query=Tagum%20City\" target=\"_blank\" rel=\"noreferrer\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><path d=\"M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z\"/><circle cx=\"12\" cy=\"10\" r=\"3\"/></svg>View map<span class=\"ds-sr\"> (opens in a new tab)</span></a>",
+      "css": ".ds-link{display:inline-flex;align-items:center;gap:8px;min-height:44px;color:#553b41;text-decoration:underline;text-underline-offset:5px;font:400 14px/20px var(--font-libre-baskerville,\"Libre Baskerville\"),Georgia,serif}.ds-link:focus-visible{outline:2px solid currentColor;outline-offset:5px}.ds-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}",
+      "refersTo": "text-link"
+    },
+    {
+      "name": "Attire Palette Ribbon",
+      "kind": "custom",
+      "description": "The six original client colors remain visible and labeled on mauve.",
+      "html": "<ul class=\"ds-palette\"><li><span style=\"background:#e8c7a6\" aria-hidden=\"true\"></span>Champagne</li><li><span style=\"background:#f8eee3\" aria-hidden=\"true\"></span>Ivory</li><li><span style=\"background:#efb1b1\" aria-hidden=\"true\"></span>Blush pink</li><li><span style=\"background:#c88a86\" aria-hidden=\"true\"></span>Dusty rose</li><li><span style=\"background:#9b6c79\" aria-hidden=\"true\"></span>Vintage mauve</li><li><span style=\"background:#bd825a\" aria-hidden=\"true\"></span>Rose gold</li></ul>",
+      "css": ".ds-palette{display:grid;grid-template-columns:repeat(3,1fr);gap:24px 16px;margin:0;padding:24px;list-style:none;background:#704855;color:#fff9f3;font:400 14px/24px var(--font-libre-baskerville,\"Libre Baskerville\"),Georgia,serif}.ds-palette li{display:flex;flex-direction:column;align-items:center;text-align:center}.ds-palette li>span{display:block;width:44px;height:44px;margin-bottom:12px;border-radius:50%;box-shadow:inset 0 0 0 1px #553b4130}@media(min-width:640px){.ds-palette{grid-template-columns:repeat(6,1fr)}.ds-palette li>span{width:48px;height:48px}}",
+      "refersTo": "swatch"
+    },
+    {
+      "name": "Paper Reply Envelope",
+      "kind": "custom",
+      "description": "Native CSS paper folds around an accessible RSVP link; only the top-aligned script heading sits on the insert. Flat colors represent the texture-washed materials without external assets.",
+      "html": "<div class=\"ds-envelope-stage\"><a href=\"#rsvp\" class=\"ds-envelope\" aria-label=\"Kindly respond, go to RSVP form\"><span class=\"ds-envelope-back\"></span><span class=\"ds-reply-card\"><span class=\"ds-reply-title\">Kindly respond</span></span><span class=\"ds-envelope-front\"><span class=\"ds-reply-title\">J &amp; Z</span><span>Open RSVP</span></span></a></div>",
+      "css": ".ds-envelope-stage{padding:45px}.ds-envelope{position:relative;display:block;width:100%;max-width:384px;aspect-ratio:1/1.08;transform:rotate(-8deg);color:#553b41;filter:drop-shadow(0 12px 19px #20131d40);font:400 14px/24px var(--font-libre-baskerville,\"Libre Baskerville\"),Georgia,serif}.ds-envelope:focus-visible{outline:2px solid currentColor;outline-offset:5px}.ds-envelope-back{position:absolute;inset:0;background:#eaded0;clip-path:polygon(50% 0,100% 37%,100% 100%,0 100%,0 37%)}.ds-reply-card{position:absolute;inset:17% 10% 23%;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding:32px 24px 0;background:#fffdf7;text-align:center;box-shadow:0 2px 4px #553b411c;transition:transform 300ms ease}.ds-reply-title{font:400 2.25rem/2.5rem var(--font-imperial,\"Imperial Script\"),\"Brush Script MT\",cursive}.ds-envelope-front{position:absolute;inset-inline:0;bottom:0;height:62%;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:8px;padding-bottom:32px;background:#f2e6d8;clip-path:polygon(0 0,50% 43%,100% 0,100% 100%,0 100%)}.ds-envelope-front:after{content:\"\";position:absolute;inset:0;pointer-events:none;background:linear-gradient(145deg,transparent 49.8%,#c5ab9030 50%,transparent 50.2%),linear-gradient(215deg,transparent 49.8%,#c5ab9030 50%,transparent 50.2%)}.ds-envelope:hover .ds-reply-card{transform:translateY(-5px)}@media(prefers-reduced-motion:reduce){.ds-reply-card{transition:none}.ds-envelope:hover .ds-reply-card{transform:none}}@media(min-width:640px){.ds-reply-card{padding-top:36px}.ds-reply-card .ds-reply-title{font-size:3rem;line-height:1}}"
+    },
+    {
+      "name": "FAQ Disclosure",
+      "kind": "custom",
+      "description": "Native details with a fine bottom rule and mauve expanded summary.",
+      "html": "<details class=\"ds-faq\"><summary>When should I RSVP?</summary><p>Kindly reply on or before December 31, 2026. This draft is a preview; replies are not sent or saved.</p></details>",
+      "css": ".ds-faq{padding:8px 0;border-bottom:1px solid #d7bcb0;background:#fff9f3;color:#553b41;font:400 16px/28px var(--font-libre-baskerville,\"Libre Baskerville\"),Georgia,serif}.ds-faq summary{padding:16px 12px 16px 0;cursor:pointer}.ds-faq summary:focus-visible{outline:2px solid currentColor;outline-offset:5px}.ds-faq[open] summary{color:#704855}.ds-faq p{margin:0;padding:0 0 24px;line-height:32px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Garden Letter",
+    "overview": "A personal invitation assembled from real rose-garden photographs, the client's white floral lace and warm textured paper. Imperial Script feels handwritten against bookish serif text; vintage mauve gives the stationery a quiet romantic weight. Materials carry the atmosphere, while names, dates and actions remain real accessible text.\n\nThe user's complete garden-and-paper reference replaces the rejected generic layout. Its character comes from different kinds of keepsakes: a lace letter, loose botanical prints, a tilted paper reply envelope and a framed date. Vary alignment and scale deliberately while keeping practical information calm. Credited stock gardens are decorative atmosphere, never evidence of the couple's venues. Only the subtle blank paper texture is generated.",
+    "keyCharacteristics": [
+      "Real rose-garden photographs and the client's exact white floral lace.",
+      "Warm ivory and textured mauve paper with restrained rules and paper shadows.",
+      "Imperial Script expression, Libre Baskerville reading text and Inter controls.",
+      "Varied stationery compositions, square actions and generous reading space."
+    ],
+    "rules": [
+      {
+        "name": "The Reference Palette Rule",
+        "body": "Preserve the six labeled wedding swatches; use the deeper functional tones for text and controls that need contrast.",
+        "section": "colors"
+      },
+      {
+        "name": "The Printed Type Rule",
+        "body": "Keep long reading text in Libre Baskerville and controls in Inter; reserve Imperial Script for short expressive headings, names and initials.",
+        "section": "typography"
+      },
+      {
+        "name": "The Physical Depth Rule",
+        "body": "Reserve visible material shadows for paper keepsakes; keep reading sections and form containers flat.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** preserve the six labeled client palette swatches.",
+      "**Do** use the supplied lace motifs and keep invitation text as real HTML.",
+      "**Do** use credited real garden photography as decorative atmosphere.",
+      "**Do** pair Imperial Script expression with Libre Baskerville reading text and Inter controls.",
+      "**Do** keep ordinary content flat and reserve shadows for physical paper keepsakes.",
+      "**Do** retain guarded opening, visible keyboard focus and direct reduced-motion behavior.",
+      "**Do** keep RSVP preview and non-persistence messages explicit."
+    ],
+    "donts": [
+      "**Don't** return to the rejected generic swan-and-envelope-card layout.",
+      "**Don't** regenerate the client's lace or apply lossy processing that erases its white detail.",
+      "**Don't** invent couple portraits, venue photographs, event facts or policies.",
+      "**Don't** replace varied stationery compositions with repeated rounded elevated cards.",
+      "**Don't** set long instructions or form labels in decorative script.",
+      "**Don't** bake names, dates or actions into raster artwork.",
+      "**Don't** make event information depend on a reveal animation completing."
+    ]
+  }
+}
