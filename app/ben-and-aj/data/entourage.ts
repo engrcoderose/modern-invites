@@ -19,7 +19,14 @@ export const sponsors = [
   ["Mrs. Marietta Serano"],
 ];
 
-export const weddingParty = [
+type EntourageGroup = { role: string; names: string[] } | { role: string; pairs: string[][] };
+
+const offertory = [
+  ["Lorelai Asayo Chuan", "Bern Asayo Rante"],
+  ["Michael Tria", "Kent Tria"],
+];
+
+export const weddingParty: EntourageGroup[] = [
   { role: "Best man", names: ["Jerico Canillas"] },
   { role: "Maid of honor", names: ["Janine David"] },
   { role: "Groomsmen", names: ["Carlo Anog", "Xandre Cheng", "Mark Arimbuyutan", "Adam Joshua Formanek", "Marvin Ortiguero", "Paul Bajet", "Jaymark Aragon", "Junno Canillas", "Sergio De Leon", "Taffy David", "Ryan Paulino", "John Leonardo Dimain"] },
@@ -32,4 +39,7 @@ export const weddingParty = [
   { role: "Bible bearer", names: ["Aaron Lucas Rante"] },
   { role: "Coin bearer", names: ["Oswald Matthew Calimag"] },
   { role: "Flower girls", names: ["Sovia Mikaela Tria", "Michaeila Eunice S. Tria", "Micqiel Zoey S. Tria", "Renza Roxan Cheng", "Alisha Summer C. David", "Ryaelynne Thereese C. Ong"] },
+  { role: "Offertory", pairs: offertory },
+  { role: "Here comes the groom", names: ["Carl Zyxorel Anog"] },
+  { role: "Here comes the bride", names: ["Reign Zia Clamares"] },
 ];

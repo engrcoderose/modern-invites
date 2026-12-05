@@ -12,7 +12,7 @@ Story, schedule, FAQs, settings: `data/wedding.ts`. Complete family, sponsor pai
 
 - Ben and AJ’s photographs. The user explicitly authorized Vincent and Gabrielle’s placeholder photos for the draft; these are labeled in alt text and the gallery. Replace the ten placeholder images and their alt text before launch.
 - Tahanan (Wedding version) audio file; do not substitute another couple’s track. No music control is shown while unavailable.
-- Final attire color guide/outfit artwork. The displayed swatches identify the wedding theme, not confirmed guest attire restrictions.
+- Guest dress motif is confirmed in `dressCode` within `data/wedding.ts`: formal attire in chocolate brown, warm tan, champagne, or ivory, sampled from the supplied floral palette. The dress-code section and FAQ share this guidance.
 - Photo-upload link and QR code. No fabricated QR, disabled upload control, or external upload endpoint is included.
 - Confirmed venue street addresses/map pins. Current links search Google Maps by the supplied venue names.
 - Optional gift note/registry; none was confirmed. No monetary gift request has been invented.

@@ -29,11 +29,15 @@ export default function Entourage() {
             </ul>
           </Reveal>
           {weddingParty.map((group,index) => {
-            const centered = ["Veil","Little bride","Coin bearer","Flower girls"].includes(group.role);
+            const centered = ["Veil","Little bride","Coin bearer","Flower girls","Offertory"].includes(group.role);
             return (
               <Reveal key={group.role} x={centered ? 0 : index % 2 === 0 ? -18 : 18} className={`min-w-0 text-center ${centered ? "col-span-2" : "col-span-2 md:col-span-1"}`}>
                 <h3 className="mb-4 text-sm uppercase tracking-[.14em]">{group.role}</h3>
-                <ul className="space-y-1 font-instrumentSerif text-xl leading-relaxed sm:text-2xl">{group.names.map((name, nameIndex) => <li key={name} className={effects.staggerItem} style={{ transitionDelay: `${Math.min(nameIndex, 8) * 45}ms` }}>{name}</li>)}</ul>
+                {"pairs" in group ? <ul className="mx-auto max-w-2xl space-y-4 font-instrumentSerif text-xl leading-relaxed sm:text-2xl">
+                  {group.pairs.map((pair, pairIndex) => <li key={pair.join()} className={`${effects.staggerItem} grid grid-cols-2 gap-x-4 sm:gap-x-10`} style={{ transitionDelay: `${pairIndex * 45}ms` }}>
+                    {pair.map((name, nameIndex) => <span key={name} className={nameIndex === 0 ? "text-right" : "text-left"}>{name}</span>)}
+                  </li>)}
+                </ul> : <ul className="space-y-1 font-instrumentSerif text-xl leading-relaxed sm:text-2xl">{group.names.map((name, nameIndex) => <li key={name} className={effects.staggerItem} style={{ transitionDelay: `${Math.min(nameIndex, 8) * 45}ms` }}>{name}</li>)}</ul>}
               </Reveal>
             );
           })}

@@ -33,17 +33,22 @@ export const program = [
   { time: "9:00 PM", title: "The after party", description: "Stay a little longer. Celebrate a little more.", icon: "party" },
 ] as const;
 
-export const palette = [
-  { name: "Chocolate brown", color: "#4a3028" },
-  { name: "Olive green", color: "#666b45" },
-  { name: "Beige", color: "#d8c7aa" },
-];
+export const dressCode = {
+  attire: "Formal attire",
+  guidance: "Please choose shades of chocolate brown, warm tan, champagne, or ivory for your attire.",
+  colors: [
+    { name: "Chocolate brown", color: "#69452d" },
+    { name: "Warm tan", color: "#c19975" },
+    { name: "Champagne", color: "#eed3a6" },
+    { name: "Ivory", color: "#f8e8cf" },
+  ],
+};
 
 export const faqs = [
   { question: "When should I RSVP?", answer: `Please reply on or before ${wedding.rsvpDeadline} so we can prepare for the celebration.` },
   { question: "Are children invited?", answer: "Yes, children are welcome. Please follow the guest names included on your invitation." },
   { question: "Can I bring a plus-one?", answer: "Our celebration is limited to the guests named on your invitation. Thank you for understanding that we cannot accommodate additional plus-ones." },
-  { question: "What should I wear?", answer: "Please join us in formal attire. The final outfit and color guide will be shared here once confirmed." },
+  { question: "What should I wear?", answer: `Please join us in ${dressCode.attire.toLowerCase()}. ${dressCode.guidance}` },
   { question: "What time should I be at the church?", answer: `Please be ready for the processional at ${wedding.entrance}. The ceremony begins at ${wedding.ceremonyTime}.` },
   { question: "May we take photos?", answer: "Yes, our ceremony is not unplugged. We would love to see the day through your eyes. A photo-sharing link and QR code will follow." },
 ];
@@ -54,7 +59,6 @@ export const pending = {
   photoUploadUrl: "",
   giftNote: "",
   registryUrl: "",
-  attireArtwork: "",
   // Connect only a confirmed, published seat-finder URL.
   seatFinderUrl: "",
 };
