@@ -10,7 +10,7 @@ The fictional couple, event date, contributor names and gallery entries are expl
 
 ## What clients can try
 
-Open either version through its direct link, browse the sample gallery, create a named album, filter by album, select or drop local photos/videos, try the built-in sample photo, see simulated progress, pause/retry, and reset the demonstration. Package selection, prices and sharing tools are not displayed on the demo page.
+Open either version through its direct link, browse the sample gallery, download individual photos and videos, create a named album, filter by album, select or drop local photos/videos, try the built-in sample photo, see simulated progress, pause/retry, and reset the demonstration. Downloads save the sample source image or the locally selected file with its filename and extension. They use native browser downloads without uploading local files. Package selection, prices and sharing tools are not displayed on the demo page.
 
 **There are no upload requests, API routes, database writes, authentication changes or storage integrations.** Chosen files become browser-local object URLs after the simulation completes. Files, albums and names reset on refresh or package change; they are not shared with other visitors. Reset and unmount revoke the object URLs. HEIC/HEIF preview and video playback depend on browser support.
 

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-05T09:30:24.134843Z",
+  "generatedAt": "2026-12-05T14:22:37.250181Z",
   "title": "Design System: Photo-sharing client demo",
   "extensions": {
     "colorMeta": {
@@ -301,6 +301,14 @@
       "html": "<label class=\"ds-album-label\" for=\"ds-album\">Add to album (optional)</label><select class=\"ds-album\" id=\"ds-album\"><option>No album · General</option><option>Ceremony</option><option>Reception</option></select>",
       "css": ".ds-album-label{display:block;margin-bottom:8px;color:#412c4b;font:12px/16px var(--font-inter),sans-serif;letter-spacing:.025em}.ds-album{min-height:44px;padding:0 12px;border:1px solid #d3cbf9;border-radius:8px;background:#faf8ff;color:#21172f;font:14px/20px var(--font-inter),sans-serif}.ds-album:focus-visible{outline:2px solid #6b2ac9;outline-offset:4px}",
       "refersTo": "input"
+    },
+    {
+      "name": "Media download",
+      "kind": "custom",
+      "refersTo": "media-download",
+      "description": "A native download link below each available photo or video in both demo versions.",
+      "html": "<a class=\"ds-media-download\" href=\"#sample-photo\" download=\"memory.jpg\" aria-label=\"Download sample memory\"><svg aria-hidden=\"true\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3\"/></svg>Download</a>",
+      "css": ".ds-media-download{display:flex;min-height:44px;width:100%;align-items:center;justify-content:center;gap:8px;border-radius:0 0 9px 9px;background:#fff;padding:12px 8px;color:#6b2ac9;font:500 12px/16px var(--font-inter),sans-serif;text-decoration:none}.ds-media-download svg{flex-shrink:0}.ds-media-download:hover{background:#f6f3ff}.ds-media-download:focus-visible{outline:2px solid #6b2ac9;outline-offset:4px}"
     }
   ],
   "narrative": {

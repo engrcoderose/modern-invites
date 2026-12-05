@@ -70,6 +70,10 @@ components:
   task-panel:
     backgroundColor: "{colors.white-panel}"
     rounded: "{rounded.panel}"
+  media-download:
+    backgroundColor: "{colors.white-panel}"
+    textColor: "{colors.brand-purple}"
+    padding: "12px 8px"
   metric-card:
     backgroundColor: "{colors.white-panel}"
     rounded: "{rounded.metric}"
@@ -154,7 +158,7 @@ The ground combines a (135deg) repeating diagonal with (56px) clear intervals an
 
 ## Shapes
 
-Use the frontmatter's softly rounded rectangular family for controls, metrics, panels and media tiles. Borders are fine (1px); the media drop area uses a dashed border. The upload symbol sits inside a circular outline. Gallery tiles preserve a square media frame with cover cropping and clipped corners. Keep the form language light and compact.
+Use the frontmatter's softly rounded rectangular family for controls, metrics, panels and media tiles. Borders are fine (1px); the media drop area uses a dashed border. The upload symbol sits inside a circular outline. Gallery tiles preserve a square media frame with cover cropping and clipped top corners; the download footer completes the rounded bottom corners (9px). Keep the form language light and compact.
 
 ## Components
 
@@ -168,7 +172,7 @@ The white upload panel contains a serif title, optional guest-name input, album 
 
 ### Inputs / Fields
 
-Fields use the Field fill, Hairline border and control radius. Placeholder text uses Muted Ink with full opacity. Guest name is optional. The album select is optional and belongs only to the named-album option; inline album creation uses the same fields and actions. Focus uses the shared visible outline. Errors remain inline and recoverable.
+Fields use the Canvas fill, Hairline border and control radius. Placeholder text uses Muted Ink with full opacity. Guest name is optional. The album select is optional and belongs only to the named-album option; inline album creation uses the same fields and actions. Focus uses the shared visible outline. Errors remain inline and recoverable.
 
 ### Navigation
 
@@ -181,6 +185,10 @@ The drop area has a minimum height of (192px), increasing to (208px) from (640px
 ### Gallery and Albums
 
 Square media tiles are deliberately compact. A bottom gradient (`transparent` to Deep Purple at 75% opacity) supports white contributor captions. The four sample photographs are static imports from this route's `assets/`, copied from `app/eric-and-li/` without changing the originals; all four carry embedded provenance (four recorded, zero missing). They use the existing Next.js optimizer, lazy loading and responsive sizes. Local images use browser-only object URLs and lazy native image elements; videos use native controls and no preload. HEIC/HEIF displays a compatible-device fallback. Named albums use white list cards with a thin folder icon and serif name; opening one filters the gallery. New album is an inline form with create/cancel actions and recoverable validation. Refresh preview only reports local demo status; it does not fetch data.
+
+Each available photo or video has a native Download link below its media frame in both versions. The footer uses White Panel, Brand Purple medium-weight label text, a small download icon, the Hover fill on pointer hover, and the shared visible focus outline. It centers its content with a (44px) minimum height and (12px 8px) padding. The contributor gradient stays inside the square media frame above this footer. The gallery hint explains that downloading keeps a copy while local additions remain browser-session content.
+
+Sample downloads use the original same-origin static photo, while the thumbnail continues to use the image optimizer. Local downloads reuse the existing object URL. `lib/downloads.ts` supplies a safe filename: it replaces reserved characters, preserves known media extensions, derives static-image extensions when needed, and falls back to `memory.jpg` or `memory.mp4`. Downloads use the browser's native anchor behavior without upload requests, backend services or ZIP generation.
 
 Tab and drop-area state transitions use (160ms ease) and are removed for reduced motion. No entrance choreography or decorative raster image is required.
 
