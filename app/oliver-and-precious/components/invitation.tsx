@@ -11,7 +11,7 @@ import { createInvitationPages } from "../sections/pages";
 import { MusicControl } from "./music-control";
 import { WoodlandBackdrop } from "./woodland-backdrop";
 import { media } from "../data/media";
-import { GiftLaceCorners, InvitationArtwork, PaperTexture } from "./invitation-artwork";
+import { InvitationArtwork, PaperTexture } from "./invitation-artwork";
 import { AttireArtwork } from "./attire-artwork";
 import { InvitationFooter } from "./invitation-footer";
 import { FaqTrims } from "./faq-trims";
@@ -230,7 +230,6 @@ export default function Invitation() {
               {page.id === "our-story" && <PaperTexture />}
               {page.id === "entourage" && <div className="pointer-events-none absolute inset-0 opacity-35" aria-hidden="true"><PaperTexture /></div>}
               {page.id === "entourage" && <PartyFlowerCorners />}
-              {page.id === "gifts" && <GiftLaceCorners />}
               {["attire", "rsvp"].includes(page.id) && <AttireArtwork />}
               {page.id === "questions" && <FaqTrims />}
               {page.id === "timeline" && <div aria-hidden="true" className="pointer-events-none absolute inset-0" style={{ backgroundImage: `url(${timelineBackground.src})`, backgroundSize: "600px auto" }} />}

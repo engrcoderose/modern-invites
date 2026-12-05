@@ -31,7 +31,7 @@ export function StationeryCorners() {
 export function Monogram({ className = "" }: { className?: string }) {
   return (
     <span aria-label={wedding.title} className={`op-monogram ${className}`}>
-      <Image src={media.monogram} alt="" fill sizes="240px" />
+      <Image src={media.monogram} alt="" fill sizes="46px" />
     </span>
   );
 }

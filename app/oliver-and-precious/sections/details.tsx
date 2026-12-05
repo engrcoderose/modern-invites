@@ -27,7 +27,6 @@ export function detailPages({ copyHashtag, copied, copyError }: InvitationAction
           </h2>
           <div className="op-gift-copy space-y-2">
             <p className="op-body whitespace-pre-line">{wedding.gifts.message}</p>
-            {wedding.gifts.registryMessage && <p className="op-body">{wedding.gifts.registryMessage}</p>}
           </div>
           {wedding.gifts.registryQr && <figure className="w-fit">
             <a

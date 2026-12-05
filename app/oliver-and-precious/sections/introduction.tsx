@@ -56,7 +56,10 @@ export function introductionPages(): InvitationPage[] {
       tone: "woodland",
       content: (
         <div className="op-venues px-8 py-9 [@media(max-width:700px)]:flex [@media(max-width:700px)]:min-h-full [@media(max-width:700px)]:flex-col [@media(max-width:700px)]:px-3 [@media(max-width:700px)]:py-3">
-          <h2 className="op-location-heading mb-8 text-center">Location Guide</h2>
+          <h2 className="op-location-heading mb-8 flex flex-col items-center text-center" aria-label="Location Guide">
+            <span className="op-location-script">Location</span>{" "}
+            <span className="op-location-guide">GUIDE</span>
+          </h2>
           <div className="grid grid-cols-2 gap-12 [@media(max-width:700px)]:flex-1 [@media(max-width:700px)]:grid-cols-1 [@media(max-width:700px)]:grid-rows-[repeat(2,minmax(min-content,1fr))] [@media(max-width:700px)]:gap-6">
             <Venue />
             <Venue reception />

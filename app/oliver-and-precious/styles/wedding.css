@@ -132,11 +132,12 @@
   background: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.72' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%23ffffff' opacity='.09' filter='url(%23n)' d='M0 0h180v180H0z'/%3E%3C/svg%3E"), #0b160dce;
   background-size: 180px 180px;
 }
-.op-venues { border: 1px dashed #fff3b0aa; border-radius: 40px; }
 .op-venue-details { box-shadow: 0 10px 28px #13221324; }
 .op-venue-pavilion img { filter: brightness(0.36) sepia(0.25); }
 .op-venue-name { font-size: clamp(32px, 3.6vw, 46px); color: var(--op-pink-ink); text-wrap: balance; }
-.op-book h2.op-location-heading { font-family: "OP Instrument Serif", Georgia, serif; font-size: clamp(40px, 5vw, 60px); color: #fffaf1; line-height: 1.12; }
+.op-book h2.op-location-heading { font-family: "OP Instrument Serif", Georgia, serif; font-size: clamp(64px, 8vw, 88px); color: #fff; line-height: 1.12; }
+.op-location-script { font-family: var(--font-op-anastasia), cursive; }
+.op-location-guide { font-size: clamp(42px, 5vw, 58px); letter-spacing: 0.05em; }
 .op-map { border: 0; margin: 20px auto 0; }
 .op-names { font-size: 17px; font-style: normal; line-height: 1.25; }
 .op-names.op-parent-names { font-size: clamp(14px, 2.8vw, 17px); }
@@ -152,8 +153,8 @@
 .op-book h3.op-party-serif-title { font-size: 18px; }
 .op-review-note { font-size: 12px; color: var(--op-muted); }
 .op-timeline-copy { font-size: clamp(14px, 3.5cqw, 18px); line-height: 1.5; }
-.op-book h3.op-timeline-event-title { font-family: "OP Noto Serif", serif; font-size: 1.05em; font-weight: 600; line-height: 1.3; }
-.op-book h2.op-timeline-title { font-family: var(--font-op-anastasia), cursive; font-size: clamp(26px, 7vw, 44px); line-height: 1.2; color: #4d5f19; }
+.op-book h3.op-timeline-event-title { font-family: "OP Noto Serif", serif; font-size: 1.05em; font-weight: 400; line-height: 1.3; }
+.op-book h2.op-timeline-title { font-family: "OP Instrument Serif", Georgia, serif; font-size: clamp(26px, 7vw, 44px); line-height: 1.2; color: #4d5f19; }
 .op-timeline-scene { color: #293521; }
 .op-book h3.op-rsvp-form-heading { font-family: "OP Noto Serif", serif; font-size: 20px; font-weight: 600; line-height: 1.4; }
 /* White attire stationery with one formal guide for guests and sponsors. */
@@ -161,12 +162,12 @@
 .op-attire-flowers { mix-blend-mode: multiply; }
 .op-page-content > .op-attire-page { max-width: 1000px; }
 .op-book h2.op-attire-title { font-family: "OP Instrument Serif", Georgia, serif; font-size: clamp(46px, 6vw, 68px); font-style: normal; line-height: 1.12; color: var(--op-pink-ink); text-wrap: balance; }
+.op-attire-subtitle { font-family: "OP Instrument Serif", Georgia, serif; font-size: clamp(26px, 4vw, 32px); line-height: 1.2; color: var(--op-pink-ink); }
 .op-attire-formality { font-family: var(--font-op-anastasia), cursive; font-size: clamp(32px, 4vw, 42px); line-height: 1.3; color: var(--op-pink-ink); }
 .op-book h3.op-attire-group-title { font-family: "OP Instrument Serif", Georgia, serif; font-size: clamp(30px, 3vw, 38px); line-height: 1.2; color: var(--op-pink-ink); }
 .op-gifts-page { max-width: 570px !important; }
 .op-gift-copy .op-body { line-height: 1.85; }
 .op-gift-illustration { background-color: var(--op-pink-ink); mask-size: contain; mask-position: center; mask-repeat: no-repeat; }
-.op-gift-lace { background-color: var(--op-pink-ink); mask-size: contain; mask-position: center; mask-repeat: no-repeat; }
 .op-book h2.op-gift-heading { color: var(--op-pink-ink); line-height: 1; }
 .op-gift-script { position: relative; z-index: 1; font-family: var(--font-op-anastasia), cursive; font-size: clamp(64px, 8vw, 88px); line-height: 0.85; }
 .op-gift-serif { font-family: "OP Noto Serif", Georgia, serif; font-size: clamp(42px, 5vw, 58px); font-weight: 500; line-height: 1; letter-spacing: -0.04em; }
@@ -175,15 +176,15 @@
 /* Sage stationery with ribbon lace trims and an ivory lily illustration. */
 .op-wedding #questions { background: #dfe1ba; color: var(--op-invitation-ink); }
 .op-page-content > .op-faq-layout { max-width: 620px; }
-.op-book h2.op-faq-title { font-family: var(--font-op-anastasia), cursive; font-size: clamp(36px, 6vw, 58px); line-height: 1.3; color: var(--op-invitation-ink); text-wrap: balance; }
+.op-book h2.op-faq-title { font-family: "OP Instrument Serif", Georgia, serif; font-size: clamp(44px, 6vw, 58px); line-height: 1.05; color: var(--op-invitation-ink); }
 .op-faq-question { font-family: "OP Noto Serif", Georgia, serif; font-size: clamp(16px, 1.8vw, 18px); font-weight: 400; line-height: 1.5; }
 .op-faq-item { border-top: 1px solid #4d5f1952; }
 
 .op-rsvp-page { max-width: 560px !important; }
-.op-book h2.op-rsvp-heading, .op-book h2.op-thank-you-heading { font-family: "OP Instrument Serif", Georgia, serif; font-size: clamp(42px, 5vw, 60px); line-height: 1.12; color: var(--op-pink-ink); }
-.op-rsvp-card { --op-pink-ink: #8a425f; --op-ink: #49313e; background: #f2ccdc; color: var(--op-ink); border-radius: 24px; box-shadow: 0 14px 36px #7836502b; }
-.op-rsvp-card .op-button-solid:hover { background: #6f354e; }
-.op-thank-you-calla { background-color: #92ba88; mask-size: contain; mask-position: center; mask-repeat: no-repeat; opacity: 0.85; }
+.op-book h2.op-rsvp-heading { font-family: var(--font-op-anastasia), cursive; font-size: clamp(60px, 8vw, 76px); line-height: 1.2; color: var(--op-pink-ink); }
+.op-book h2.op-thank-you-heading { font-family: "OP Instrument Serif", Georgia, serif; font-size: clamp(42px, 5vw, 60px); line-height: 1.12; color: var(--op-pink-ink); }
+.op-rsvp-card { --op-pink-ink: #4a613b; --op-ink: #33432d; --op-muted: #405137; --op-line: #8c9f7c; background: #dce7cf; color: var(--op-ink); border-radius: 24px; box-shadow: 0 14px 36px #32462a24; }
+.op-rsvp-card .op-button-solid:hover { background: #35492c; }
 .op-dialog { position: fixed; inset: 0; margin: auto; width: calc(100% - 36px); max-width: 490px; max-height: 85dvh; padding: 40px 30px; background: var(--op-paper); color: var(--op-ink); text-align: center; border: 1px solid var(--op-pink-rule); border-radius: 24px; box-shadow: 0 24px 70px #40333d33; }
 .op-dialog::backdrop { background: #40333d77; backdrop-filter: blur(4px); }
 .op-dialog .op-heading { font-size: 42px; }
@@ -213,7 +214,6 @@
   .op-body { font-size: 15px; line-height: 1.8; }
   .op-label { font-size: 11px; }
   .op-heading { font-size: clamp(42px, 11vw, 56px); }
-  .op-venues { border-radius: 28px; }
   .op-venue-name { font-size: 34px; }
   .op-names { font-size: 15px; }
   .op-book .op-party-group h3, .op-book h4.op-party-role { font-size: 12px; }

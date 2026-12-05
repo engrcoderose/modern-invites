@@ -11,8 +11,11 @@ export function attirePage(): InvitationPage {
     tone: "white",
     content: (
       <div className="op-attire-page flex flex-col items-center gap-6 sm:gap-8">
-        <h2 className="op-attire-title">{attireDetails.title}</h2>
-        <p className="op-body whitespace-pre-line">{attireDetails.introduction}</p>
+        <div className="flex flex-col items-center gap-2">
+          <h2 className="op-attire-title">{attireDetails.title}</h2>
+          <p className="op-attire-subtitle uppercase">{attireDetails.subtitle}</p>
+        </div>
+        <p className="op-body max-w-[640px]">{attireDetails.introduction}</p>
         <Image src={designMedia.callaLilies} alt="" aria-hidden="true" sizes="72px" className="h-auto w-[72px]" />
         <div className="grid w-full grid-cols-1 gap-12 pb-20">
           {attireDetails.groups.map((group) => (
@@ -20,8 +23,8 @@ export function attirePage(): InvitationPage {
               <h3 id={`attire-${group.id}`} className="op-attire-group-title">{group.title}</h3>
               <p className="op-attire-formality">{group.formality}</p>
               <dl className="space-y-4 text-sm leading-relaxed sm:text-base">
-                <div><dt className="font-semibold">For Women</dt><dd>{group.women}</dd></div>
-                <div><dt className="font-semibold">For Men</dt><dd>{group.men}</dd></div>
+                <div><dt className="font-semibold">{group.womenLabel}</dt><dd>{group.women}</dd></div>
+                <div><dt className="font-semibold">{group.menLabel}</dt><dd>{group.men}</dd></div>
               </dl>
               <Image src={formalAttire} alt={group.imageAlt} sizes="(max-width: 700px) 82vw, (max-width: 900px) 80vw, 600px" className="mt-5 h-auto w-full max-w-[600px]" />
             </section>

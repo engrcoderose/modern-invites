@@ -2,13 +2,7 @@ import Image from "next/image";
 import { designMedia } from "../data/design-media";
 import heroCallaPastel from "../assets/design/hero-calla-pastel.webp";
 import heroCallaOutline from "../assets/design/hero-calla-outline.webp";
-import pinkCallaLilies from "../assets/design/timeline-pink-calla-lilies.webp";
-
-const laceStyle = {
-  maskImage: `url(${designMedia.laceUpperLeft.src})`,
-  WebkitMaskImage: `url(${designMedia.laceUpperLeft.src})`,
-  aspectRatio: `${designMedia.laceUpperLeft.width} / ${designMedia.laceUpperLeft.height}`,
-};
+import watercolorCallaLilies from "../assets/design/closing-calla-lilies.webp";
 
 const callaOutlineStyle = {
   maskImage: `url(${heroCallaOutline.src})`,
@@ -24,22 +18,20 @@ export function PaperTexture() {
   );
 }
 
-export function GiftLaceCorners() {
+export function ThankYouArtwork() {
   return (
     <div className="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
-      <span className="op-gift-lace absolute -left-3 -top-3 w-[28%] max-w-[240px]" style={laceStyle} />
-      <span className="op-gift-lace absolute -bottom-3 -right-3 w-[28%] max-w-[240px] rotate-180" style={laceStyle} />
+      <Image src={watercolorCallaLilies} alt="" sizes="(min-width: 1024px) 180px, (min-width: 640px) 150px, 100px" className="absolute -bottom-6 -left-6 h-auto w-[100px] -rotate-[15deg] opacity-90 sm:w-[150px] lg:w-[180px]" />
+      <Image src={watercolorCallaLilies} alt="" sizes="(min-width: 1024px) 180px, (min-width: 640px) 150px, 100px" className="absolute -bottom-6 -right-6 h-auto w-[100px] rotate-[15deg] -scale-x-100 opacity-90 sm:w-[150px] lg:w-[180px]" />
     </div>
   );
 }
 
-export function ThankYouArtwork() {
+export function RsvpCardArtwork() {
   return (
-    <div className="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
-      <span className="op-thank-you-calla absolute -left-3 -top-3 w-[32%] max-w-[220px] -scale-y-100" style={callaOutlineStyle} />
-      <span className="op-thank-you-calla absolute -right-3 -top-3 w-[32%] max-w-[220px] rotate-180" style={{ ...callaOutlineStyle, backgroundColor: "#e69bb7" }} />
-      <Image src={pinkCallaLilies} alt="" sizes="(min-width: 1024px) 180px, (min-width: 640px) 150px, 100px" className="absolute -bottom-6 -left-6 h-auto w-[100px] -rotate-[15deg] opacity-90 sm:w-[150px] lg:w-[180px]" />
-      <Image src={pinkCallaLilies} alt="" sizes="(min-width: 1024px) 180px, (min-width: 640px) 150px, 100px" className="absolute -bottom-6 -right-6 h-auto w-[100px] rotate-[15deg] -scale-x-100 opacity-90 sm:w-[150px] lg:w-[180px]" />
+    <div className="pointer-events-none absolute inset-0" aria-hidden="true">
+      <Image src={watercolorCallaLilies} alt="" sizes="(min-width: 640px) 128px, (max-width: 379px) 64px, 84px" className="absolute -left-5 top-6 h-auto w-[84px] sm:-left-8 sm:w-32 [@media(max-width:379px)]:w-16" />
+      <Image src={watercolorCallaLilies} alt="" sizes="(min-width: 640px) 128px, (max-width: 379px) 64px, 84px" className="absolute -right-5 top-6 h-auto w-[84px] -scale-x-100 sm:-right-8 sm:w-32 [@media(max-width:379px)]:w-16" />
     </div>
   );
 }

@@ -73,14 +73,17 @@ export const wedding = {
 
 export const attireDetails = {
   title: "The Finer Details",
-  introduction: "Join us in formal attire.\nPlease follow our palette.",
+  subtitle: "Attire Guide",
+  introduction: "We look forward to celebrating in style with our loved ones. We invite you to dress in accordance with our wedding palette.",
   groups: [
     {
       id: "guests-and-sponsors",
-      title: "Guests & Principal Sponsors",
+      title: "For Guests & Principal Sponsors",
       formality: "Formal",
-      women: "Pastel colors with a touch of Filipiniana",
-      men: "Shades of beige barong with black pants",
+      womenLabel: "For Women",
+      menLabel: "For Men",
+      women: "Pastel shades with Filipiñiana touches",
+      men: "Classic beige barong with black trousers",
       imageAlt: "Formal wedding attire for guests and principal sponsors: pastel blush and sage Filipiniana gowns, beige barong with black pants, and matching palette swatches",
     },
   ],
